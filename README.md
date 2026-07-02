@@ -175,9 +175,9 @@ The dashboard includes:
 
 ---
 
-## Author
+## Project Developed By
 
-Srimanth Reddy Mukku
+Thanuja Maddika
 
 GitHub:
 https://github.com/thanujamaddika
