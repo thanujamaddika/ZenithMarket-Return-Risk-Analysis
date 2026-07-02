@@ -1,0 +1,1001 @@
+order_id,customer_id,product_id,product_name,category,order_date,quantity,unit_price,total_amount,discount_pct,payment_method,delivery_days,customer_city,signup_year,Is_Returned,Return_Reason,Refund_Amount,Days_To_Return,color,weight_kg
+ORD11578,C2001,P1092,"Toys & Games Item 2","Toys & Games",2025-07-27,2,346.41,692.82,0.01,"Credit Card",5,Chennai,2024,1,"Duplicate Order",692.82,6,Brown,0.99
+ORD11424,C2001,P1051,"Sports & Fitness Item 6","Sports & Fitness",2025-12-03,3,7092.04,21276.13,0.21,"Credit Card",8,Chennai,2024,0,"No Return",0,0,Black,1.26
+ORD10183,C2001,P1018,"Fashion Item 3",Fashion,2026-02-14,1,2325.23,2325.23,0.18,"Debit Card",8,Chennai,2024,1,"Changed Mind",2325.23,7,Red,0.46
+ORD10173,C2001,P1101,"Toys & Games Item 11","Toys & Games",2025-07-01,2,2982.7,5965.41,0.25,"Net Banking",5,Chennai,2024,0,"No Return",0,0,Navy,0.52
+ORD10032,C2002,P1005,"Electronics Item 5",Electronics,2026-06-26,3,2817.11,8451.33,0.04,"Net Banking",9,Chennai,2024,0,"No Return",0,0,Navy,1.75
+ORD10896,C2003,P1046,"Sports & Fitness Item 1","Sports & Fitness",2025-09-09,3,1337.24,4011.72,0.22,COD,4,Ahmedabad,2022,0,"No Return",0,0,Black,1.06
+ORD10783,C2003,P1021,"Fashion Item 6",Fashion,2026-05-15,3,618.34,1855.02,0.02,"Net Banking",5,Ahmedabad,2022,1,"Better Price Found",1855.02,3,Green,0.69
+ORD10171,C2003,P1065,"Books & Media Item 5","Books & Media",2026-01-29,2,1236.38,2472.76,0.14,COD,9,Ahmedabad,2022,0,"No Return",0,0,Green,0.46
+ORD11514,C2004,P1034,"Home & Kitchen Item 4","Home & Kitchen",2025-08-28,1,4013.51,4013.51,0.1,"Net Banking",10,Hyderabad,2023,0,"No Return",0,0,White,2.29
+ORD11438,C2004,P1039,"Home & Kitchen Item 9","Home & Kitchen",2026-03-15,2,1605.58,3211.16,0.25,"Debit Card",2,Hyderabad,2023,1,"Size/Fit Issue",3211.16,17,Red,2.23
+ORD11419,C2004,P1046,"Sports & Fitness Item 1","Sports & Fitness",2025-07-16,2,1560.11,3120.23,0.09,"Debit Card",8,Hyderabad,2023,0,"No Return",0,0,Black,1.06
+ORD10002,C2004,P1055,"Sports & Fitness Item 10","Sports & Fitness",2025-07-10,2,7088.02,14176.03,0.02,"Net Banking",10,Hyderabad,2023,0,"No Return",0,0,Navy,1.41
+ORD10903,C2005,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-02-03,2,2612.99,5225.98,0.25,"Net Banking",2,Hyderabad,2021,0,"No Return",0,0,Grey,0.27
+ORD10832,C2005,P1072,"Books & Media Item 12","Books & Media",2026-03-01,2,728.87,1457.75,0.17,UPI,7,Hyderabad,2021,0,"No Return",0,0,Brown,0.61
+ORD10320,C2005,P1035,"Home & Kitchen Item 5","Home & Kitchen",2025-12-14,2,1247.81,2495.63,0.24,"Net Banking",2,Hyderabad,2021,1,"Damaged in Transit",2495.63,9,Navy,2.66
+ORD10012,C2005,P1008,"Electronics Item 8",Electronics,2025-11-30,1,8574.98,8574.98,0.25,"Debit Card",7,Hyderabad,2021,0,"No Return",0,0,Brown,1.95
+ORD10371,C2006,P1017,"Fashion Item 2",Fashion,2025-10-23,2,628.53,1257.05,0.11,"Credit Card",4,Mumbai,2023,0,"No Return",0,0,Grey,0.2
+ORD10915,C2007,P1094,"Toys & Games Item 4","Toys & Games",2026-05-15,2,261.43,522.85,0.08,COD,2,Mumbai,2021,0,"No Return",0,0,Red,0.73
+ORD11125,C2008,P1055,"Sports & Fitness Item 10","Sports & Fitness",2026-02-07,2,6943.36,13886.73,0.04,"Debit Card",6,Ahmedabad,2025,0,"No Return",0,0,Navy,1.41
+ORD11100,C2008,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-01-18,1,3520.44,3520.44,0.15,"Credit Card",2,Ahmedabad,2025,0,"No Return",0,0,Pink,1.27
+ORD10327,C2008,P1094,"Toys & Games Item 4","Toys & Games",2026-06-06,2,238.69,477.39,0.16,COD,2,Ahmedabad,2025,0,"No Return",0,0,Red,0.73
+ORD11546,C2009,P1074,"Books & Media Item 14","Books & Media",2025-12-03,2,446.58,893.17,0.24,UPI,6,Bengaluru,2021,0,"No Return",0,0,Red,0.61
+ORD10637,C2009,P1007,"Electronics Item 7",Electronics,2026-03-19,1,4750,4750,0.07,COD,10,Bengaluru,2021,1,"Damaged in Transit",4750,17,Brown,2.12
+ORD10442,C2009,P1114,"Grocery Item 9",Grocery,2025-09-20,2,138.21,276.42,0.15,"Net Banking",2,Bengaluru,2021,0,"No Return",0,0,Brown,0.99
+ORD10523,C2010,P1095,"Toys & Games Item 5","Toys & Games",2025-10-11,1,1310.72,1310.72,0.02,"Credit Card",10,Delhi,2022,0,"No Return",0,0,Red,0.72
+ORD10506,C2010,P1079,"Beauty & Personal Item 4","Beauty & Personal",2025-07-31,1,463.35,463.35,0.04,"Credit Card",7,Delhi,2022,0,"No Return",0,0,Beige,0.22
+ORD10352,C2010,P1104,"Toys & Games Item 14","Toys & Games",2026-01-13,1,1786.98,1786.98,0.21,"Net Banking",4,Delhi,2022,1,"Damaged in Transit",1786.98,18,Beige,0.64
+ORD10094,C2010,P1022,"Fashion Item 7",Fashion,2026-01-21,3,3556.49,10669.47,0.06,"Debit Card",6,Delhi,2022,0,"No Return",0,0,Pink,0.35
+ORD11533,C2011,P1072,"Books & Media Item 12","Books & Media",2026-02-10,1,711.31,711.31,0.19,"Net Banking",7,Delhi,2025,0,"No Return",0,0,Brown,0.61
+ORD10987,C2011,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-02-15,3,2856.87,8570.62,0.18,"Net Banking",5,Delhi,2025,0,"No Return",0,0,Grey,0.27
+ORD10450,C2011,P1096,"Toys & Games Item 6","Toys & Games",2025-08-07,3,4159.94,12479.82,0.04,COD,2,Delhi,2025,0,"No Return",0,0,Blue,0.51
+ORD10199,C2011,P1110,"Grocery Item 5",Grocery,2026-01-09,1,506.71,506.71,0.24,COD,10,Delhi,2025,0,"No Return",0,0,Black,0.49
+ORD11009,C2012,P1076,"Beauty & Personal Item 1","Beauty & Personal",2026-05-05,3,2572.82,7718.45,0.17,UPI,9,Delhi,2022,1,"Wrong Item Delivered",7718.45,3,Green,0.36
+ORD10647,C2012,P1069,"Books & Media Item 9","Books & Media",2025-11-13,2,1106.18,2212.35,0.14,"Credit Card",2,Delhi,2022,0,"No Return",0,0,Brown,0.37
+ORD10023,C2012,P1081,"Beauty & Personal Item 6","Beauty & Personal",2026-03-22,3,2290.89,6872.67,0.16,"Debit Card",9,Delhi,2022,1,"Quality Not as Expected",6872.67,10,Black,0.16
+ORD11164,C2013,P1040,"Home & Kitchen Item 10","Home & Kitchen",2026-04-18,3,5736.15,17208.44,0.12,"Debit Card",8,Pune,2021,0,"No Return",0,0,Navy,2.54
+ORD10692,C2013,P1028,"Fashion Item 13",Fashion,2026-05-28,1,1763.77,1763.77,0.07,"Debit Card",10,Pune,2021,0,"No Return",0,0,Beige,0.48
+ORD10144,C2013,P1021,"Fashion Item 6",Fashion,2025-11-14,2,498.46,996.92,0.21,COD,4,Pune,2021,0,"No Return",0,0,Green,0.69
+ORD10308,C2014,P1075,"Books & Media Item 15","Books & Media",2026-05-23,1,252.86,252.86,0.16,COD,4,Hyderabad,2025,0,"No Return",0,0,Grey,0.705
+ORD11175,C2015,P1012,"Electronics Item 12",Electronics,2025-07-06,1,12898.69,12898.69,0.08,"Credit Card",3,Mumbai,2025,1,"Size/Fit Issue",12898.69,6,Black,1.71
+ORD10364,C2015,P1019,"Fashion Item 4",Fashion,2025-09-22,2,2994.73,5989.47,0.11,"Credit Card",7,Mumbai,2025,1,"Defective Product",5989.47,16,Brown,0.22
+ORD11454,C2016,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-03-19,2,3202.39,6404.78,0.06,"Net Banking",2,Delhi,2024,1,"Damaged in Transit",6404.78,7,Beige,2.2
+ORD10658,C2016,P1104,"Toys & Games Item 14","Toys & Games",2026-06-06,2,2126.28,4252.56,0.06,"Net Banking",6,Delhi,2024,1,"Size/Fit Issue",4252.56,12,Beige,0.64
+ORD11520,C2017,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-04-04,3,3727.52,11182.56,0.1,"Net Banking",3,Kolkata,2023,0,"No Return",0,0,Pink,1.27
+ORD11459,C2017,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-08-31,3,6057.05,18171.14,0.11,UPI,4,Kolkata,2023,0,"No Return",0,0,Red,2.11
+ORD11360,C2017,P1027,"Fashion Item 12",Fashion,2026-05-13,1,3036.02,3036.02,0.22,"Credit Card",9,Kolkata,2023,0,"No Return",0,0,Blue,0.17
+ORD11198,C2017,P1021,"Fashion Item 6",Fashion,2025-12-02,2,574.17,1148.35,0.09,"Net Banking",9,Kolkata,2023,0,"No Return",0,0,Green,0.69
+ORD10517,C2017,P1033,"Home & Kitchen Item 3","Home & Kitchen",2026-01-04,2,4375.58,8751.16,0.13,UPI,9,Kolkata,2023,0,"No Return",0,0,Black,2.5
+ORD10265,C2017,P1090,"Beauty & Personal Item 15","Beauty & Personal",2026-02-28,3,1436.42,4309.24,0.15,"Credit Card",3,Kolkata,2023,1,"Quality Not as Expected",4309.24,8,White,0.3
+ORD10697,C2018,P1093,"Toys & Games Item 3","Toys & Games",2026-05-23,2,1208.74,2417.47,0.1,"Debit Card",4,Hyderabad,2023,1,"Defective Product",2417.47,5,White,0.66
+ORD10163,C2018,P1071,"Books & Media Item 11","Books & Media",2026-06-22,2,648.23,1296.46,0.01,"Debit Card",4,Hyderabad,2023,0,"No Return",0,0,Black,0.37
+ORD10112,C2018,P1017,"Fashion Item 2",Fashion,2026-02-18,3,564.97,1694.9,0.2,"Net Banking",2,Hyderabad,2023,1,"Wrong Item Delivered",1694.9,15,Grey,0.2
+ORD11575,C2019,P1007,"Electronics Item 7",Electronics,2025-10-17,1,4086.02,4086.02,0.2,"Debit Card",8,Hyderabad,2023,1,"Duplicate Order",4086.02,23,Brown,2.12
+ORD10338,C2019,P1101,"Toys & Games Item 11","Toys & Games",2025-10-23,2,3698.55,7397.11,0.07,UPI,3,Hyderabad,2023,0,"No Return",0,0,Navy,0.52
+ORD10830,C2020,P1032,"Home & Kitchen Item 2","Home & Kitchen",2026-03-08,3,5389.8,16169.4,0.06,UPI,6,Pune,2022,0,"No Return",0,0,Blue,2.87
+ORD10387,C2020,P1021,"Fashion Item 6",Fashion,2025-07-29,3,599.41,1798.24,0.05,"Credit Card",10,Pune,2022,1,"Better Price Found",1798.24,4,Green,0.69
+ORD10934,C2021,P1096,"Toys & Games Item 6","Toys & Games",2026-04-27,2,3336.62,6673.24,0.23,"Net Banking",9,Chennai,2024,1,"Changed Mind",6673.24,25,Blue,0.51
+ORD10826,C2021,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-04-02,2,1415.33,2830.66,0.14,"Credit Card",5,Chennai,2024,1,"Quality Not as Expected",2830.66,15,Brown,0.09
+ORD10700,C2021,P1014,"Electronics Item 14",Electronics,2026-01-14,2,5415.54,10831.09,0.11,"Net Banking",8,Chennai,2024,0,"No Return",0,0,White,1.42
+ORD10234,C2021,P1030,"Fashion Item 15",Fashion,2025-07-24,2,963.49,1926.97,0.02,"Net Banking",4,Chennai,2024,0,"No Return",0,0,Grey,0.34
+ORD11031,C2022,P1093,"Toys & Games Item 3","Toys & Games",2025-08-12,2,1302.75,2605.5,0.03,COD,6,Kolkata,2021,1,"Wrong Item Delivered",2605.5,7,White,0.66
+ORD10773,C2022,P1078,"Beauty & Personal Item 3","Beauty & Personal",2026-06-26,1,2632.82,2632.82,0.15,"Credit Card",8,Kolkata,2021,0,"No Return",0,0,Blue,0.14
+ORD10454,C2022,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-11-14,2,4734.06,9468.12,0.15,COD,3,Kolkata,2021,0,"No Return",0,0,Navy,1.39
+ORD11251,C2023,P1087,"Beauty & Personal Item 12","Beauty & Personal",2025-07-23,2,1914.55,3829.1,0.25,"Debit Card",4,Mumbai,2024,0,"No Return",0,0,Navy,0.38
+ORD10996,C2023,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-03-20,2,1576.19,3152.37,0.04,COD,2,Mumbai,2024,0,"No Return",0,0,Navy,2.66
+ORD10689,C2023,P1091,"Toys & Games Item 1","Toys & Games",2025-11-29,2,1119.71,2239.43,0.15,"Net Banking",5,Mumbai,2024,1,"Quality Not as Expected",2239.43,13,Grey,0.82
+ORD11559,C2024,P1052,"Sports & Fitness Item 7","Sports & Fitness",2025-09-18,3,4202.94,12608.83,0.13,COD,9,Delhi,2021,1,"Size/Fit Issue",12608.83,24,Blue,1.12
+ORD10873,C2024,P1030,"Fashion Item 15",Fashion,2026-01-13,2,914.33,1828.66,0.07,"Debit Card",10,Delhi,2021,0,"No Return",0,0,Grey,0.34
+ORD10558,C2024,P1025,"Fashion Item 10",Fashion,2025-07-28,3,389.04,1167.13,0.21,UPI,5,Delhi,2021,0,"No Return",0,0,White,0.29
+ORD10531,C2024,P1063,"Books & Media Item 3","Books & Media",2025-12-30,3,285.57,856.71,0.05,"Debit Card",8,Delhi,2021,0,"No Return",0,0,Navy,0.08
+ORD10315,C2024,P1053,"Sports & Fitness Item 8","Sports & Fitness",2026-06-04,1,5470.08,5470.08,0.21,"Credit Card",5,Delhi,2021,0,"No Return",0,0,Blue,1.06
+ORD10176,C2024,P1102,"Toys & Games Item 12","Toys & Games",2026-04-08,2,958.19,1916.39,0.17,"Credit Card",8,Delhi,2021,0,"No Return",0,0,Blue,0.72
+ORD10042,C2024,P1056,"Sports & Fitness Item 11","Sports & Fitness",2026-04-19,2,5179.62,10359.23,0.07,"Debit Card",6,Delhi,2021,0,"No Return",0,0,Navy,1.39
+ORD11393,C2025,P1040,"Home & Kitchen Item 10","Home & Kitchen",2025-12-20,2,5214.68,10429.36,0.2,UPI,6,Hyderabad,2025,1,"Defective Product",10429.36,4,Navy,2.54
+ORD11241,C2025,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-05-29,3,4299.56,12898.69,0.11,"Credit Card",5,Hyderabad,2025,0,"No Return",0,0,Blue,1.12
+ORD10201,C2025,P1047,"Sports & Fitness Item 2","Sports & Fitness",2026-04-26,1,2025.14,2025.14,0.22,"Debit Card",8,Hyderabad,2025,0,"No Return",0,0,Brown,1.11
+ORD10419,C2026,P1074,"Books & Media Item 14","Books & Media",2026-03-27,2,499.47,998.94,0.15,COD,7,Chennai,2022,0,"No Return",0,0,Red,0.61
+ORD10240,C2026,P1083,"Beauty & Personal Item 8","Beauty & Personal",2026-01-24,2,595.94,1191.87,0.2,UPI,5,Chennai,2022,0,"No Return",0,0,Brown,0.5
+ORD11586,C2029,P1117,"Grocery Item 12",Grocery,2026-04-27,2,217.13,434.27,0.1,COD,3,Chennai,2022,0,"No Return",0,0,Beige,0.49
+ORD10678,C2029,P1036,"Home & Kitchen Item 6","Home & Kitchen",2025-10-18,1,1985.8,1985.8,0.19,COD,4,Chennai,2022,0,"No Return",0,0,Brown,2.26
+ORD11421,C2030,P1083,"Beauty & Personal Item 8","Beauty & Personal",2025-10-30,3,677.88,2033.63,0.09,"Net Banking",10,Ahmedabad,2025,0,"No Return",0,0,Brown,0.5
+ORD11299,C2030,P1116,"Grocery Item 11",Grocery,2025-10-27,1,936.87,936.87,0.16,UPI,6,Ahmedabad,2025,0,"No Return",0,0,White,0.56
+ORD10414,C2030,P1119,"Grocery Item 14",Grocery,2025-09-14,2,1055.18,2110.35,0.03,COD,2,Ahmedabad,2025,0,"No Return",0,0,Black,0.73
+ORD10294,C2030,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-04-17,2,1936.76,3873.53,0.21,UPI,6,Ahmedabad,2025,1,"Size/Fit Issue",3873.53,4,Brown,2.26
+ORD10458,C2031,P1016,"Fashion Item 1",Fashion,2025-08-30,1,649.06,649.06,0.11,COD,6,Chennai,2025,1,"Better Price Found",649.06,20,Navy,0.29
+ORD11581,C2032,P1026,"Fashion Item 11",Fashion,2026-05-25,1,2872.98,2872.98,0.19,"Net Banking",7,Mumbai,2025,0,"No Return",0,0,Blue,0.42
+ORD11341,C2034,P1029,"Fashion Item 14",Fashion,2026-03-02,2,2435.29,4870.59,0.18,"Net Banking",3,Bengaluru,2023,0,"No Return",0,0,Grey,0.28
+ORD11105,C2034,P1066,"Books & Media Item 6","Books & Media",2025-09-24,2,1125.78,2251.56,0.23,"Credit Card",5,Bengaluru,2023,0,"No Return",0,0,Black,0.57
+ORD10046,C2034,P1074,"Books & Media Item 14","Books & Media",2026-01-02,1,564.11,564.11,0.04,COD,7,Bengaluru,2023,0,"No Return",0,0,Red,0.61
+ORD10617,C2035,P1117,"Grocery Item 12",Grocery,2026-02-08,3,205.07,615.21,0.15,COD,2,Delhi,2021,0,"No Return",0,0,Beige,0.49
+ORD11429,C2036,P1074,"Books & Media Item 14","Books & Media",2026-01-28,1,564.11,564.11,0.04,"Net Banking",4,Bengaluru,2023,0,"No Return",0,0,Red,0.61
+ORD11324,C2036,P1015,"Electronics Item 15",Electronics,2026-04-13,3,17294.02,51882.06,0,"Net Banking",6,Bengaluru,2023,1,"Better Price Found",51882.06,5,Grey,1.46
+ORD10994,C2037,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-01-08,3,1662.98,4988.93,0.03,"Net Banking",9,Chennai,2025,0,"No Return",0,0,Black,1.06
+ORD10486,C2037,P1078,"Beauty & Personal Item 3","Beauty & Personal",2025-11-22,2,2601.84,5203.68,0.16,"Net Banking",6,Chennai,2025,0,"No Return",0,0,Blue,0.14
+ORD10363,C2037,P1042,"Home & Kitchen Item 12","Home & Kitchen",2025-10-07,1,6238.86,6238.86,0.15,"Credit Card",3,Chennai,2025,0,"No Return",0,0,Pink,2.53
+ORD11513,C2040,P1030,"Fashion Item 15",Fashion,2025-10-12,2,953.66,1907.31,0.03,COD,3,Ahmedabad,2023,0,"No Return",0,0,Grey,0.34
+ORD10633,C2040,P1026,"Fashion Item 11",Fashion,2026-03-14,3,3121.26,9363.79,0.12,"Net Banking",9,Ahmedabad,2023,1,"Defective Product",9363.79,22,Blue,0.42
+ORD10436,C2041,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-03-11,2,2632.52,5265.04,0.09,COD,3,Mumbai,2021,0,"No Return",0,0,Brown,0.705
+ORD11472,C2042,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-01-15,3,7271.59,21814.77,0.19,"Credit Card",7,Pune,2023,1,"Defective Product",21814.77,9,Black,1.26
+ORD11280,C2042,P1078,"Beauty & Personal Item 3","Beauty & Personal",2025-08-22,1,2632.82,2632.82,0.15,"Credit Card",7,Pune,2023,0,"No Return",0,0,Blue,0.14
+ORD11107,C2042,P1074,"Books & Media Item 14","Books & Media",2026-05-17,1,440.71,440.71,0.25,"Debit Card",2,Pune,2023,0,"No Return",0,0,Red,0.61
+ORD10745,C2042,P1097,"Toys & Games Item 7","Toys & Games",2026-03-09,2,2557.63,5115.26,0.05,COD,2,Pune,2023,0,"No Return",0,0,Green,0.86
+ORD10585,C2042,P1006,"Electronics Item 6",Electronics,2025-11-13,2,1923.19,3846.38,0.05,"Debit Card",2,Pune,2023,0,"No Return",0,0,Blue,1.75
+ORD11529,C2043,P1023,"Fashion Item 8",Fashion,2026-04-12,2,3657.2,7314.4,0.09,COD,6,Mumbai,2021,0,"No Return",0,0,Grey,0.41
+ORD11486,C2043,P1040,"Home & Kitchen Item 10","Home & Kitchen",2025-12-11,3,5410.23,16230.69,0.17,"Net Banking",7,Mumbai,2021,0,"No Return",0,0,Navy,2.54
+ORD11335,C2043,P1037,"Home & Kitchen Item 7","Home & Kitchen",2025-08-07,1,1717.34,1717.34,0.17,COD,4,Mumbai,2021,1,"Damaged in Transit",1717.34,14,Grey,2.54
+ORD10612,C2043,P1117,"Grocery Item 12",Grocery,2025-09-10,2,190.6,381.19,0.21,"Net Banking",9,Mumbai,2021,1,"Changed Mind",381.19,9,Beige,0.49
+ORD10347,C2043,P1108,"Grocery Item 3",Grocery,2026-06-10,1,873.61,873.61,0.1,UPI,3,Mumbai,2021,0,"No Return",0,0,Blue,0.53
+ORD11462,C2044,P1030,"Fashion Item 15",Fashion,2025-11-26,3,973.32,2919.96,0.01,"Credit Card",9,Kolkata,2022,0,"No Return",0,0,Grey,0.34
+ORD10591,C2044,P1099,"Toys & Games Item 9","Toys & Games",2025-08-24,3,2333.43,7000.29,0.17,UPI,8,Kolkata,2022,0,"No Return",0,0,Pink,0.8
+ORD10132,C2044,P1036,"Home & Kitchen Item 6","Home & Kitchen",2025-12-27,2,1985.8,3971.59,0.19,COD,10,Kolkata,2022,1,"Duplicate Order",3971.59,3,Brown,2.26
+ORD11179,C2045,P1067,"Books & Media Item 7","Books & Media",2025-07-06,1,751.83,751.83,0.1,"Debit Card",2,Chennai,2022,0,"No Return",0,0,Blue,0.29
+ORD11137,C2045,P1016,"Fashion Item 1",Fashion,2025-09-27,1,598.01,598.01,0.18,"Credit Card",9,Chennai,2022,1,"Duplicate Order",598.01,21,Navy,0.29
+ORD10018,C2045,P1097,"Toys & Games Item 7","Toys & Games",2025-10-03,3,2665.32,7995.95,0.01,UPI,5,Chennai,2022,1,"Better Price Found",7995.95,13,Green,0.86
+ORD10004,C2045,P1024,"Fashion Item 9",Fashion,2026-06-08,3,2152.66,6457.97,0.21,"Net Banking",6,Chennai,2022,0,"No Return",0,0,Blue,0.12
+ORD11028,C2046,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-01-13,1,1596.36,1596.36,0.03,"Net Banking",4,Ahmedabad,2025,0,"No Return",0,0,Brown,0.09
+ORD11042,C2047,P1022,"Fashion Item 7",Fashion,2026-02-03,3,3707.83,11123.49,0.02,COD,10,Pune,2025,0,"No Return",0,0,Pink,0.35
+ORD10552,C2047,P1021,"Fashion Item 6",Fashion,2025-09-08,1,492.15,492.15,0.22,"Credit Card",3,Pune,2025,0,"No Return",0,0,Green,0.69
+ORD11106,C2048,P1049,"Sports & Fitness Item 4","Sports & Fitness",2025-10-01,1,3644.69,3644.69,0.12,"Debit Card",8,Mumbai,2021,0,"No Return",0,0,Pink,1.27
+ORD10158,C2048,P1020,"Fashion Item 5",Fashion,2026-04-28,1,659.42,659.42,0.2,"Credit Card",7,Mumbai,2021,0,"No Return",0,0,Navy,0.12
+ORD10095,C2048,P1117,"Grocery Item 12",Grocery,2025-11-22,1,183.36,183.36,0.24,"Net Banking",5,Mumbai,2021,0,"No Return",0,0,Beige,0.49
+ORD11642,C2049,P1008,"Electronics Item 8",Electronics,2025-11-21,1,11318.98,11318.98,0.01,"Credit Card",2,Delhi,2022,1,"Damaged in Transit",11318.98,9,Brown,1.95
+ORD11595,C2049,P1097,"Toys & Games Item 7","Toys & Games",2026-03-11,2,2665.32,5330.64,0.01,"Debit Card",8,Delhi,2022,0,"No Return",0,0,Green,0.86
+ORD10914,C2051,P1046,"Sports & Fitness Item 1","Sports & Fitness",2025-10-04,3,1302.95,3908.85,0.24,"Credit Card",7,Bengaluru,2024,0,"No Return",0,0,Black,1.06
+ORD10676,C2051,P1073,"Books & Media Item 13","Books & Media",2025-09-10,2,1153.68,2307.35,0.17,"Debit Card",7,Bengaluru,2024,0,"No Return",0,0,Pink,0.29
+ORD10661,C2051,P1045,"Home & Kitchen Item 15","Home & Kitchen",2025-08-25,2,2759.51,5519.02,0.19,UPI,10,Bengaluru,2024,0,"No Return",0,0,Beige,2.2
+ORD10560,C2051,P1053,"Sports & Fitness Item 8","Sports & Fitness",2026-03-13,3,6508.7,19526.1,0.06,"Credit Card",10,Bengaluru,2024,0,"No Return",0,0,Blue,1.06
+ORD11353,C2052,P1063,"Books & Media Item 3","Books & Media",2025-08-21,3,270.54,811.62,0.1,COD,6,Bengaluru,2021,0,"No Return",0,0,Navy,0.08
+ORD10400,C2053,P1078,"Beauty & Personal Item 3","Beauty & Personal",2026-03-02,3,2508.92,7526.75,0.19,"Net Banking",3,Chennai,2023,1,"Better Price Found",7526.75,25,Blue,0.14
+ORD11302,C2054,P1065,"Books & Media Item 5","Books & Media",2026-05-10,2,1121.37,2242.73,0.22,"Net Banking",10,Mumbai,2023,0,"No Return",0,0,Green,0.46
+ORD11007,C2054,P1020,"Fashion Item 5",Fashion,2025-08-28,1,667.66,667.66,0.19,COD,8,Mumbai,2023,0,"No Return",0,0,Navy,0.12
+ORD10583,C2054,P1086,"Beauty & Personal Item 11","Beauty & Personal",2026-02-25,3,2019.28,6057.86,0.25,COD,5,Mumbai,2023,0,"No Return",0,0,White,0.1
+ORD10298,C2054,P1100,"Toys & Games Item 10","Toys & Games",2026-04-03,2,2270.13,4540.26,0.24,"Debit Card",8,Mumbai,2023,0,"No Return",0,0,White,0.75
+ORD10275,C2054,P1017,"Fashion Item 2",Fashion,2025-12-17,3,670.9,2012.7,0.05,"Credit Card",6,Mumbai,2023,0,"No Return",0,0,Grey,0.2
+ORD11069,C2055,P1014,"Electronics Item 14",Electronics,2026-05-12,2,5537.24,11074.48,0.09,COD,7,Hyderabad,2022,0,"No Return",0,0,White,1.42
+ORD10894,C2055,P1069,"Books & Media Item 9","Books & Media",2026-01-12,2,1029,2058,0.2,"Net Banking",10,Hyderabad,2022,0,"No Return",0,0,Brown,0.37
+ORD11247,C2056,P1106,"Grocery Item 1",Grocery,2025-08-26,2,659.5,1318.99,0.2,"Debit Card",5,Delhi,2023,0,"No Return",0,0,Blue,0.58
+ORD11474,C2057,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-08-05,1,6193.16,6193.16,0.09,COD,6,Pune,2025,0,"No Return",0,0,Red,2.11
+ORD11033,C2058,P1065,"Books & Media Item 5","Books & Media",2025-08-25,1,1150.12,1150.12,0.2,"Net Banking",2,Bengaluru,2022,0,"No Return",0,0,Green,0.46
+ORD10999,C2058,P1023,"Fashion Item 8",Fashion,2025-10-12,3,3134.74,9404.23,0.22,COD,3,Bengaluru,2022,0,"No Return",0,0,Grey,0.41
+ORD10837,C2058,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-05-18,2,4014.23,8028.47,0.21,"Debit Card",6,Bengaluru,2022,0,"No Return",0,0,Pink,1.41
+ORD10354,C2058,P1028,"Fashion Item 13",Fashion,2026-05-14,2,1782.74,3565.48,0.06,"Net Banking",9,Bengaluru,2022,0,"No Return",0,0,Beige,0.48
+ORD10207,C2058,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-04-14,3,1440.1,4320.31,0.16,"Credit Card",7,Bengaluru,2022,0,"No Return",0,0,Black,1.06
+ORD11433,C2059,P1005,"Electronics Item 5",Electronics,2026-06-05,2,2406.28,4812.56,0.18,"Net Banking",10,Bengaluru,2022,1,"Size/Fit Issue",4812.56,11,Navy,1.75
+ORD11378,C2059,P1003,"Electronics Item 3",Electronics,2025-11-02,1,4975.66,4975.66,0.04,"Net Banking",9,Bengaluru,2022,0,"No Return",0,0,Blue,1.93
+ORD11301,C2059,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-09-03,1,1713.34,1713.34,0.14,UPI,6,Bengaluru,2022,0,"No Return",0,0,Green,2.38
+ORD11441,C2060,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-08-07,3,5513.79,16541.36,0.01,"Credit Card",8,Pune,2021,0,"No Return",0,0,Navy,1.39
+ORD11369,C2060,P1106,"Grocery Item 1",Grocery,2025-10-03,1,816.13,816.13,0.01,"Debit Card",10,Pune,2021,1,"Wrong Item Delivered",816.13,4,Blue,0.58
+ORD10015,C2061,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-06-04,3,2401.09,7203.27,0.17,UPI,9,Bengaluru,2023,0,"No Return",0,0,Brown,0.705
+ORD11652,C2062,P1067,"Books & Media Item 7","Books & Media",2026-05-02,2,751.83,1503.67,0.1,COD,4,Pune,2022,0,"No Return",0,0,Blue,0.29
+ORD11395,C2062,P1077,"Beauty & Personal Item 2","Beauty & Personal",2026-03-22,2,752.54,1505.09,0.24,"Net Banking",10,Pune,2022,0,"No Return",0,0,White,0.22
+ORD11219,C2062,P1097,"Toys & Games Item 7","Toys & Games",2025-09-11,1,2557.63,2557.63,0.05,"Credit Card",5,Pune,2022,0,"No Return",0,0,Green,0.86
+ORD11153,C2063,P1019,"Fashion Item 4",Fashion,2026-05-17,1,3028.38,3028.38,0.1,"Credit Card",10,Chennai,2022,0,"No Return",0,0,Brown,0.22
+ORD10890,C2063,P1023,"Fashion Item 8",Fashion,2026-01-09,1,3375.88,3375.88,0.16,UPI,10,Chennai,2022,1,"Defective Product",3375.88,11,Grey,0.41
+ORD10236,C2063,P1086,"Beauty & Personal Item 11","Beauty & Personal",2026-04-30,2,2207.75,4415.5,0.18,"Net Banking",10,Chennai,2022,0,"No Return",0,0,White,0.1
+ORD10064,C2063,P1065,"Books & Media Item 5","Books & Media",2026-02-16,1,1423.27,1423.27,0.01,COD,2,Chennai,2022,0,"No Return",0,0,Green,0.46
+ORD11400,C2064,P1060,"Sports & Fitness Item 15","Sports & Fitness",2026-01-02,2,5779.82,11559.63,0.08,"Net Banking",8,Delhi,2024,0,"No Return",0,0,Blue,1.4
+ORD10755,C2064,P1062,"Books & Media Item 2","Books & Media",2025-08-14,1,1024.05,1024.05,0.12,COD,5,Delhi,2024,1,"Better Price Found",1024.05,9,Grey,0.26
+ORD10079,C2065,P1034,"Home & Kitchen Item 4","Home & Kitchen",2025-08-15,3,3612.16,10836.49,0.19,"Net Banking",5,Mumbai,2024,0,"No Return",0,0,White,2.29
+ORD11344,C2066,P1062,"Books & Media Item 2","Books & Media",2025-09-12,3,942.59,2827.77,0.19,"Net Banking",9,Hyderabad,2022,0,"No Return",0,0,Grey,0.26
+ORD11000,C2066,P1008,"Electronics Item 8",Electronics,2026-05-07,2,10175.65,20351.29,0.11,UPI,3,Hyderabad,2022,0,"No Return",0,0,Brown,1.95
+ORD10556,C2066,P1028,"Fashion Item 13",Fashion,2025-12-29,1,1517.22,1517.22,0.2,UPI,7,Hyderabad,2022,0,"No Return",0,0,Beige,0.48
+ORD11318,C2067,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-12-16,3,3382.4,10147.2,0,"Credit Card",3,Ahmedabad,2023,1,"Size/Fit Issue",10147.2,4,Brown,0.04
+ORD11626,C2068,P1115,"Grocery Item 10",Grocery,2026-04-16,2,758.57,1517.14,0.25,"Credit Card",4,Chennai,2022,0,"No Return",0,0,Blue,0.46
+ORD11473,C2068,P1014,"Electronics Item 14",Electronics,2025-08-23,2,5780.64,11561.27,0.05,"Credit Card",6,Chennai,2022,0,"No Return",0,0,White,1.42
+ORD11274,C2068,P1118,"Grocery Item 13",Grocery,2025-07-16,1,585.45,585.45,0.03,"Credit Card",4,Chennai,2022,0,"No Return",0,0,Navy,0.27
+ORD10704,C2068,P1084,"Beauty & Personal Item 9","Beauty & Personal",2025-08-01,3,2955.87,8867.61,0.04,COD,6,Chennai,2022,0,"No Return",0,0,Navy,0.1
+ORD10609,C2068,P1084,"Beauty & Personal Item 9","Beauty & Personal",2025-08-21,1,2925.08,2925.08,0.05,COD,6,Chennai,2022,0,"No Return",0,0,Navy,0.1
+ORD11029,C2069,P1071,"Books & Media Item 11","Books & Media",2026-06-01,3,569.66,1708.98,0.13,"Credit Card",9,Hyderabad,2021,0,"No Return",0,0,Black,0.37
+ORD11494,C2070,P1014,"Electronics Item 14",Electronics,2025-12-24,3,5354.69,16064.08,0.12,UPI,7,Hyderabad,2024,0,"No Return",0,0,White,1.42
+ORD11148,C2070,P1092,"Toys & Games Item 2","Toys & Games",2026-01-18,2,349.91,699.82,0,"Debit Card",8,Hyderabad,2024,0,"No Return",0,0,Brown,0.99
+ORD10708,C2070,P1102,"Toys & Games Item 12","Toys & Games",2025-12-24,2,1004.37,2008.74,0.13,"Net Banking",7,Hyderabad,2024,0,"No Return",0,0,Blue,0.72
+ORD10494,C2070,P1098,"Toys & Games Item 8","Toys & Games",2025-12-15,3,2707.84,8123.51,0.21,"Credit Card",4,Hyderabad,2024,0,"No Return",0,0,White,0.85
+ORD11389,C2071,P1065,"Books & Media Item 5","Books & Media",2026-03-28,1,1092.61,1092.61,0.24,"Debit Card",2,Kolkata,2023,0,"No Return",0,0,Green,0.46
+ORD11098,C2072,P1012,"Electronics Item 12",Electronics,2026-03-11,3,11356.46,34069.38,0.19,"Debit Card",10,Delhi,2023,0,"No Return",0,0,Black,1.71
+ORD10297,C2072,P1061,"Books & Media Item 1","Books & Media",2026-03-09,1,1027.5,1027.5,0.04,UPI,5,Delhi,2023,0,"No Return",0,0,Brown,0.2
+ORD10262,C2072,P1045,"Home & Kitchen Item 15","Home & Kitchen",2025-12-06,1,2827.64,2827.64,0.17,COD,6,Delhi,2023,0,"No Return",0,0,Beige,2.2
+ORD11540,C2074,P1118,"Grocery Item 13",Grocery,2026-05-07,1,561.31,561.31,0.07,"Net Banking",2,Pune,2025,0,"No Return",0,0,Navy,0.27
+ORD11131,C2074,P1017,"Fashion Item 2",Fashion,2025-08-08,1,685.02,685.02,0.03,"Debit Card",2,Pune,2025,0,"No Return",0,0,Grey,0.2
+ORD11426,C2075,P1009,"Electronics Item 9",Electronics,2025-08-12,2,4685.2,9370.41,0.02,UPI,8,Kolkata,2021,0,"No Return",0,0,Brown,1.71
+ORD11418,C2075,P1004,"Electronics Item 4",Electronics,2026-04-23,2,9879.12,19758.24,0.22,"Credit Card",3,Kolkata,2021,0,"No Return",0,0,Brown,2.1
+ORD10603,C2075,P1091,"Toys & Games Item 1","Toys & Games",2025-12-22,2,1132.89,2265.77,0.14,"Credit Card",4,Kolkata,2021,0,"No Return",0,0,Grey,0.82
+ORD10223,C2075,P1002,"Electronics Item 2",Electronics,2026-02-20,3,13598.22,40794.67,0.01,"Debit Card",4,Kolkata,2021,1,"Damaged in Transit",40794.67,10,White,1.77
+ORD11453,C2076,P1041,"Home & Kitchen Item 11","Home & Kitchen",2025-10-19,3,2264.39,6793.18,0.07,"Debit Card",6,Delhi,2023,0,"No Return",0,0,White,2.65
+ORD10263,C2076,P1017,"Fashion Item 2",Fashion,2025-10-01,2,692.09,1384.17,0.02,"Net Banking",10,Delhi,2023,0,"No Return",0,0,Grey,0.2
+ORD10742,C2077,P1065,"Books & Media Item 5","Books & Media",2026-03-25,2,1150.12,2300.24,0.2,"Net Banking",3,Bengaluru,2025,0,"No Return",0,0,Green,0.46
+ORD10358,C2077,P1082,"Beauty & Personal Item 7","Beauty & Personal",2025-09-19,3,1996.83,5990.49,0.16,"Net Banking",7,Bengaluru,2025,0,"No Return",0,0,Brown,0.27
+ORD10490,C2078,P1006,"Electronics Item 6",Electronics,2025-08-09,3,1862.46,5587.37,0.08,COD,6,Chennai,2021,1,"Changed Mind",5587.37,11,Blue,1.75
+ORD11096,C2079,P1054,"Sports & Fitness Item 9","Sports & Fitness",2026-03-05,1,1565.26,1565.26,0.13,"Debit Card",8,Delhi,2025,0,"No Return",0,0,Black,1.32
+ORD10551,C2080,P1073,"Books & Media Item 13","Books & Media",2025-08-07,1,1209.27,1209.27,0.13,UPI,2,Pune,2023,0,"No Return",0,0,Pink,0.29
+ORD11657,C2081,P1114,"Grocery Item 9",Grocery,2026-04-15,2,157.72,315.44,0.03,UPI,8,Kolkata,2024,1,"Wrong Item Delivered",315.44,8,Brown,0.99
+ORD11471,C2082,P1074,"Books & Media Item 14","Books & Media",2026-06-25,2,569.98,1139.96,0.03,COD,2,Delhi,2024,0,"No Return",0,0,Red,0.61
+ORD10430,C2084,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-03-23,3,2777.16,8331.49,0.04,COD,4,Mumbai,2024,0,"No Return",0,0,Brown,0.705
+ORD10408,C2084,P1074,"Books & Media Item 14","Books & Media",2026-05-16,2,487.72,975.43,0.17,"Net Banking",4,Mumbai,2024,0,"No Return",0,0,Red,0.61
+ORD10744,C2085,P1115,"Grocery Item 10",Grocery,2025-08-05,3,920.4,2761.2,0.09,"Debit Card",3,Mumbai,2025,0,"No Return",0,0,Blue,0.46
+ORD10656,C2085,P1004,"Electronics Item 4",Electronics,2026-02-21,3,11398.99,34196.96,0.1,COD,3,Mumbai,2025,0,"No Return",0,0,Brown,2.1
+ORD10067,C2085,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-02-09,3,7191.3,21573.9,0.08,COD,7,Mumbai,2025,0,"No Return",0,0,Red,1.27
+ORD10030,C2085,P1117,"Grocery Item 12",Grocery,2026-02-13,3,226.78,680.35,0.06,UPI,10,Mumbai,2025,0,"No Return",0,0,Beige,0.49
+ORD11658,C2086,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-01-16,1,3963.42,3963.42,0.22,"Net Banking",8,Hyderabad,2023,0,"No Return",0,0,Pink,1.41
+ORD10877,C2086,P1013,"Electronics Item 13",Electronics,2025-11-29,3,11456.98,34370.95,0.12,UPI,9,Hyderabad,2023,0,"No Return",0,0,Grey,1.85
+ORD10608,C2086,P1094,"Toys & Games Item 4","Toys & Games",2025-12-20,2,230.17,460.34,0.19,"Debit Card",4,Hyderabad,2023,0,"No Return",0,0,Red,0.73
+ORD10244,C2086,P1082,"Beauty & Personal Item 7","Beauty & Personal",2026-01-27,2,2187.01,4374.01,0.08,"Net Banking",2,Hyderabad,2023,1,"Changed Mind",4374.01,10,Brown,0.27
+ORD10434,C2087,P1061,"Books & Media Item 1","Books & Media",2026-06-08,2,1059.61,2119.21,0.01,"Debit Card",3,Pune,2021,0,"No Return",0,0,Brown,0.2
+ORD11631,C2088,P1026,"Fashion Item 11",Fashion,2025-07-15,2,2695.64,5391.27,0.24,"Net Banking",10,Kolkata,2025,1,"Wrong Item Delivered",5391.27,4,Blue,0.42
+ORD10291,C2088,P1002,"Electronics Item 2",Electronics,2025-11-21,2,10851.11,21702.22,0.21,COD,8,Kolkata,2025,0,"No Return",0,0,White,1.77
+ORD11309,C2089,P1097,"Toys & Games Item 7","Toys & Games",2025-10-21,1,2503.78,2503.78,0.07,"Debit Card",6,Kolkata,2021,1,"Better Price Found",2503.78,23,Green,0.86
+ORD10089,C2089,P1012,"Electronics Item 12",Electronics,2026-05-14,1,11636.87,11636.87,0.17,UPI,8,Kolkata,2021,1,"Changed Mind",11636.87,23,Black,1.71
+ORD11543,C2090,P1107,"Grocery Item 2",Grocery,2026-05-01,2,94.56,189.13,0.21,COD,4,Chennai,2025,0,"No Return",0,0,Grey,0.88
+ORD11460,C2090,P1004,"Electronics Item 4",Electronics,2026-02-10,3,10132.43,30397.3,0.2,"Debit Card",10,Chennai,2025,1,"Changed Mind",30397.3,13,Brown,2.1
+ORD11143,C2090,P1014,"Electronics Item 14",Electronics,2026-06-24,1,5902.33,5902.33,0.03,"Debit Card",8,Chennai,2025,0,"No Return",0,0,White,1.42
+ORD10833,C2090,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-07-07,3,5376.48,16129.44,0.21,"Credit Card",2,Chennai,2025,1,"Size/Fit Issue",16129.44,17,Red,2.11
+ORD10334,C2090,P1031,"Home & Kitchen Item 1","Home & Kitchen",2026-03-31,2,1793.02,3586.05,0.1,"Credit Card",2,Chennai,2025,0,"No Return",0,0,Green,2.38
+ORD10449,C2091,P1077,"Beauty & Personal Item 2","Beauty & Personal",2025-07-07,1,940.68,940.68,0.05,COD,8,Chennai,2024,0,"No Return",0,0,White,0.22
+ORD10392,C2093,P1105,"Toys & Games Item 15","Toys & Games",2025-08-31,3,3917.9,11753.69,0.1,COD,8,Chennai,2025,1,"Changed Mind",11753.69,10,Red,0.77
+ORD10274,C2093,P1064,"Books & Media Item 4","Books & Media",2025-09-21,1,290.81,290.81,0.2,"Credit Card",2,Chennai,2025,0,"No Return",0,0,Red,0.06
+ORD11349,C2094,P1063,"Books & Media Item 3","Books & Media",2025-08-16,3,288.58,865.73,0.04,UPI,10,Bengaluru,2022,0,"No Return",0,0,Navy,0.08
+ORD11238,C2094,P1114,"Grocery Item 9",Grocery,2026-01-01,3,123.58,370.73,0.24,UPI,4,Bengaluru,2022,0,"No Return",0,0,Brown,0.99
+ORD11512,C2095,P1092,"Toys & Games Item 2","Toys & Games",2025-07-07,1,272.93,272.93,0.22,"Credit Card",6,Pune,2024,1,"Duplicate Order",272.93,24,Brown,0.99
+ORD11368,C2095,P1003,"Electronics Item 3",Electronics,2026-06-12,3,4612.85,13838.56,0.11,"Credit Card",6,Pune,2024,0,"No Return",0,0,Blue,1.93
+ORD10705,C2095,P1064,"Books & Media Item 4","Books & Media",2026-01-20,1,283.54,283.54,0.22,UPI,5,Pune,2024,0,"No Return",0,0,Red,0.06
+ORD10540,C2095,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-02-26,3,6752.64,20257.93,0.08,UPI,2,Pune,2024,0,"No Return",0,0,Pink,2.53
+ORD10733,C2096,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-04-25,2,2181.92,4363.85,0.11,"Debit Card",6,Bengaluru,2025,1,"Quality Not as Expected",4363.85,5,Brown,2.26
+ORD10203,C2096,P1037,"Home & Kitchen Item 7","Home & Kitchen",2025-11-17,3,2048.39,6145.17,0.01,COD,4,Bengaluru,2025,0,"No Return",0,0,Grey,2.54
+ORD10136,C2097,P1073,"Books & Media Item 13","Books & Media",2025-11-01,2,1362.17,2724.34,0.02,UPI,3,Chennai,2024,1,"Wrong Item Delivered",2724.34,13,Pink,0.29
+ORD10511,C2098,P1016,"Fashion Item 1",Fashion,2025-10-10,1,619.89,619.89,0.15,UPI,8,Mumbai,2023,0,"No Return",0,0,Navy,0.29
+ORD10959,C2099,P1091,"Toys & Games Item 1","Toys & Games",2026-03-12,1,1106.54,1106.54,0.16,"Net Banking",7,Chennai,2022,0,"No Return",0,0,Grey,0.82
+ORD10206,C2100,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-09-08,1,4288.5,4288.5,0.23,UPI,10,Pune,2025,0,"No Return",0,0,Navy,1.39
+ORD10123,C2100,P1008,"Electronics Item 8",Electronics,2026-04-02,2,10861.64,21723.29,0.05,"Debit Card",3,Pune,2025,0,"No Return",0,0,Brown,1.95
+ORD11354,C2102,P1058,"Sports & Fitness Item 13","Sports & Fitness",2026-03-01,1,3997.98,3997.98,0.2,"Debit Card",5,Ahmedabad,2024,0,"No Return",0,0,Brown,1.14
+ORD11077,C2102,P1100,"Toys & Games Item 10","Toys & Games",2025-09-13,2,2359.74,4719.48,0.21,UPI,10,Ahmedabad,2024,0,"No Return",0,0,White,0.75
+ORD10972,C2102,P1086,"Beauty & Personal Item 11","Beauty & Personal",2026-02-06,2,2665.46,5330.91,0.01,UPI,2,Ahmedabad,2024,0,"No Return",0,0,White,0.1
+ORD10668,C2102,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-11-01,3,5179.62,15538.85,0.07,"Debit Card",5,Ahmedabad,2024,0,"No Return",0,0,Navy,1.39
+ORD10782,C2103,P1025,"Fashion Item 10",Fashion,2025-07-14,3,438.29,1314.87,0.11,"Net Banking",9,Hyderabad,2025,0,"No Return",0,0,White,0.29
+ORD11085,C2105,P1043,"Home & Kitchen Item 13","Home & Kitchen",2026-05-06,3,5930.73,17792.18,0.16,"Debit Card",6,Delhi,2023,0,"No Return",0,0,Grey,2.48
+ORD10217,C2105,P1104,"Toys & Games Item 14","Toys & Games",2026-05-15,3,2035.8,6107.4,0.1,COD,2,Delhi,2023,0,"No Return",0,0,Beige,0.64
+ORD10533,C2106,P1004,"Electronics Item 4",Electronics,2026-04-12,2,10259.09,20518.17,0.19,COD,5,Kolkata,2021,0,"No Return",0,0,Brown,2.1
+ORD10278,C2106,P1116,"Grocery Item 11",Grocery,2026-05-02,1,914.56,914.56,0.18,COD,10,Kolkata,2021,0,"No Return",0,0,White,0.56
+ORD11451,C2107,P1063,"Books & Media Item 3","Books & Media",2026-01-31,2,270.54,541.08,0.1,"Credit Card",9,Hyderabad,2023,0,"No Return",0,0,Navy,0.08
+ORD10283,C2108,P1091,"Toys & Games Item 1","Toys & Games",2026-03-26,2,1238.27,2476.54,0.06,"Net Banking",6,Hyderabad,2022,0,"No Return",0,0,Grey,0.82
+ORD10997,C2109,P1096,"Toys & Games Item 6","Toys & Games",2025-12-15,2,4203.27,8406.54,0.03,"Credit Card",3,Bengaluru,2021,0,"No Return",0,0,Blue,0.51
+ORD11259,C2111,P1054,"Sports & Fitness Item 9","Sports & Fitness",2025-10-22,2,1403.34,2806.67,0.22,"Credit Card",5,Ahmedabad,2025,0,"No Return",0,0,Black,1.32
+ORD10932,C2111,P1109,"Grocery Item 4",Grocery,2026-02-26,2,299,597.99,0.11,"Debit Card",4,Ahmedabad,2025,0,"No Return",0,0,White,0.55
+ORD10125,C2111,P1084,"Beauty & Personal Item 9","Beauty & Personal",2026-04-04,1,2740.34,2740.34,0.11,"Net Banking",3,Ahmedabad,2025,0,"No Return",0,0,Navy,0.1
+ORD11081,C2112,P1100,"Toys & Games Item 10","Toys & Games",2026-04-21,3,2957.14,8871.42,0.01,"Credit Card",2,Delhi,2024,0,"No Return",0,0,White,0.75
+ORD10595,C2113,P1028,"Fashion Item 13",Fashion,2025-11-25,1,1649.98,1649.98,0.13,UPI,7,Pune,2025,0,"No Return",0,0,Beige,0.48
+ORD10481,C2113,P1020,"Fashion Item 5",Fashion,2025-12-02,1,684.14,684.14,0.17,"Debit Card",3,Pune,2025,0,"No Return",0,0,Navy,0.12
+ORD10460,C2113,P1017,"Fashion Item 2",Fashion,2026-01-04,3,677.96,2033.88,0.04,COD,10,Pune,2025,0,"No Return",0,0,Grey,0.2
+ORD11539,C2114,P1113,"Grocery Item 8",Grocery,2025-10-21,3,470.06,1410.19,0.16,"Credit Card",6,Hyderabad,2024,0,"No Return",0,0,Brown,0.51
+ORD11145,C2114,P1077,"Beauty & Personal Item 2","Beauty & Personal",2026-02-07,2,752.54,1505.09,0.24,"Debit Card",3,Hyderabad,2024,1,"Size/Fit Issue",1505.09,24,White,0.22
+ORD10820,C2114,P1015,"Electronics Item 15",Electronics,2025-11-18,3,15564.62,46693.85,0.1,"Net Banking",7,Hyderabad,2024,0,"No Return",0,0,Grey,1.46
+ORD10774,C2114,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-04-06,2,6972.84,13945.68,0.05,"Debit Card",6,Hyderabad,2024,1,"Defective Product",13945.68,7,Pink,2.53
+ORD10762,C2114,P1024,"Fashion Item 9",Fashion,2025-12-22,3,2452.39,7357.18,0.1,"Credit Card",2,Hyderabad,2024,0,"No Return",0,0,Blue,0.12
+ORD11319,C2116,P1083,"Beauty & Personal Item 8","Beauty & Personal",2025-12-11,2,603.39,1206.77,0.19,UPI,4,Hyderabad,2022,0,"No Return",0,0,Brown,0.5
+ORD11413,C2117,P1063,"Books & Media Item 3","Books & Media",2025-11-28,3,282.56,847.69,0.06,COD,3,Mumbai,2021,0,"No Return",0,0,Navy,0.08
+ORD11187,C2117,P1029,"Fashion Item 14",Fashion,2025-09-17,2,2851.08,5702.15,0.04,"Credit Card",2,Mumbai,2021,1,"Duplicate Order",5702.15,22,Grey,0.28
+ORD10568,C2117,P1011,"Electronics Item 11",Electronics,2025-07-07,3,9763.91,29291.72,0.13,"Debit Card",2,Mumbai,2021,0,"No Return",0,0,Red,1.71
+ORD10468,C2117,P1025,"Fashion Item 10",Fashion,2025-10-20,3,467.84,1403.51,0.05,COD,10,Mumbai,2021,0,"No Return",0,0,White,0.29
+ORD11064,C2118,P1077,"Beauty & Personal Item 2","Beauty & Personal",2026-05-08,3,910.97,2732.92,0.08,"Debit Card",6,Pune,2022,0,"No Return",0,0,White,0.22
+ORD10980,C2119,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-03-19,3,2570.62,7711.87,0.24,"Net Banking",6,Bengaluru,2025,1,"Defective Product",7711.87,7,Brown,0.04
+ORD10484,C2119,P1005,"Electronics Item 5",Electronics,2025-11-16,3,2817.11,8451.33,0.04,UPI,3,Bengaluru,2025,0,"No Return",0,0,Navy,1.75
+ORD10213,C2119,P1020,"Fashion Item 5",Fashion,2025-08-28,1,824.27,824.27,0,"Net Banking",2,Bengaluru,2025,1,"Defective Product",824.27,14,Navy,0.12
+ORD10192,C2119,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-04-03,3,2963.92,8891.75,0.13,"Net Banking",8,Bengaluru,2025,0,"No Return",0,0,Beige,2.2
+ORD11596,C2120,P1003,"Electronics Item 3",Electronics,2026-06-10,2,4198.21,8396.43,0.19,"Credit Card",5,Ahmedabad,2021,0,"No Return",0,0,Blue,1.93
+ORD11095,C2120,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-08-09,1,6282.41,6282.41,0,UPI,5,Ahmedabad,2021,0,"No Return",0,0,Blue,1.4
+ORD11411,C2121,P1112,"Grocery Item 7",Grocery,2026-02-22,3,488.9,1466.69,0.16,"Debit Card",9,Hyderabad,2021,0,"No Return",0,0,Blue,0.49
+ORD11404,C2121,P1064,"Books & Media Item 4","Books & Media",2026-02-05,3,359.87,1079.62,0.01,"Net Banking",2,Hyderabad,2021,1,"Quality Not as Expected",1079.62,5,Red,0.06
+ORD11135,C2122,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-05-16,2,1834.52,3669.05,0.09,"Net Banking",8,Ahmedabad,2022,0,"No Return",0,0,Beige,2.44
+ORD10288,C2122,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-05-04,3,4878.06,14634.17,0.04,"Debit Card",10,Ahmedabad,2022,0,"No Return",0,0,Pink,1.41
+ORD10953,C2123,P1107,"Grocery Item 2",Grocery,2025-08-18,1,108.93,108.93,0.09,"Credit Card",6,Ahmedabad,2025,0,"No Return",0,0,Grey,0.88
+ORD10514,C2123,P1064,"Books & Media Item 4","Books & Media",2026-06-04,2,312.62,625.24,0.14,"Debit Card",10,Ahmedabad,2025,0,"No Return",0,0,Red,0.06
+ORD10804,C2124,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-01-22,3,3271.94,9815.81,0.21,"Net Banking",9,Kolkata,2024,0,"No Return",0,0,Pink,1.27
+ORD11634,C2125,P1094,"Toys & Games Item 4","Toys & Games",2026-06-04,1,241.54,241.54,0.15,UPI,5,Pune,2025,1,"Size/Fit Issue",241.54,4,Red,0.73
+ORD10562,C2125,P1087,"Beauty & Personal Item 12","Beauty & Personal",2026-03-16,3,2271.93,6815.79,0.11,UPI,4,Pune,2025,0,"No Return",0,0,Navy,0.38
+ORD11032,C2127,P1069,"Books & Media Item 9","Books & Media",2025-10-27,2,964.69,1929.38,0.25,"Debit Card",6,Ahmedabad,2024,0,"No Return",0,0,Brown,0.37
+ORD10911,C2127,P1027,"Fashion Item 12",Fashion,2025-11-29,3,3113.86,9341.59,0.2,"Credit Card",8,Ahmedabad,2024,1,"Size/Fit Issue",9341.59,6,Blue,0.17
+ORD10711,C2127,P1029,"Fashion Item 14",Fashion,2025-10-22,3,2375.9,7127.69,0.2,COD,2,Ahmedabad,2024,1,"Size/Fit Issue",7127.69,5,Grey,0.28
+ORD10362,C2127,P1057,"Sports & Fitness Item 12","Sports & Fitness",2026-03-30,2,3631.45,7262.89,0.03,"Credit Card",9,Ahmedabad,2024,1,"Better Price Found",7262.89,25,Beige,1.03
+ORD10100,C2127,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-09-08,1,3872.64,3872.64,0.23,"Debit Card",2,Ahmedabad,2024,0,"No Return",0,0,Black,2.5
+ORD11132,C2128,P1053,"Sports & Fitness Item 8","Sports & Fitness",2025-09-15,2,5747.04,11494.09,0.17,"Debit Card",6,Chennai,2022,0,"No Return",0,0,Blue,1.06
+ORD11040,C2128,P1047,"Sports & Fitness Item 2","Sports & Fitness",2026-03-18,1,2025.14,2025.14,0.22,"Debit Card",3,Chennai,2022,0,"No Return",0,0,Brown,1.11
+ORD10698,C2128,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-04-07,1,2638.27,2638.27,0.22,"Net Banking",4,Chennai,2022,1,"Better Price Found",2638.27,23,Brown,0.04
+ORD10645,C2128,P1100,"Toys & Games Item 10","Toys & Games",2025-09-29,3,2449.35,7348.04,0.18,"Credit Card",2,Chennai,2022,1,"Wrong Item Delivered",7348.04,17,White,0.75
+ORD11580,C2129,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-04-09,1,1283.67,1283.67,0.22,"Net Banking",3,Chennai,2025,1,"Wrong Item Delivered",1283.67,11,Brown,0.09
+ORD11445,C2129,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-05-18,2,1779.41,3558.82,0.14,COD,7,Chennai,2025,1,"Duplicate Order",3558.82,8,Grey,2.54
+ORD10681,C2129,P1060,"Sports & Fitness Item 15","Sports & Fitness",2026-02-27,1,5905.47,5905.47,0.06,"Credit Card",9,Chennai,2025,0,"No Return",0,0,Blue,1.4
+ORD10180,C2129,P1011,"Electronics Item 11",Electronics,2025-11-26,1,9090.53,9090.53,0.19,"Credit Card",4,Chennai,2025,1,"Defective Product",9090.53,21,Red,1.71
+ORD10010,C2129,P1093,"Toys & Games Item 3","Toys & Games",2026-02-19,1,1168.44,1168.44,0.13,COD,2,Chennai,2025,1,"Damaged in Transit",1168.44,7,White,0.66
+ORD10908,C2130,P1038,"Home & Kitchen Item 8","Home & Kitchen",2026-04-12,3,5920.93,17762.8,0.13,UPI,10,Ahmedabad,2022,0,"No Return",0,0,Red,2.11
+ORD10789,C2130,P1039,"Home & Kitchen Item 9","Home & Kitchen",2026-05-02,1,1776.84,1776.84,0.17,COD,7,Ahmedabad,2022,0,"No Return",0,0,Red,2.23
+ORD11211,C2131,P1068,"Books & Media Item 8","Books & Media",2026-04-01,2,1126.42,2252.84,0.15,UPI,10,Chennai,2024,0,"No Return",0,0,Green,0.5
+ORD10840,C2131,P1100,"Toys & Games Item 10","Toys & Games",2025-08-09,1,2837.66,2837.66,0.05,COD,5,Chennai,2024,0,"No Return",0,0,White,0.75
+ORD10579,C2131,P1106,"Grocery Item 1",Grocery,2026-02-09,3,717.2,2151.61,0.13,"Credit Card",8,Chennai,2024,0,"No Return",0,0,Blue,0.58
+ORD10390,C2131,P1029,"Fashion Item 14",Fashion,2026-02-25,3,2346.2,7038.59,0.21,"Debit Card",9,Chennai,2024,0,"No Return",0,0,Grey,0.28
+ORD11563,C2132,P1064,"Books & Media Item 4","Books & Media",2026-06-25,1,352.6,352.6,0.03,"Net Banking",9,Delhi,2023,0,"No Return",0,0,Red,0.06
+ORD10349,C2132,P1074,"Books & Media Item 14","Books & Media",2026-06-05,3,540.6,1621.8,0.08,COD,3,Delhi,2023,0,"No Return",0,0,Red,0.61
+ORD10299,C2132,P1044,"Home & Kitchen Item 14","Home & Kitchen",2025-12-26,2,1895,3790,0.06,"Net Banking",6,Delhi,2023,0,"No Return",0,0,Beige,2.44
+ORD11333,C2133,P1025,"Fashion Item 10",Fashion,2025-07-01,1,487.54,487.54,0.01,"Debit Card",5,Hyderabad,2023,1,"Wrong Item Delivered",487.54,11,White,0.29
+ORD10909,C2133,P1054,"Sports & Fitness Item 9","Sports & Fitness",2026-04-28,3,1385.35,4156.04,0.23,"Debit Card",9,Hyderabad,2023,0,"No Return",0,0,Black,1.32
+ORD10626,C2133,P1114,"Grocery Item 9",Grocery,2025-11-18,3,159.35,478.04,0.02,"Net Banking",10,Hyderabad,2023,0,"No Return",0,0,Brown,0.99
+ORD10356,C2133,P1031,"Home & Kitchen Item 1","Home & Kitchen",2026-04-16,2,1673.49,3346.98,0.16,UPI,8,Hyderabad,2023,0,"No Return",0,0,Green,2.38
+ORD11248,C2134,P1077,"Beauty & Personal Item 2","Beauty & Personal",2025-08-27,2,841.66,1683.32,0.15,"Credit Card",2,Kolkata,2023,0,"No Return",0,0,White,0.22
+ORD10126,C2135,P1084,"Beauty & Personal Item 9","Beauty & Personal",2026-01-03,3,2617.18,7851.53,0.15,COD,10,Delhi,2022,0,"No Return",0,0,Navy,0.1
+ORD11184,C2136,P1039,"Home & Kitchen Item 9","Home & Kitchen",2026-01-04,3,2097.95,6293.86,0.02,UPI,9,Bengaluru,2022,0,"No Return",0,0,Red,2.23
+ORD10343,C2136,P1099,"Toys & Games Item 9","Toys & Games",2025-10-14,2,2220.97,4441.95,0.21,"Net Banking",8,Bengaluru,2022,0,"No Return",0,0,Pink,0.8
+ORD11121,C2138,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-01-18,2,1444.84,2889.67,0.12,"Debit Card",7,Hyderabad,2021,0,"No Return",0,0,Navy,2.66
+ORD10784,C2138,P1057,"Sports & Fitness Item 12","Sports & Fitness",2025-08-21,1,3406.82,3406.82,0.09,"Credit Card",3,Hyderabad,2021,1,"Quality Not as Expected",3406.82,24,Beige,1.03
+ORD10613,C2138,P1073,"Books & Media Item 13","Books & Media",2025-12-06,1,1125.88,1125.88,0.19,UPI,6,Hyderabad,2021,0,"No Return",0,0,Pink,0.29
+ORD10209,C2138,P1003,"Electronics Item 3",Electronics,2025-09-25,1,4146.38,4146.38,0.2,UPI,8,Hyderabad,2021,1,"Quality Not as Expected",4146.38,17,Blue,1.93
+ORD11482,C2140,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-09-22,1,2841.22,2841.22,0.16,"Debit Card",4,Kolkata,2025,0,"No Return",0,0,Brown,0.04
+ORD10815,C2140,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-06-18,3,1264.23,3792.7,0.23,"Debit Card",3,Kolkata,2025,0,"No Return",0,0,Navy,2.66
+ORD10345,C2140,P1025,"Fashion Item 10",Fashion,2026-03-21,3,438.29,1314.87,0.11,COD,8,Kolkata,2025,0,"No Return",0,0,White,0.29
+ORD10942,C2141,P1099,"Toys & Games Item 9","Toys & Games",2025-12-30,1,2164.75,2164.75,0.23,COD,2,Ahmedabad,2024,1,"Better Price Found",2164.75,19,Pink,0.8
+ORD10859,C2141,P1093,"Toys & Games Item 3","Toys & Games",2025-11-27,1,1249.03,1249.03,0.07,COD,6,Ahmedabad,2024,0,"No Return",0,0,White,0.66
+ORD10974,C2142,P1012,"Electronics Item 12",Electronics,2025-08-01,3,11356.46,34069.38,0.19,UPI,3,Mumbai,2022,0,"No Return",0,0,Black,1.71
+ORD10922,C2142,P1075,"Books & Media Item 15","Books & Media",2026-04-05,2,267.91,535.82,0.11,UPI,4,Mumbai,2022,0,"No Return",0,0,Grey,0.705
+ORD10722,C2143,P1069,"Books & Media Item 9","Books & Media",2026-03-23,3,977.55,2932.65,0.24,UPI,10,Pune,2024,0,"No Return",0,0,Brown,0.37
+ORD10719,C2143,P1062,"Books & Media Item 2","Books & Media",2026-01-01,2,942.59,1885.18,0.19,COD,5,Pune,2024,0,"No Return",0,0,Grey,0.26
+ORD10642,C2143,P1012,"Electronics Item 12",Electronics,2026-04-08,2,11636.87,23273.73,0.17,"Debit Card",8,Pune,2024,0,"No Return",0,0,Black,1.71
+ORD10052,C2143,P1021,"Fashion Item 6",Fashion,2026-05-11,2,624.65,1249.3,0.01,"Credit Card",10,Pune,2024,0,"No Return",0,0,Green,0.69
+ORD11070,C2144,P1005,"Electronics Item 5",Electronics,2025-07-04,3,2846.46,8539.37,0.03,"Debit Card",5,Mumbai,2025,0,"No Return",0,0,Navy,1.75
+ORD10290,C2145,P1094,"Toys & Games Item 4","Toys & Games",2026-05-22,1,281.32,281.32,0.01,UPI,9,Pune,2024,1,"Changed Mind",281.32,14,Red,0.73
+ORD10513,C2146,P1048,"Sports & Fitness Item 3","Sports & Fitness",2025-07-12,1,5030.5,5030.5,0.01,"Debit Card",7,Mumbai,2023,0,"No Return",0,0,Pink,1.41
+ORD11425,C2147,P1080,"Beauty & Personal Item 5","Beauty & Personal",2025-08-06,3,2632.52,7897.56,0.09,"Net Banking",10,Chennai,2024,0,"No Return",0,0,Brown,0.705
+ORD11239,C2147,P1062,"Books & Media Item 2","Books & Media",2026-04-08,3,1024.05,3072.14,0.12,"Debit Card",5,Chennai,2024,0,"No Return",0,0,Grey,0.26
+ORD11124,C2147,P1067,"Books & Media Item 7","Books & Media",2025-12-23,1,651.59,651.59,0.22,"Net Banking",5,Chennai,2024,0,"No Return",0,0,Blue,0.29
+ORD10057,C2147,P1012,"Electronics Item 12",Electronics,2026-03-08,3,10655.44,31966.33,0.24,"Debit Card",8,Chennai,2024,0,"No Return",0,0,Black,1.71
+ORD11444,C2148,P1062,"Books & Media Item 2","Books & Media",2026-01-10,3,977.5,2932.5,0.16,"Net Banking",8,Pune,2025,0,"No Return",0,0,Grey,0.26
+ORD10573,C2148,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-09-06,2,4425.87,8851.74,0.12,COD,3,Pune,2025,0,"No Return",0,0,Black,2.5
+ORD10404,C2148,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-03-02,2,1542.97,3085.94,0.1,"Debit Card",2,Pune,2025,0,"No Return",0,0,Black,1.06
+ORD10740,C2149,P1003,"Electronics Item 3",Electronics,2025-11-06,3,3990.89,11972.68,0.23,COD,2,Hyderabad,2024,0,"No Return",0,0,Blue,1.93
+ORD10384,C2149,P1117,"Grocery Item 12",Grocery,2026-02-27,1,188.18,188.18,0.22,"Net Banking",5,Hyderabad,2024,0,"No Return",0,0,Beige,0.49
+ORD11288,C2150,P1002,"Electronics Item 2",Electronics,2025-10-15,1,13735.58,13735.58,0,"Net Banking",5,Hyderabad,2023,0,"No Return",0,0,White,1.77
+ORD11651,C2151,P1084,"Beauty & Personal Item 9","Beauty & Personal",2026-02-03,2,2678.76,5357.51,0.13,"Debit Card",9,Pune,2024,0,"No Return",0,0,Navy,0.1
+ORD11649,C2151,P1026,"Fashion Item 11",Fashion,2025-10-03,2,2837.51,5675.02,0.2,"Debit Card",5,Pune,2024,0,"No Return",0,0,Blue,0.42
+ORD11485,C2151,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-02-03,1,2279.99,2279.99,0.07,COD,3,Pune,2024,0,"No Return",0,0,Brown,2.26
+ORD10712,C2151,P1104,"Toys & Games Item 14","Toys & Games",2025-07-30,3,1786.98,5360.94,0.21,"Debit Card",6,Pune,2024,1,"Quality Not as Expected",5360.94,11,Beige,0.64
+ORD11016,C2152,P1064,"Books & Media Item 4","Books & Media",2026-04-06,3,294.44,883.33,0.19,"Credit Card",10,Mumbai,2024,0,"No Return",0,0,Red,0.06
+ORD10919,C2152,P1027,"Fashion Item 12",Fashion,2025-10-25,2,3814.48,7628.97,0.02,"Credit Card",6,Mumbai,2024,1,"Duplicate Order",7628.97,8,Blue,0.17
+ORD10693,C2152,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-03-31,1,2093.95,2093.95,0.14,"Debit Card",3,Mumbai,2024,0,"No Return",0,0,White,2.65
+ORD10353,C2152,P1008,"Electronics Item 8",Electronics,2025-11-06,1,8689.32,8689.32,0.24,UPI,10,Mumbai,2024,1,"Better Price Found",8689.32,23,Brown,1.95
+ORD11646,C2153,P1064,"Books & Media Item 4","Books & Media",2026-01-29,3,298.08,894.23,0.18,COD,3,Kolkata,2024,0,"No Return",0,0,Red,0.06
+ORD11279,C2153,P1058,"Sports & Fitness Item 13","Sports & Fitness",2025-08-08,3,4147.9,12443.7,0.17,UPI,5,Kolkata,2024,1,"Quality Not as Expected",12443.7,7,Brown,1.14
+ORD10542,C2154,P1066,"Books & Media Item 6","Books & Media",2026-02-02,2,1169.64,2339.28,0.2,"Debit Card",9,Bengaluru,2024,0,"No Return",0,0,Black,0.57
+ORD10410,C2154,P1109,"Grocery Item 4",Grocery,2025-10-24,1,278.84,278.84,0.17,"Debit Card",2,Bengaluru,2024,0,"No Return",0,0,White,0.55
+ORD10285,C2154,P1109,"Grocery Item 4",Grocery,2026-05-30,2,278.84,557.68,0.17,UPI,5,Bengaluru,2024,1,"Damaged in Transit",557.68,17,White,0.55
+ORD10253,C2154,P1069,"Books & Media Item 9","Books & Media",2026-06-29,1,1131.9,1131.9,0.12,"Debit Card",3,Bengaluru,2024,0,"No Return",0,0,Brown,0.37
+ORD10129,C2155,P1057,"Sports & Fitness Item 12","Sports & Fitness",2026-02-04,1,2807.82,2807.82,0.25,"Net Banking",7,Bengaluru,2025,0,"No Return",0,0,Beige,1.03
+ORD10801,C2156,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-01-27,3,2604.45,7813.34,0.23,"Net Banking",7,Mumbai,2024,0,"No Return",0,0,Brown,0.04
+ORD10154,C2156,P1115,"Grocery Item 10",Grocery,2026-01-15,3,981.09,2943.26,0.03,UPI,6,Mumbai,2024,0,"No Return",0,0,Blue,0.46
+ORD10955,C2157,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-01-21,1,7271.59,7271.59,0.19,"Credit Card",8,Mumbai,2021,0,"No Return",0,0,Black,1.26
+ORD10701,C2157,P1099,"Toys & Games Item 9","Toys & Games",2025-12-12,1,2389.66,2389.66,0.15,COD,9,Mumbai,2021,0,"No Return",0,0,Pink,0.8
+ORD10261,C2157,P1061,"Books & Media Item 1","Books & Media",2026-03-11,2,1027.5,2055,0.04,"Net Banking",4,Mumbai,2021,1,"Changed Mind",2055,13,Brown,0.2
+ORD10495,C2159,P1120,"Grocery Item 15",Grocery,2025-08-28,3,427.52,1282.56,0.12,UPI,4,Ahmedabad,2022,0,"No Return",0,0,Navy,0.65
+ORD10233,C2159,P1083,"Beauty & Personal Item 8","Beauty & Personal",2025-10-04,3,625.73,1877.2,0.16,"Net Banking",8,Ahmedabad,2022,0,"No Return",0,0,Brown,0.5
+ORD10189,C2159,P1068,"Books & Media Item 8","Books & Media",2025-11-28,1,1033.66,1033.66,0.22,COD,8,Ahmedabad,2022,0,"No Return",0,0,Green,0.5
+ORD10065,C2159,P1090,"Beauty & Personal Item 15","Beauty & Personal",2025-12-04,1,1504.01,1504.01,0.11,COD,5,Ahmedabad,2022,0,"No Return",0,0,White,0.3
+ORD10093,C2160,P1063,"Books & Media Item 3","Books & Media",2025-08-11,1,231.46,231.46,0.23,COD,4,Mumbai,2023,0,"No Return",0,0,Navy,0.08
+ORD11052,C2161,P1041,"Home & Kitchen Item 11","Home & Kitchen",2025-07-21,1,2313.09,2313.09,0.05,COD,5,Pune,2023,0,"No Return",0,0,White,2.65
+ORD10669,C2161,P1107,"Grocery Item 2",Grocery,2026-02-24,2,93.37,186.73,0.22,COD,9,Pune,2023,1,"Duplicate Order",186.73,3,Grey,0.88
+ORD10452,C2161,P1111,"Grocery Item 6",Grocery,2026-01-26,3,422.78,1268.33,0.21,"Net Banking",10,Pune,2023,0,"No Return",0,0,Green,0.12
+ORD11584,C2162,P1110,"Grocery Item 5",Grocery,2025-10-20,3,626.73,1880.18,0.06,"Credit Card",8,Hyderabad,2024,0,"No Return",0,0,Black,0.49
+ORD10655,C2162,P1116,"Grocery Item 11",Grocery,2026-05-23,2,1104.17,2208.33,0.01,"Net Banking",10,Hyderabad,2024,0,"No Return",0,0,White,0.56
+ORD11385,C2163,P1039,"Home & Kitchen Item 9","Home & Kitchen",2025-09-17,1,1605.58,1605.58,0.25,UPI,7,Kolkata,2023,0,"No Return",0,0,Red,2.23
+ORD10713,C2163,P1118,"Grocery Item 13",Grocery,2025-07-06,2,488.88,977.77,0.19,COD,4,Kolkata,2023,0,"No Return",0,0,Navy,0.27
+ORD11470,C2164,P1007,"Electronics Item 7",Electronics,2026-02-24,2,4341.4,8682.8,0.15,UPI,4,Pune,2023,0,"No Return",0,0,Brown,2.12
+ORD10748,C2164,P1116,"Grocery Item 11",Grocery,2026-02-16,3,1048.4,3145.2,0.06,"Net Banking",3,Pune,2023,0,"No Return",0,0,White,0.56
+ORD10403,C2164,P1032,"Home & Kitchen Item 2","Home & Kitchen",2025-07-28,3,4931.09,14793.28,0.14,"Credit Card",6,Pune,2023,0,"No Return",0,0,Blue,2.87
+ORD11490,C2165,P1095,"Toys & Games Item 5","Toys & Games",2025-08-20,2,1056.6,2113.2,0.21,"Net Banking",2,Pune,2023,0,"No Return",0,0,Red,0.72
+ORD11268,C2165,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-08-06,3,1593.8,4781.4,0.2,"Credit Card",8,Pune,2023,0,"No Return",0,0,Green,2.38
+ORD11209,C2166,P1086,"Beauty & Personal Item 11","Beauty & Personal",2026-03-03,2,2207.75,4415.5,0.18,UPI,4,Delhi,2024,0,"No Return",0,0,White,0.1
+ORD11165,C2166,P1112,"Grocery Item 7",Grocery,2025-07-15,2,582.02,1164.04,0,UPI,4,Delhi,2024,0,"No Return",0,0,Blue,0.49
+ORD10564,C2166,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-06-28,2,4396.18,8792.37,0.09,"Debit Card",10,Delhi,2024,0,"No Return",0,0,Blue,1.12
+ORD11550,C2167,P1001,"Electronics Item 1",Electronics,2026-04-30,2,9399.42,18798.84,0.22,"Net Banking",3,Mumbai,2025,1,"Damaged in Transit",18798.84,17,Red,1.9
+ORD11390,C2167,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-02-11,3,3414.31,10242.93,0.02,COD,4,Mumbai,2025,1,"Size/Fit Issue",10242.93,14,Grey,0.27
+ORD11640,C2168,P1030,"Fashion Item 15",Fashion,2025-08-25,2,973.32,1946.64,0.01,COD,7,Mumbai,2023,0,"No Return",0,0,Grey,0.34
+ORD11193,C2168,P1120,"Grocery Item 15",Grocery,2025-07-28,2,369.22,738.45,0.24,UPI,4,Mumbai,2023,0,"No Return",0,0,Navy,0.65
+ORD11012,C2168,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-03-30,3,3561.85,10685.56,0.14,"Debit Card",7,Mumbai,2023,0,"No Return",0,0,Pink,1.27
+ORD10888,C2168,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-03-26,1,2020.91,2020.91,0.17,"Debit Card",9,Mumbai,2023,0,"No Return",0,0,White,2.65
+ORD10182,C2168,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-06-23,1,3505.41,3505.41,0.1,"Net Banking",5,Mumbai,2023,1,"Size/Fit Issue",3505.41,6,White,0.85
+ORD10848,C2169,P1117,"Grocery Item 12",Grocery,2025-09-15,1,234.02,234.02,0.03,COD,2,Hyderabad,2021,0,"No Return",0,0,Beige,0.49
+ORD10515,C2169,P1066,"Books & Media Item 6","Books & Media",2026-01-26,3,1403.57,4210.7,0.04,COD,9,Hyderabad,2021,0,"No Return",0,0,Black,0.57
+ORD11231,C2170,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-02-21,1,2997.98,2997.98,0.12,COD,3,Mumbai,2021,0,"No Return",0,0,Beige,2.2
+ORD10351,C2170,P1060,"Sports & Fitness Item 15","Sports & Fitness",2026-06-12,3,4711.81,14135.42,0.25,UPI,2,Mumbai,2021,0,"No Return",0,0,Blue,1.4
+ORD10260,C2170,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-06-14,3,1532.13,4596.39,0.24,"Debit Card",9,Mumbai,2021,0,"No Return",0,0,Beige,2.44
+ORD10227,C2170,P1107,"Grocery Item 2",Grocery,2026-05-16,1,107.73,107.73,0.1,UPI,6,Mumbai,2021,0,"No Return",0,0,Grey,0.88
+ORD11645,C2171,P1079,"Beauty & Personal Item 4","Beauty & Personal",2025-07-31,3,366.82,1100.46,0.24,"Credit Card",10,Hyderabad,2022,0,"No Return",0,0,Beige,0.22
+ORD11374,C2171,P1043,"Home & Kitchen Item 13","Home & Kitchen",2025-08-28,3,6777.97,20333.92,0.04,COD,7,Hyderabad,2022,0,"No Return",0,0,Grey,2.48
+ORD10625,C2171,P1046,"Sports & Fitness Item 1","Sports & Fitness",2025-10-06,1,1577.26,1577.26,0.08,"Credit Card",3,Hyderabad,2022,1,"Duplicate Order",1577.26,25,Black,1.06
+ORD11509,C2172,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-06-21,1,4686.04,4686.04,0.03,"Debit Card",8,Mumbai,2025,0,"No Return",0,0,Blue,1.12
+ORD10821,C2172,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-10-19,1,3077.98,3077.98,0.09,"Debit Card",9,Mumbai,2025,0,"No Return",0,0,Brown,0.04
+ORD10530,C2172,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-11-06,1,3314.75,3314.75,0.02,"Credit Card",2,Mumbai,2025,1,"Wrong Item Delivered",3314.75,15,Brown,0.04
+ORD10382,C2172,P1050,"Sports & Fitness Item 5","Sports & Fitness",2025-10-20,3,3232.77,9698.3,0.17,UPI,8,Mumbai,2025,0,"No Return",0,0,White,0.85
+ORD10038,C2172,P1067,"Books & Media Item 7","Books & Media",2025-09-02,2,685,1370.01,0.18,"Debit Card",4,Mumbai,2025,1,"Quality Not as Expected",1370.01,13,Blue,0.29
+ORD10024,C2172,P1084,"Beauty & Personal Item 9","Beauty & Personal",2025-10-24,3,2894.29,8682.86,0.06,"Debit Card",6,Mumbai,2025,0,"No Return",0,0,Navy,0.1
+ORD11663,C2173,P1112,"Grocery Item 7",Grocery,2026-03-10,3,518,1553.99,0.11,"Debit Card",9,Bengaluru,2022,0,"No Return",0,0,Blue,0.49
+ORD11383,C2174,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-01-08,3,1753.89,5261.66,0.13,"Credit Card",8,Bengaluru,2024,1,"Better Price Found",5261.66,25,Beige,2.44
+ORD11227,C2174,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-07-02,1,5591.34,5591.34,0.11,"Net Banking",4,Bengaluru,2024,1,"Quality Not as Expected",5591.34,6,Blue,1.4
+ORD10431,C2174,P1074,"Books & Media Item 14","Books & Media",2026-02-05,1,446.58,446.58,0.24,"Credit Card",9,Bengaluru,2024,0,"No Return",0,0,Red,0.61
+ORD11666,C2175,P1062,"Books & Media Item 2","Books & Media",2025-10-19,2,1070.59,2141.19,0.08,"Debit Card",4,Delhi,2025,0,"No Return",0,0,Grey,0.26
+ORD11224,C2175,P1117,"Grocery Item 12",Grocery,2026-06-28,2,212.31,424.62,0.12,"Debit Card",8,Delhi,2025,0,"No Return",0,0,Beige,0.49
+ORD10885,C2175,P1081,"Beauty & Personal Item 6","Beauty & Personal",2025-11-04,3,2699.98,8099.93,0.01,"Net Banking",10,Delhi,2025,0,"No Return",0,0,Black,0.16
+ORD10512,C2175,P1010,"Electronics Item 10",Electronics,2026-04-13,1,7832.53,7832.53,0.07,"Credit Card",4,Delhi,2025,0,"No Return",0,0,Beige,1.91
+ORD10016,C2175,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-05-01,3,6822.73,20468.18,0.24,COD,5,Delhi,2025,0,"No Return",0,0,Black,1.26
+ORD11379,C2176,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-02-10,1,1461.26,1461.26,0.11,"Debit Card",4,Hyderabad,2024,1,"Size/Fit Issue",1461.26,7,Navy,2.66
+ORD10252,C2176,P1062,"Books & Media Item 2","Books & Media",2025-07-13,3,1105.51,3316.52,0.05,"Debit Card",5,Hyderabad,2024,0,"No Return",0,0,Grey,0.26
+ORD11467,C2177,P1092,"Toys & Games Item 2","Toys & Games",2025-11-29,1,339.41,339.41,0.03,UPI,8,Chennai,2023,1,"Wrong Item Delivered",339.41,23,Brown,0.99
+ORD11167,C2177,P1078,"Beauty & Personal Item 3","Beauty & Personal",2026-04-04,1,2354.05,2354.05,0.24,"Credit Card",9,Chennai,2023,0,"No Return",0,0,Blue,0.14
+ORD10624,C2177,P1042,"Home & Kitchen Item 12","Home & Kitchen",2025-12-23,2,7266.43,14532.86,0.01,"Net Banking",5,Chennai,2023,0,"No Return",0,0,Pink,2.53
+ORD10553,C2177,P1098,"Toys & Games Item 8","Toys & Games",2025-07-13,1,2947.77,2947.77,0.14,"Net Banking",9,Chennai,2023,0,"No Return",0,0,White,0.85
+ORD10279,C2177,P1018,"Fashion Item 3",Fashion,2025-12-08,1,2722.22,2722.22,0.04,COD,3,Chennai,2023,0,"No Return",0,0,Red,0.46
+ORD10259,C2177,P1105,"Toys & Games Item 15","Toys & Games",2025-11-10,1,4179.09,4179.09,0.04,"Net Banking",4,Chennai,2023,0,"No Return",0,0,Red,0.77
+ORD10047,C2177,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-06-20,3,6878.63,20635.9,0.12,COD,5,Chennai,2023,0,"No Return",0,0,Red,1.27
+ORD10001,C2177,P1030,"Fashion Item 15",Fashion,2026-01-10,1,737.36,737.36,0.25,"Net Banking",9,Chennai,2023,0,"No Return",0,0,Grey,0.34
+ORD11455,C2178,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-05-15,3,5945.26,17835.79,0.19,"Debit Card",7,Bengaluru,2025,0,"No Return",0,0,Pink,2.53
+ORD11320,C2178,P1010,"Electronics Item 10",Electronics,2026-03-16,2,6316.56,12633.12,0.25,UPI,8,Bengaluru,2025,0,"No Return",0,0,Beige,1.91
+ORD11076,C2179,P1023,"Fashion Item 8",Fashion,2025-10-09,1,3094.55,3094.55,0.23,"Credit Card",10,Delhi,2022,0,"No Return",0,0,Grey,0.41
+ORD10807,C2180,P1079,"Beauty & Personal Item 4","Beauty & Personal",2025-09-03,2,410.26,820.52,0.15,"Credit Card",10,Chennai,2021,0,"No Return",0,0,Beige,0.22
+ORD10406,C2180,P1067,"Books & Media Item 7","Books & Media",2025-07-18,3,685,2055.01,0.18,UPI,7,Chennai,2021,0,"No Return",0,0,Blue,0.29
+ORD11480,C2183,P1001,"Electronics Item 1",Electronics,2025-12-07,3,11207,33621.01,0.07,COD,7,Hyderabad,2021,0,"No Return",0,0,Red,1.9
+ORD11348,C2183,P1076,"Beauty & Personal Item 1","Beauty & Personal",2026-01-20,3,2913.79,8741.38,0.06,"Credit Card",6,Hyderabad,2021,0,"No Return",0,0,Green,0.36
+ORD11061,C2183,P1051,"Sports & Fitness Item 6","Sports & Fitness",2025-11-25,3,6732.95,20198.86,0.25,"Credit Card",10,Hyderabad,2021,0,"No Return",0,0,Black,1.26
+ORD10003,C2183,P1080,"Beauty & Personal Item 5","Beauty & Personal",2025-09-22,1,2458.95,2458.95,0.15,UPI,2,Hyderabad,2021,0,"No Return",0,0,Brown,0.705
+ORD11643,C2184,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-04-04,3,1371.53,4114.58,0.2,COD,7,Hyderabad,2021,0,"No Return",0,0,Black,1.06
+ORD10644,C2184,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-02-04,3,1820.79,5462.37,0.12,"Net Banking",9,Hyderabad,2021,0,"No Return",0,0,Grey,2.54
+ORD10508,C2185,P1110,"Grocery Item 5",Grocery,2026-04-17,2,566.72,1133.44,0.15,"Net Banking",8,Chennai,2025,0,"No Return",0,0,Black,0.49
+ORD10300,C2185,P1016,"Fashion Item 1",Fashion,2025-12-02,3,619.89,1859.66,0.15,UPI,10,Chennai,2025,0,"No Return",0,0,Navy,0.29
+ORD10121,C2185,P1025,"Fashion Item 10",Fashion,2025-11-04,1,448.14,448.14,0.09,"Net Banking",7,Chennai,2025,1,"Changed Mind",448.14,21,White,0.29
+ORD10966,C2186,P1078,"Beauty & Personal Item 3","Beauty & Personal",2026-05-20,1,2818.66,2818.66,0.09,"Credit Card",9,Delhi,2025,0,"No Return",0,0,Blue,0.14
+ORD10747,C2186,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-01-05,2,1975.64,3951.28,0.02,"Net Banking",5,Delhi,2025,1,"Defective Product",3951.28,9,Beige,2.44
+ORD10281,C2186,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-10-11,2,6125.1,12250.21,0.1,"Net Banking",9,Delhi,2025,1,"Better Price Found",12250.21,11,Red,2.11
+ORD10881,C2187,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-11-13,2,5444.54,10889.07,0.2,COD,2,Mumbai,2023,0,"No Return",0,0,Red,2.11
+ORD10492,C2187,P1103,"Toys & Games Item 13","Toys & Games",2026-03-30,2,2737.94,5475.88,0.19,"Debit Card",8,Mumbai,2023,1,"Size/Fit Issue",5475.88,8,Grey,0.73
+ORD11423,C2188,P1076,"Beauty & Personal Item 1","Beauty & Personal",2025-07-04,3,2975.79,8927.37,0.04,UPI,6,Pune,2023,0,"No Return",0,0,Green,0.36
+ORD10606,C2188,P1097,"Toys & Games Item 7","Toys & Games",2026-01-23,3,2046.1,6138.31,0.24,UPI,4,Pune,2023,0,"No Return",0,0,Green,0.86
+ORD10581,C2188,P1003,"Electronics Item 3",Electronics,2026-01-29,1,4664.68,4664.68,0.1,UPI,8,Pune,2023,0,"No Return",0,0,Blue,1.93
+ORD11644,C2189,P1094,"Toys & Games Item 4","Toys & Games",2026-05-19,2,241.54,483.07,0.15,"Credit Card",8,Delhi,2025,0,"No Return",0,0,Red,0.73
+ORD11447,C2189,P1045,"Home & Kitchen Item 15","Home & Kitchen",2025-10-19,2,2691.37,5382.74,0.21,"Net Banking",6,Delhi,2025,0,"No Return",0,0,Beige,2.2
+ORD11363,C2189,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-12-04,3,4878.52,14635.55,0.03,COD,4,Delhi,2025,0,"No Return",0,0,Black,2.5
+ORD10029,C2189,P1065,"Books & Media Item 5","Books & Media",2026-06-28,2,1236.38,2472.76,0.14,"Debit Card",4,Delhi,2025,0,"No Return",0,0,Green,0.46
+ORD10964,C2191,P1118,"Grocery Item 13",Grocery,2025-10-19,2,506.99,1013.98,0.16,"Credit Card",3,Pune,2024,0,"No Return",0,0,Navy,0.27
+ORD10335,C2191,P1026,"Fashion Item 11",Fashion,2026-03-25,1,2731.11,2731.11,0.23,"Debit Card",5,Pune,2024,1,"Wrong Item Delivered",2731.11,24,Blue,0.42
+ORD10900,C2192,P1002,"Electronics Item 2",Electronics,2025-11-01,2,10713.75,21427.5,0.22,UPI,5,Delhi,2024,0,"No Return",0,0,White,1.77
+ORD11557,C2193,P1072,"Books & Media Item 12","Books & Media",2025-07-22,1,816.69,816.69,0.07,UPI,7,Kolkata,2024,0,"No Return",0,0,Brown,0.61
+ORD11493,C2193,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-04-27,3,2255.47,6766.42,0.08,COD,2,Kolkata,2024,0,"No Return",0,0,Brown,2.26
+ORD10811,C2193,P1069,"Books & Media Item 9","Books & Media",2026-01-26,2,977.55,1955.1,0.24,COD,6,Kolkata,2024,0,"No Return",0,0,Brown,0.37
+ORD10487,C2194,P1105,"Toys & Games Item 15","Toys & Games",2025-10-17,3,3917.9,11753.69,0.1,COD,4,Bengaluru,2024,1,"Duplicate Order",11753.69,16,Red,0.77
+ORD10580,C2195,P1057,"Sports & Fitness Item 12","Sports & Fitness",2025-08-27,2,3631.45,7262.89,0.03,UPI,9,Bengaluru,2025,0,"No Return",0,0,Beige,1.03
+ORD10485,C2195,P1027,"Fashion Item 12",Fashion,2026-03-15,3,3425.25,10275.75,0.12,UPI,10,Bengaluru,2025,0,"No Return",0,0,Blue,0.17
+ORD10311,C2195,P1117,"Grocery Item 12",Grocery,2025-12-11,2,193.01,386.02,0.2,"Debit Card",7,Bengaluru,2025,0,"No Return",0,0,Beige,0.49
+ORD10238,C2195,P1045,"Home & Kitchen Item 15","Home & Kitchen",2025-11-01,1,2895.78,2895.78,0.15,UPI,6,Bengaluru,2025,1,"Damaged in Transit",2895.78,18,Beige,2.2
+ORD11618,C2196,P1006,"Electronics Item 6",Electronics,2025-07-24,1,1882.7,1882.7,0.07,COD,8,Chennai,2025,0,"No Return",0,0,Blue,1.75
+ORD10835,C2196,P1001,"Electronics Item 1",Electronics,2025-07-19,2,11207,22414,0.07,COD,3,Chennai,2025,0,"No Return",0,0,Red,1.9
+ORD10467,C2196,P1038,"Home & Kitchen Item 8","Home & Kitchen",2026-03-06,1,5988.99,5988.99,0.12,UPI,5,Chennai,2025,0,"No Return",0,0,Red,2.11
+ORD10340,C2196,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-05-27,1,1632.93,1632.93,0.19,UPI,2,Chennai,2025,0,"No Return",0,0,Beige,2.44
+ORD10220,C2196,P1041,"Home & Kitchen Item 11","Home & Kitchen",2025-08-12,3,2337.44,7012.31,0.04,"Credit Card",9,Chennai,2025,0,"No Return",0,0,White,2.65
+ORD10707,C2197,P1072,"Books & Media Item 12","Books & Media",2026-02-24,2,869.38,1738.76,0.01,"Debit Card",10,Ahmedabad,2024,0,"No Return",0,0,Brown,0.61
+ORD10660,C2197,P1019,"Fashion Item 4",Fashion,2026-05-07,1,2961.09,2961.09,0.12,COD,4,Ahmedabad,2024,1,"Quality Not as Expected",2961.09,18,Brown,0.22
+ORD10446,C2197,P1076,"Beauty & Personal Item 1","Beauty & Personal",2025-12-31,3,2417.83,7253.49,0.22,"Credit Card",5,Ahmedabad,2024,0,"No Return",0,0,Green,0.36
+ORD10314,C2198,P1074,"Books & Media Item 14","Books & Media",2025-08-16,3,458.34,1375.01,0.22,"Net Banking",10,Pune,2025,0,"No Return",0,0,Red,0.61
+ORD10876,C2199,P1112,"Grocery Item 7",Grocery,2026-06-09,2,477.26,954.51,0.18,"Net Banking",8,Chennai,2023,0,"No Return",0,0,Blue,0.49
+ORD10941,C2201,P1086,"Beauty & Personal Item 11","Beauty & Personal",2025-07-29,2,2638.53,5277.06,0.02,UPI,2,Chennai,2024,0,"No Return",0,0,White,0.1
+ORD10699,C2201,P1018,"Fashion Item 3",Fashion,2026-06-13,2,2268.52,4537.04,0.2,COD,8,Chennai,2024,0,"No Return",0,0,Red,0.46
+ORD10050,C2201,P1018,"Fashion Item 3",Fashion,2026-01-25,3,2722.22,8166.67,0.04,"Debit Card",10,Chennai,2024,0,"No Return",0,0,Red,0.46
+ORD11397,C2202,P1035,"Home & Kitchen Item 5","Home & Kitchen",2025-10-14,1,1247.81,1247.81,0.24,COD,8,Hyderabad,2024,0,"No Return",0,0,Navy,2.66
+ORD10738,C2202,P1114,"Grocery Item 9",Grocery,2026-04-09,3,152.84,458.53,0.06,"Net Banking",2,Hyderabad,2024,0,"No Return",0,0,Brown,0.99
+ORD10969,C2203,P1036,"Home & Kitchen Item 6","Home & Kitchen",2025-09-26,3,2059.34,6178.03,0.16,"Credit Card",9,Pune,2023,0,"No Return",0,0,Brown,2.26
+ORD10928,C2203,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-08-21,3,5842.64,17527.92,0.07,COD,7,Pune,2023,0,"No Return",0,0,Blue,1.4
+ORD11161,C2204,P1047,"Sports & Fitness Item 2","Sports & Fitness",2026-04-22,2,2232.84,4465.69,0.14,"Debit Card",3,Mumbai,2024,0,"No Return",0,0,Brown,1.11
+ORD10824,C2204,P1006,"Electronics Item 6",Electronics,2025-09-19,1,1862.46,1862.46,0.08,COD,7,Mumbai,2024,1,"Better Price Found",1862.46,21,Blue,1.75
+ORD10759,C2204,P1018,"Fashion Item 3",Fashion,2025-10-03,2,2183.45,4366.9,0.23,UPI,4,Mumbai,2024,1,"Better Price Found",4366.9,23,Red,0.46
+ORD10489,C2204,P1105,"Toys & Games Item 15","Toys & Games",2026-03-29,1,3787.3,3787.3,0.13,"Debit Card",2,Mumbai,2024,1,"Better Price Found",3787.3,9,Red,0.77
+ORD11659,C2205,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-03-28,2,2929.85,5859.7,0.14,"Debit Card",3,Kolkata,2022,0,"No Return",0,0,Beige,2.2
+ORD11229,C2205,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-06-03,3,1820.79,5462.37,0.12,"Net Banking",5,Kolkata,2022,1,"Damaged in Transit",5462.37,23,Grey,2.54
+ORD11058,C2205,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-04-30,1,1543.35,1543.35,0.06,"Net Banking",10,Kolkata,2022,0,"No Return",0,0,Navy,2.66
+ORD10058,C2205,P1024,"Fashion Item 9",Fashion,2025-11-23,2,2670.38,5340.76,0.02,COD,4,Kolkata,2022,0,"No Return",0,0,Blue,0.12
+ORD11387,C2206,P1108,"Grocery Item 3",Grocery,2025-10-23,1,854.2,854.2,0.12,COD,8,Ahmedabad,2022,0,"No Return",0,0,Blue,0.53
+ORD11332,C2207,P1012,"Electronics Item 12",Electronics,2025-11-19,2,13038.9,26077.8,0.07,"Debit Card",8,Kolkata,2023,1,"Size/Fit Issue",26077.8,4,Black,1.71
+ORD11173,C2207,P1030,"Fashion Item 15",Fashion,2025-12-20,2,973.32,1946.64,0.01,UPI,2,Kolkata,2023,0,"No Return",0,0,Grey,0.34
+ORD10193,C2207,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-03-06,1,2118.3,2118.3,0.13,COD,4,Kolkata,2023,0,"No Return",0,0,White,2.65
+ORD10721,C2208,P1079,"Beauty & Personal Item 4","Beauty & Personal",2025-10-21,1,371.65,371.65,0.23,"Net Banking",8,Kolkata,2023,0,"No Return",0,0,Beige,0.22
+ORD10686,C2208,P1007,"Electronics Item 7",Electronics,2025-07-28,2,4341.4,8682.8,0.15,COD,8,Kolkata,2023,0,"No Return",0,0,Brown,2.12
+ORD10615,C2209,P1102,"Toys & Games Item 12","Toys & Games",2025-11-04,3,900.47,2701.41,0.22,"Credit Card",8,Chennai,2025,0,"No Return",0,0,Blue,0.72
+ORD10086,C2209,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-03-23,3,1514.07,4542.21,0.08,"Net Banking",9,Chennai,2025,0,"No Return",0,0,Brown,0.09
+ORD11267,C2210,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-02-13,1,2487.88,2487.88,0.14,COD,9,Mumbai,2025,0,"No Return",0,0,Brown,0.705
+ORD10118,C2210,P1091,"Toys & Games Item 1","Toys & Games",2026-05-09,2,1027.5,2055,0.22,"Net Banking",7,Mumbai,2025,0,"No Return",0,0,Grey,0.82
+ORD11602,C2211,P1002,"Electronics Item 2",Electronics,2025-07-09,1,10576.4,10576.4,0.23,UPI,5,Hyderabad,2021,0,"No Return",0,0,White,1.77
+ORD11183,C2211,P1103,"Toys & Games Item 13","Toys & Games",2025-11-28,3,2805.54,8416.62,0.17,"Credit Card",7,Hyderabad,2021,1,"Damaged in Transit",8416.62,25,Grey,0.73
+ORD11637,C2212,P1069,"Books & Media Item 9","Books & Media",2026-01-26,2,1054.73,2109.45,0.18,COD,5,Hyderabad,2024,0,"No Return",0,0,Brown,0.37
+ORD10188,C2213,P1022,"Fashion Item 7",Fashion,2026-01-22,1,2951.13,2951.13,0.22,UPI,7,Ahmedabad,2025,0,"No Return",0,0,Pink,0.35
+ORD10771,C2214,P1118,"Grocery Item 13",Grocery,2025-11-04,1,567.35,567.35,0.06,"Credit Card",8,Hyderabad,2024,0,"No Return",0,0,Navy,0.27
+ORD10709,C2214,P1120,"Grocery Item 15",Grocery,2025-10-21,2,466.39,932.77,0.04,COD,6,Hyderabad,2024,0,"No Return",0,0,Navy,0.65
+ORD10691,C2214,P1030,"Fashion Item 15",Fashion,2025-08-04,2,835.68,1671.36,0.15,COD,10,Hyderabad,2024,0,"No Return",0,0,Grey,0.34
+ORD10211,C2214,P1014,"Electronics Item 14",Electronics,2026-02-04,2,4867.9,9735.81,0.2,COD,5,Hyderabad,2024,0,"No Return",0,0,White,1.42
+ORD10152,C2214,P1097,"Toys & Games Item 7","Toys & Games",2026-01-06,2,2584.55,5169.1,0.04,COD,2,Hyderabad,2024,0,"No Return",0,0,Green,0.86
+ORD10718,C2216,P1061,"Books & Media Item 1","Books & Media",2025-10-11,3,866.95,2600.85,0.19,UPI,2,Mumbai,2021,1,"Duplicate Order",2600.85,15,Brown,0.2
+ORD11068,C2217,P1103,"Toys & Games Item 13","Toys & Games",2026-03-10,3,3312.57,9937.7,0.02,UPI,9,Chennai,2022,0,"No Return",0,0,Grey,0.73
+ORD10865,C2218,P1041,"Home & Kitchen Item 11","Home & Kitchen",2025-11-09,1,2313.09,2313.09,0.05,"Net Banking",3,Pune,2022,0,"No Return",0,0,White,2.65
+ORD10282,C2218,P1109,"Grocery Item 4",Grocery,2026-02-26,1,285.56,285.56,0.15,"Net Banking",2,Pune,2022,0,"No Return",0,0,White,0.55
+ORD11117,C2219,P1087,"Beauty & Personal Item 12","Beauty & Personal",2026-06-23,1,2527.2,2527.2,0.01,COD,5,Chennai,2025,0,"No Return",0,0,Navy,0.38
+ORD11039,C2219,P1101,"Toys & Games Item 11","Toys & Games",2026-02-28,3,3579.25,10737.74,0.1,"Credit Card",8,Chennai,2025,0,"No Return",0,0,Navy,0.52
+ORD10717,C2219,P1003,"Electronics Item 3",Electronics,2026-04-26,2,4664.68,9329.36,0.1,"Net Banking",4,Chennai,2025,1,"Defective Product",9329.36,14,Blue,1.93
+ORD11140,C2220,P1109,"Grocery Item 4",Grocery,2025-07-12,3,305.71,917.14,0.09,COD,4,Kolkata,2024,0,"No Return",0,0,White,0.55
+ORD10483,C2220,P1104,"Toys & Games Item 14","Toys & Games",2026-04-13,2,2148.9,4297.8,0.05,"Credit Card",6,Kolkata,2024,1,"Changed Mind",4297.8,9,Beige,0.64
+ORD10222,C2220,P1012,"Electronics Item 12",Electronics,2026-05-28,2,13599.71,27199.42,0.03,"Credit Card",6,Kolkata,2024,0,"No Return",0,0,Black,1.71
+ORD10020,C2220,P1056,"Sports & Fitness Item 11","Sports & Fitness",2026-06-04,2,4399.89,8799.78,0.21,UPI,4,Kolkata,2024,0,"No Return",0,0,Navy,1.39
+ORD11066,C2221,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-06-20,1,4009.71,4009.71,0.17,UPI,9,Kolkata,2024,1,"Size/Fit Issue",4009.71,3,Blue,1.12
+ORD11373,C2222,P1021,"Fashion Item 6",Fashion,2025-10-18,1,574.17,574.17,0.09,COD,7,Kolkata,2023,1,"Defective Product",574.17,5,Green,0.69
+ORD10565,C2222,P1064,"Books & Media Item 4","Books & Media",2026-05-25,2,330.79,661.59,0.09,"Net Banking",7,Kolkata,2023,0,"No Return",0,0,Red,0.06
+ORD10174,C2222,P1072,"Books & Media Item 12","Books & Media",2026-06-08,1,737.65,737.65,0.16,"Credit Card",6,Kolkata,2023,1,"Quality Not as Expected",737.65,14,Brown,0.61
+ORD11051,C2223,P1049,"Sports & Fitness Item 4","Sports & Fitness",2025-08-25,2,3727.52,7455.04,0.1,"Debit Card",6,Ahmedabad,2023,0,"No Return",0,0,Pink,1.27
+ORD11633,C2224,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-04-24,2,3567.57,7135.14,0.2,"Debit Card",9,Chennai,2023,1,"Size/Fit Issue",7135.14,23,White,2.29
+ORD11608,C2224,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-06-05,1,1346.33,1346.33,0.18,UPI,3,Chennai,2023,1,"Size/Fit Issue",1346.33,17,Navy,2.66
+ORD10221,C2224,P1062,"Books & Media Item 2","Books & Media",2025-08-16,2,1012.41,2024.82,0.13,"Credit Card",9,Chennai,2023,0,"No Return",0,0,Grey,0.26
+ORD11465,C2225,P1005,"Electronics Item 5",Electronics,2026-02-10,3,2288.9,6866.71,0.22,UPI,9,Hyderabad,2021,0,"No Return",0,0,Navy,1.75
+ORD11359,C2225,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-04-09,3,3968.92,11906.76,0.11,"Credit Card",9,Hyderabad,2021,1,"Duplicate Order",11906.76,8,White,2.29
+ORD11260,C2226,P1035,"Home & Kitchen Item 5","Home & Kitchen",2026-04-12,1,1379.16,1379.16,0.16,"Debit Card",3,Hyderabad,2023,0,"No Return",0,0,Navy,2.66
+ORD11255,C2226,P1031,"Home & Kitchen Item 1","Home & Kitchen",2026-03-21,2,1753.18,3506.36,0.12,"Debit Card",8,Hyderabad,2023,0,"No Return",0,0,Green,2.38
+ORD10011,C2226,P1040,"Home & Kitchen Item 10","Home & Kitchen",2026-01-18,2,5801.33,11602.66,0.11,COD,10,Hyderabad,2023,1,"Damaged in Transit",11602.66,22,Navy,2.54
+ORD10930,C2227,P1081,"Beauty & Personal Item 6","Beauty & Personal",2025-09-26,3,2699.98,8099.93,0.01,UPI,10,Delhi,2025,0,"No Return",0,0,Black,0.16
+ORD10984,C2228,P1028,"Fashion Item 13",Fashion,2026-01-05,2,1668.95,3337.89,0.12,"Net Banking",5,Bengaluru,2022,1,"Better Price Found",3337.89,21,Beige,0.48
+ORD11570,C2229,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-02-11,1,1577.26,1577.26,0.08,COD,9,Hyderabad,2024,1,"Size/Fit Issue",1577.26,14,Black,1.06
+ORD11358,C2230,P1099,"Toys & Games Item 9","Toys & Games",2026-02-11,1,2361.54,2361.54,0.16,"Net Banking",4,Chennai,2025,0,"No Return",0,0,Pink,0.8
+ORD10793,C2230,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-04-19,3,2895.78,8687.34,0.15,"Credit Card",5,Chennai,2025,0,"No Return",0,0,Beige,2.2
+ORD10444,C2230,P1072,"Books & Media Item 12","Books & Media",2025-09-03,1,825.47,825.47,0.06,"Credit Card",10,Chennai,2025,0,"No Return",0,0,Brown,0.61
+ORD11201,C2231,P1025,"Fashion Item 10",Fashion,2025-12-28,2,453.06,906.13,0.08,"Debit Card",8,Chennai,2021,0,"No Return",0,0,White,0.29
+ORD10952,C2231,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-02-03,3,1448.24,4344.73,0.12,"Net Banking",3,Chennai,2021,0,"No Return",0,0,Brown,0.09
+ORD10110,C2231,P1102,"Toys & Games Item 12","Toys & Games",2025-11-17,2,935.1,1870.21,0.19,UPI,4,Chennai,2021,1,"Duplicate Order",1870.21,16,Blue,0.72
+ORD11285,C2232,P1095,"Toys & Games Item 5","Toys & Games",2026-05-16,2,1283.97,2567.94,0.04,"Net Banking",8,Hyderabad,2023,1,"Changed Mind",2567.94,22,Red,0.72
+ORD11146,C2232,P1031,"Home & Kitchen Item 1","Home & Kitchen",2026-05-17,1,1653.57,1653.57,0.17,"Net Banking",2,Hyderabad,2023,1,"Better Price Found",1653.57,5,Green,2.38
+ORD10871,C2232,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-08-29,2,5123.92,10247.84,0.08,COD,3,Hyderabad,2023,0,"No Return",0,0,Navy,1.39
+ORD10739,C2232,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-03-11,1,2841.22,2841.22,0.16,UPI,8,Hyderabad,2023,0,"No Return",0,0,Brown,0.04
+ORD10666,C2232,P1015,"Electronics Item 15",Electronics,2026-01-23,2,15910.5,31821,0.08,"Net Banking",3,Hyderabad,2023,1,"Quality Not as Expected",31821,8,Grey,1.46
+ORD11435,C2233,P1110,"Grocery Item 5",Grocery,2025-09-02,2,633.39,1266.79,0.05,"Net Banking",9,Hyderabad,2023,0,"No Return",0,0,Black,0.49
+ORD10017,C2233,P1110,"Grocery Item 5",Grocery,2026-01-03,3,640.06,1920.18,0.04,COD,8,Hyderabad,2023,0,"No Return",0,0,Black,0.49
+ORD11566,C2234,P1099,"Toys & Games Item 9","Toys & Games",2026-03-13,3,2642.68,7928.04,0.06,COD,10,Bengaluru,2023,0,"No Return",0,0,Pink,0.8
+ORD10685,C2234,P1023,"Fashion Item 8",Fashion,2025-11-04,2,3456.25,6912.51,0.14,"Net Banking",4,Bengaluru,2023,0,"No Return",0,0,Grey,0.41
+ORD10724,C2236,P1064,"Books & Media Item 4","Books & Media",2025-10-08,1,305.35,305.35,0.16,"Net Banking",9,Bengaluru,2023,0,"No Return",0,0,Red,0.06
+ORD10177,C2236,P1019,"Fashion Item 4",Fashion,2025-08-06,3,3364.87,10094.61,0,"Net Banking",3,Bengaluru,2023,1,"Duplicate Order",10094.61,10,Brown,0.22
+ORD11115,C2237,P1109,"Grocery Item 4",Grocery,2025-08-16,1,322.51,322.51,0.04,"Credit Card",5,Mumbai,2021,0,"No Return",0,0,White,0.55
+ORD10105,C2238,P1081,"Beauty & Personal Item 6","Beauty & Personal",2026-02-17,3,2454.52,7363.58,0.1,"Debit Card",2,Chennai,2022,0,"No Return",0,0,Black,0.16
+ORD10846,C2239,P1063,"Books & Media Item 3","Books & Media",2025-08-25,3,249.5,748.49,0.17,"Debit Card",4,Ahmedabad,2021,0,"No Return",0,0,Navy,0.08
+ORD11271,C2240,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-01-06,3,473.01,1419.02,0.02,COD,10,Mumbai,2025,0,"No Return",0,0,Beige,0.22
+ORD11094,C2241,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-05-01,3,477.83,1433.5,0.01,COD,7,Chennai,2024,0,"No Return",0,0,Beige,0.22
+ORD11044,C2241,P1054,"Sports & Fitness Item 9","Sports & Fitness",2026-03-13,1,1385.35,1385.35,0.23,"Credit Card",2,Chennai,2024,0,"No Return",0,0,Black,1.32
+ORD11528,C2245,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-01-20,1,7810.22,7810.22,0.13,"Credit Card",3,Ahmedabad,2021,1,"Duplicate Order",7810.22,13,Black,1.26
+ORD11225,C2245,P1094,"Toys & Games Item 4","Toys & Games",2026-06-11,3,258.59,775.76,0.09,"Debit Card",5,Ahmedabad,2021,0,"No Return",0,0,Red,0.73
+ORD10973,C2245,P1006,"Electronics Item 6",Electronics,2025-12-13,3,1821.97,5465.91,0.1,"Net Banking",6,Ahmedabad,2021,0,"No Return",0,0,Blue,1.75
+ORD11111,C2246,P1034,"Home & Kitchen Item 4","Home & Kitchen",2025-10-04,3,4281.08,12843.24,0.04,UPI,4,Delhi,2024,0,"No Return",0,0,White,2.29
+ORD11060,C2246,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-07-01,1,3314.75,3314.75,0.02,"Net Banking",6,Delhi,2024,0,"No Return",0,0,Brown,0.04
+ORD10312,C2246,P1002,"Electronics Item 2",Electronics,2025-12-28,2,10851.11,21702.22,0.21,"Net Banking",2,Delhi,2024,0,"No Return",0,0,White,1.77
+ORD11296,C2247,P1074,"Books & Media Item 14","Books & Media",2025-07-21,2,452.46,904.92,0.23,"Debit Card",5,Ahmedabad,2021,0,"No Return",0,0,Red,0.61
+ORD11668,C2248,P1032,"Home & Kitchen Item 2","Home & Kitchen",2026-06-07,3,4873.76,14621.27,0.15,UPI,7,Mumbai,2022,0,"No Return",0,0,Blue,2.87
+ORD10910,C2248,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-02-18,1,2361.79,2361.79,0.03,"Debit Card",7,Mumbai,2022,0,"No Return",0,0,White,2.65
+ORD10863,C2249,P1078,"Beauty & Personal Item 3","Beauty & Personal",2025-08-03,3,3004.51,9013.52,0.03,"Net Banking",8,Bengaluru,2025,0,"No Return",0,0,Blue,0.14
+ORD10441,C2249,P1033,"Home & Kitchen Item 3","Home & Kitchen",2026-05-12,2,4627.05,9254.1,0.08,UPI,9,Bengaluru,2025,0,"No Return",0,0,Black,2.5
+ORD11402,C2250,P1075,"Books & Media Item 15","Books & Media",2025-10-02,1,279.95,279.95,0.07,COD,3,Chennai,2021,1,"Defective Product",279.95,22,Grey,0.705
+ORD11090,C2250,P1032,"Home & Kitchen Item 2","Home & Kitchen",2026-02-23,2,4816.42,9632.83,0.16,UPI,3,Chennai,2021,0,"No Return",0,0,Blue,2.87
+ORD10665,C2250,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-03-06,2,3768.16,7536.31,0.22,"Debit Card",5,Chennai,2021,0,"No Return",0,0,Blue,1.12
+ORD10610,C2250,P1059,"Sports & Fitness Item 14","Sports & Fitness",2025-09-28,3,6644.14,19932.41,0.15,"Credit Card",2,Chennai,2021,0,"No Return",0,0,Red,1.27
+ORD10106,C2250,P1096,"Toys & Games Item 6","Toys & Games",2026-01-07,2,4073.27,8146.55,0.06,COD,8,Chennai,2021,0,"No Return",0,0,Blue,0.51
+ORD11449,C2251,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-06-28,3,1862.17,5586.52,0.1,"Net Banking",10,Hyderabad,2021,0,"No Return",0,0,Grey,2.54
+ORD10437,C2251,P1043,"Home & Kitchen Item 13","Home & Kitchen",2026-06-18,2,6636.77,13273.53,0.06,"Net Banking",7,Hyderabad,2021,0,"No Return",0,0,Grey,2.48
+ORD11376,C2253,P1114,"Grocery Item 9",Grocery,2025-10-14,1,125.2,125.2,0.23,"Debit Card",6,Hyderabad,2025,0,"No Return",0,0,Brown,0.99
+ORD11534,C2254,P1048,"Sports & Fitness Item 3","Sports & Fitness",2025-09-14,1,3912.61,3912.61,0.23,"Net Banking",3,Pune,2024,0,"No Return",0,0,Pink,1.41
+ORD11273,C2255,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-03-27,3,1935.32,5805.96,0.04,COD,9,Ahmedabad,2023,0,"No Return",0,0,Beige,2.44
+ORD10847,C2255,P1057,"Sports & Fitness Item 12","Sports & Fitness",2025-12-12,1,3107.32,3107.32,0.17,UPI,3,Ahmedabad,2023,1,"Better Price Found",3107.32,18,Beige,1.03
+ORD10570,C2255,P1015,"Electronics Item 15",Electronics,2026-02-02,3,14872.86,44618.57,0.14,COD,4,Ahmedabad,2023,1,"Damaged in Transit",44618.57,17,Grey,1.46
+ORD10998,C2256,P1064,"Books & Media Item 4","Books & Media",2025-10-09,2,272.63,545.26,0.25,"Debit Card",2,Pune,2023,0,"No Return",0,0,Red,0.06
+ORD10482,C2257,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-01-02,1,1903.55,1903.55,0.08,"Credit Card",6,Mumbai,2025,1,"Changed Mind",1903.55,24,Grey,2.54
+ORD10295,C2258,P1016,"Fashion Item 1",Fashion,2026-04-29,3,554.25,1662.76,0.24,"Credit Card",5,Delhi,2022,0,"No Return",0,0,Navy,0.29
+ORD11034,C2259,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-06-11,2,7269.47,14538.93,0.07,"Credit Card",9,Hyderabad,2023,0,"No Return",0,0,Red,1.27
+ORD10497,C2259,P1047,"Sports & Fitness Item 2","Sports & Fitness",2025-10-25,2,2440.55,4881.1,0.06,COD,2,Hyderabad,2023,0,"No Return",0,0,Brown,1.11
+ORD10370,C2259,P1013,"Electronics Item 13",Electronics,2026-06-21,3,10806.02,32418.06,0.17,"Credit Card",6,Hyderabad,2023,0,"No Return",0,0,Grey,1.85
+ORD11370,C2260,P1114,"Grocery Item 9",Grocery,2025-10-24,3,157.72,473.17,0.03,"Net Banking",4,Delhi,2022,1,"Defective Product",473.17,10,Brown,0.99
+ORD10935,C2260,P1010,"Electronics Item 10",Electronics,2026-05-31,1,6737.66,6737.66,0.2,"Debit Card",6,Delhi,2022,0,"No Return",0,0,Beige,1.91
+ORD10864,C2261,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-04-14,1,3433.78,3433.78,0.23,"Credit Card",3,Hyderabad,2022,0,"No Return",0,0,White,2.29
+ORD10671,C2261,P1039,"Home & Kitchen Item 9","Home & Kitchen",2026-03-31,1,1819.65,1819.65,0.15,COD,9,Hyderabad,2022,0,"No Return",0,0,Red,2.23
+ORD10401,C2261,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-05-14,3,3433.78,10301.35,0.23,"Credit Card",2,Hyderabad,2022,0,"No Return",0,0,White,2.29
+ORD10245,C2262,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-01-21,1,1774.04,1774.04,0.12,"Debit Card",5,Delhi,2022,0,"No Return",0,0,Beige,2.44
+ORD10785,C2263,P1110,"Grocery Item 5",Grocery,2026-03-31,1,593.39,593.39,0.11,COD,2,Mumbai,2024,0,"No Return",0,0,Black,0.49
+ORD10753,C2263,P1104,"Toys & Games Item 14","Toys & Games",2025-07-18,3,2126.28,6378.84,0.06,"Credit Card",2,Mumbai,2024,1,"Quality Not as Expected",6378.84,4,Beige,0.64
+ORD11562,C2264,P1117,"Grocery Item 12",Grocery,2025-09-18,1,234.02,234.02,0.03,UPI,10,Ahmedabad,2025,0,"No Return",0,0,Beige,0.49
+ORD10986,C2264,P1024,"Fashion Item 9",Fashion,2026-02-10,3,2316.15,6948.44,0.15,COD,6,Ahmedabad,2025,1,"Duplicate Order",6948.44,15,Blue,0.12
+ORD10059,C2264,P1059,"Sports & Fitness Item 14","Sports & Fitness",2025-08-16,2,7503.96,15007.93,0.04,COD,8,Ahmedabad,2025,0,"No Return",0,0,Red,1.27
+ORD11670,C2265,P1008,"Electronics Item 8",Electronics,2026-06-22,2,10747.31,21494.62,0.06,COD,3,Ahmedabad,2023,0,"No Return",0,0,Brown,1.95
+ORD11170,C2266,P1060,"Sports & Fitness Item 15","Sports & Fitness",2026-03-21,1,5842.64,5842.64,0.07,"Net Banking",7,Mumbai,2022,0,"No Return",0,0,Blue,1.4
+ORD10521,C2266,P1034,"Home & Kitchen Item 4","Home & Kitchen",2025-09-28,3,3567.57,10702.7,0.2,COD,7,Mumbai,2022,0,"No Return",0,0,White,2.29
+ORD11036,C2267,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-12-23,3,3872.64,11617.91,0.23,"Net Banking",9,Chennai,2023,0,"No Return",0,0,Black,2.5
+ORD10391,C2267,P1030,"Fashion Item 15",Fashion,2025-11-17,3,963.49,2890.46,0.02,"Debit Card",10,Chennai,2023,1,"Wrong Item Delivered",2890.46,8,Grey,0.34
+ORD10554,C2268,P1023,"Fashion Item 8",Fashion,2026-02-15,3,3777.77,11333.3,0.06,"Debit Card",5,Ahmedabad,2021,0,"No Return",0,0,Grey,0.41
+ORD11233,C2269,P1102,"Toys & Games Item 12","Toys & Games",2026-04-03,1,1108.27,1108.27,0.04,COD,10,Hyderabad,2023,1,"Wrong Item Delivered",1108.27,18,Blue,0.72
+ORD10399,C2269,P1058,"Sports & Fitness Item 13","Sports & Fitness",2025-08-07,1,4797.57,4797.57,0.04,COD,10,Hyderabad,2023,1,"Changed Mind",4797.57,5,Brown,1.14
+ORD10756,C2270,P1090,"Beauty & Personal Item 15","Beauty & Personal",2026-05-12,2,1335.02,2670.04,0.21,"Net Banking",7,Hyderabad,2024,1,"Size/Fit Issue",2670.04,24,White,0.3
+ORD10266,C2270,P1065,"Books & Media Item 5","Books & Media",2025-12-31,1,1135.74,1135.74,0.21,"Debit Card",8,Hyderabad,2024,0,"No Return",0,0,Green,0.46
+ORD10087,C2270,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-05-05,3,3768.94,11306.81,0.09,"Credit Card",10,Hyderabad,2024,0,"No Return",0,0,Pink,1.27
+ORD10062,C2270,P1116,"Grocery Item 11",Grocery,2025-08-30,2,1037.25,2074.5,0.07,UPI,2,Hyderabad,2024,0,"No Return",0,0,White,0.56
+ORD11577,C2272,P1022,"Fashion Item 7",Fashion,2025-10-09,3,3670,11009.98,0.03,"Debit Card",7,Hyderabad,2022,0,"No Return",0,0,Pink,0.35
+ORD11538,C2273,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-01-10,1,2999.07,2999.07,0.23,"Credit Card",9,Chennai,2022,0,"No Return",0,0,White,0.85
+ORD11011,C2273,P1022,"Fashion Item 7",Fashion,2025-07-23,3,2875.46,8626.38,0.24,COD,6,Chennai,2022,0,"No Return",0,0,Pink,0.35
+ORD10397,C2273,P1057,"Sports & Fitness Item 12","Sports & Fitness",2025-10-18,3,3706.32,11118.97,0.01,COD,7,Chennai,2022,0,"No Return",0,0,Beige,1.03
+ORD11180,C2274,P1041,"Home & Kitchen Item 11","Home & Kitchen",2025-09-24,2,2386.13,4772.27,0.02,"Debit Card",7,Delhi,2021,1,"Better Price Found",4772.27,9,White,2.65
+ORD11026,C2274,P1013,"Electronics Item 13",Electronics,2026-02-14,2,11196.6,22393.2,0.14,"Net Banking",6,Delhi,2021,0,"No Return",0,0,Grey,1.85
+ORD11181,C2275,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-04-25,2,2895.78,5791.56,0.15,UPI,10,Bengaluru,2023,0,"No Return",0,0,Beige,2.2
+ORD10735,C2276,P1094,"Toys & Games Item 4","Toys & Games",2025-09-08,2,252.9,505.8,0.11,"Net Banking",5,Chennai,2024,0,"No Return",0,0,Red,0.73
+ORD10614,C2276,P1081,"Beauty & Personal Item 6","Beauty & Personal",2026-04-15,1,2263.62,2263.62,0.17,"Credit Card",5,Chennai,2024,1,"Duplicate Order",2263.62,17,Black,0.16
+ORD10341,C2276,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-03-09,3,3739.1,11217.31,0.04,"Debit Card",9,Chennai,2024,0,"No Return",0,0,White,0.85
+ORD10149,C2277,P1073,"Books & Media Item 13","Books & Media",2025-10-21,2,1334.37,2668.74,0.04,"Debit Card",9,Delhi,2024,0,"No Return",0,0,Pink,0.29
+ORD10618,C2278,P1052,"Sports & Fitness Item 7","Sports & Fitness",2025-12-25,2,3816.47,7632.93,0.21,UPI,5,Chennai,2024,0,"No Return",0,0,Blue,1.12
+ORD10267,C2278,P1096,"Toys & Games Item 6","Toys & Games",2025-10-11,3,4246.6,12739.81,0.02,COD,8,Chennai,2024,1,"Damaged in Transit",12739.81,15,Blue,0.51
+ORD11099,C2279,P1037,"Home & Kitchen Item 7","Home & Kitchen",2025-12-30,1,1903.55,1903.55,0.08,"Debit Card",6,Chennai,2025,0,"No Return",0,0,Grey,2.54
+ORD10218,C2280,P1025,"Fashion Item 10",Fashion,2025-09-30,1,457.99,457.99,0.07,"Debit Card",8,Ahmedabad,2024,0,"No Return",0,0,White,0.29
+ORD11505,C2281,P1014,"Electronics Item 14",Electronics,2026-05-29,3,5780.64,17341.91,0.05,UPI,3,Delhi,2025,0,"No Return",0,0,White,1.42
+ORD10751,C2281,P1039,"Home & Kitchen Item 9","Home & Kitchen",2026-06-03,3,1669.8,5009.4,0.22,"Credit Card",5,Delhi,2025,0,"No Return",0,0,Red,2.23
+ORD10548,C2281,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-09-11,3,3922.93,11768.8,0.22,COD,7,Delhi,2025,0,"No Return",0,0,Black,2.5
+ORD11656,C2282,P1002,"Electronics Item 2",Electronics,2025-09-03,1,13323.51,13323.51,0.03,"Debit Card",10,Mumbai,2024,0,"No Return",0,0,White,1.77
+ORD11004,C2283,P1094,"Toys & Games Item 4","Toys & Games",2025-08-17,1,224.49,224.49,0.21,"Net Banking",8,Kolkata,2025,0,"No Return",0,0,Red,0.73
+ORD10767,C2283,P1001,"Electronics Item 1",Electronics,2026-03-08,1,10965.99,10965.99,0.09,"Credit Card",8,Kolkata,2025,0,"No Return",0,0,Red,1.9
+ORD10366,C2283,P1054,"Sports & Fitness Item 9","Sports & Fitness",2026-01-12,3,1745.18,5235.53,0.03,"Net Banking",2,Kolkata,2025,0,"No Return",0,0,Black,1.32
+ORD10577,C2285,P1005,"Electronics Item 5",Electronics,2025-11-26,3,2905.15,8715.44,0.01,COD,2,Delhi,2022,0,"No Return",0,0,Navy,1.75
+ORD10394,C2285,P1008,"Electronics Item 8",Electronics,2026-01-23,3,10061.31,30183.94,0.12,COD,2,Delhi,2022,1,"Duplicate Order",30183.94,14,Brown,1.95
+ORD10048,C2285,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-04-20,3,4106.32,12318.97,0.15,UPI,10,Delhi,2022,0,"No Return",0,0,Blue,1.12
+ORD11414,C2286,P1063,"Books & Media Item 3","Books & Media",2026-03-01,3,225.45,676.35,0.25,UPI,2,Mumbai,2023,0,"No Return",0,0,Navy,0.08
+ORD10899,C2286,P1068,"Books & Media Item 8","Books & Media",2025-12-27,2,1272.19,2544.38,0.04,"Credit Card",6,Mumbai,2023,0,"No Return",0,0,Green,0.5
+ORD10836,C2286,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-09-10,3,5088.75,15266.26,0.19,COD,4,Mumbai,2023,0,"No Return",0,0,Blue,1.4
+ORD10480,C2286,P1042,"Home & Kitchen Item 12","Home & Kitchen",2025-11-15,2,6385.65,12771.3,0.13,UPI,6,Mumbai,2023,0,"No Return",0,0,Pink,2.53
+ORD11254,C2287,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-06-20,3,381.3,1143.9,0.21,UPI,10,Mumbai,2022,0,"No Return",0,0,Beige,0.22
+ORD11159,C2289,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-10-02,1,1553.96,1553.96,0.22,"Credit Card",6,Ahmedabad,2023,0,"No Return",0,0,Green,2.38
+ORD11339,C2290,P1043,"Home & Kitchen Item 13","Home & Kitchen",2026-01-24,1,5789.52,5789.52,0.18,UPI,4,Bengaluru,2025,0,"No Return",0,0,Grey,2.48
+ORD11078,C2291,P1019,"Fashion Item 4",Fashion,2026-02-03,3,2624.6,7873.8,0.22,UPI,8,Pune,2024,0,"No Return",0,0,Brown,0.22
+ORD11202,C2293,P1116,"Grocery Item 11",Grocery,2025-07-28,2,1026.09,2052.19,0.08,"Net Banking",5,Kolkata,2024,0,"No Return",0,0,White,0.56
+ORD11192,C2294,P1116,"Grocery Item 11",Grocery,2026-01-19,2,1026.09,2052.19,0.08,"Net Banking",2,Kolkata,2023,0,"No Return",0,0,White,0.56
+ORD11252,C2295,P1013,"Electronics Item 13",Electronics,2026-05-26,1,10675.83,10675.83,0.18,"Credit Card",2,Delhi,2022,0,"No Return",0,0,Grey,1.85
+ORD10652,C2295,P1102,"Toys & Games Item 12","Toys & Games",2026-06-13,3,1062.09,3186.28,0.08,"Net Banking",2,Delhi,2022,0,"No Return",0,0,Blue,0.72
+ORD10761,C2296,P1086,"Beauty & Personal Item 11","Beauty & Personal",2026-03-27,2,2153.9,4307.81,0.2,"Net Banking",4,Kolkata,2024,1,"Quality Not as Expected",4307.81,23,White,0.1
+ORD10575,C2296,P1008,"Electronics Item 8",Electronics,2026-06-07,2,9146.65,18293.3,0.2,"Net Banking",3,Kolkata,2024,0,"No Return",0,0,Brown,1.95
+ORD11671,C2297,P1002,"Electronics Item 2",Electronics,2025-10-17,3,13186.16,39558.47,0.04,"Credit Card",10,Ahmedabad,2023,0,"No Return",0,0,White,1.77
+ORD11328,C2297,P1107,"Grocery Item 2",Grocery,2026-03-02,3,100.55,301.64,0.16,"Credit Card",3,Ahmedabad,2023,0,"No Return",0,0,Grey,0.88
+ORD11108,C2298,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-02-01,1,8707.95,8707.95,0.03,"Debit Card",9,Pune,2025,0,"No Return",0,0,Black,1.26
+ORD10524,C2298,P1113,"Grocery Item 8",Grocery,2026-05-10,3,464.47,1393.4,0.17,"Debit Card",6,Pune,2025,0,"No Return",0,0,Brown,0.51
+ORD10230,C2298,P1011,"Electronics Item 11",Electronics,2025-09-04,1,8641.62,8641.62,0.23,"Net Banking",8,Pune,2025,0,"No Return",0,0,Red,1.71
+ORD10921,C2299,P1117,"Grocery Item 12",Grocery,2026-05-16,1,195.42,195.42,0.19,"Net Banking",9,Mumbai,2024,0,"No Return",0,0,Beige,0.49
+ORD10428,C2299,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-04-11,3,3271.94,9815.81,0.21,"Credit Card",9,Mumbai,2024,0,"No Return",0,0,Pink,1.27
+ORD11547,C2300,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-10-29,3,1912.56,5737.68,0.04,"Net Banking",7,Delhi,2023,0,"No Return",0,0,Green,2.38
+ORD11443,C2300,P1095,"Toys & Games Item 5","Toys & Games",2026-02-10,3,1016.48,3049.43,0.24,"Debit Card",7,Delhi,2023,1,"Wrong Item Delivered",3049.43,12,Red,0.72
+ORD10857,C2300,P1025,"Fashion Item 10",Fashion,2026-04-22,1,369.34,369.34,0.25,UPI,9,Delhi,2023,1,"Duplicate Order",369.34,7,White,0.29
+ORD11468,C2301,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-03-24,1,3505.41,3505.41,0.1,"Debit Card",9,Chennai,2023,0,"No Return",0,0,White,0.85
+ORD10817,C2301,P1097,"Toys & Games Item 7","Toys & Games",2025-11-16,2,2638.4,5276.79,0.02,UPI,5,Chennai,2023,0,"No Return",0,0,Green,0.86
+ORD11541,C2302,P1011,"Electronics Item 11",Electronics,2025-08-17,3,11110.65,33331.95,0.01,"Debit Card",2,Delhi,2024,0,"No Return",0,0,Red,1.71
+ORD10843,C2302,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-05-15,1,1662.98,1662.98,0.03,UPI,9,Delhi,2024,0,"No Return",0,0,Black,1.06
+ORD11583,C2303,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-02-08,3,4154.63,12463.9,0.14,"Credit Card",6,Mumbai,2025,0,"No Return",0,0,Blue,1.12
+ORD10895,C2303,P1013,"Electronics Item 13",Electronics,2025-12-04,2,12238.14,24476.28,0.06,COD,9,Mumbai,2025,0,"No Return",0,0,Grey,1.85
+ORD10780,C2303,P1088,"Beauty & Personal Item 13","Beauty & Personal",2025-11-05,1,3100.75,3100.75,0.11,"Credit Card",4,Mumbai,2025,0,"No Return",0,0,Grey,0.27
+ORD10388,C2303,P1057,"Sports & Fitness Item 12","Sports & Fitness",2026-02-02,2,3481.7,6963.39,0.07,"Credit Card",6,Mumbai,2025,1,"Size/Fit Issue",6963.39,17,Beige,1.03
+ORD11499,C2306,P1004,"Electronics Item 4",Electronics,2025-11-05,2,10512.4,21024.8,0.17,"Net Banking",6,Kolkata,2025,0,"No Return",0,0,Brown,2.1
+ORD10596,C2306,P1076,"Beauty & Personal Item 1","Beauty & Personal",2026-01-23,3,3037.78,9113.35,0.02,"Credit Card",10,Kolkata,2025,0,"No Return",0,0,Green,0.36
+ORD10772,C2307,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-06-12,2,1611.55,3223.09,0.06,"Net Banking",9,Ahmedabad,2024,1,"Size/Fit Issue",3223.09,16,Black,1.06
+ORD10599,C2307,P1095,"Toys & Games Item 5","Toys & Games",2025-11-16,2,1123.47,2246.95,0.16,"Credit Card",10,Ahmedabad,2024,1,"Quality Not as Expected",2246.95,4,Red,0.72
+ORD11524,C2308,P1029,"Fashion Item 14",Fashion,2025-09-03,1,2821.38,2821.38,0.05,"Net Banking",4,Mumbai,2022,0,"No Return",0,0,Grey,0.28
+ORD11516,C2309,P1097,"Toys & Games Item 7","Toys & Games",2025-09-14,2,2503.78,5007.57,0.07,"Net Banking",4,Chennai,2025,0,"No Return",0,0,Green,0.86
+ORD10604,C2309,P1067,"Books & Media Item 7","Books & Media",2026-05-07,3,793.6,2380.8,0.05,"Credit Card",6,Chennai,2025,0,"No Return",0,0,Blue,0.29
+ORD11087,C2310,P1021,"Fashion Item 6",Fashion,2025-07-29,1,511.08,511.08,0.19,COD,9,Bengaluru,2023,0,"No Return",0,0,Green,0.69
+ORD10339,C2310,P1057,"Sports & Fitness Item 12","Sports & Fitness",2026-05-27,1,3481.7,3481.7,0.07,"Debit Card",8,Bengaluru,2023,0,"No Return",0,0,Beige,1.03
+ORD11156,C2311,P1083,"Beauty & Personal Item 8","Beauty & Personal",2026-05-04,3,692.78,2078.33,0.07,COD,4,Ahmedabad,2024,0,"No Return",0,0,Brown,0.5
+ORD10649,C2311,P1011,"Electronics Item 11",Electronics,2025-11-03,3,9090.53,27271.6,0.19,UPI,7,Ahmedabad,2024,1,"Defective Product",27271.6,21,Red,1.71
+ORD10070,C2311,P1043,"Home & Kitchen Item 13","Home & Kitchen",2025-11-11,1,5365.9,5365.9,0.24,"Net Banking",10,Ahmedabad,2024,0,"No Return",0,0,Grey,2.48
+ORD10361,C2312,P1036,"Home & Kitchen Item 6","Home & Kitchen",2025-09-25,3,2451.6,7354.8,0,"Debit Card",6,Delhi,2021,0,"No Return",0,0,Brown,2.26
+ORD10131,C2312,P1109,"Grocery Item 4",Grocery,2026-02-02,3,285.56,856.67,0.15,COD,5,Delhi,2021,0,"No Return",0,0,White,0.55
+ORD11654,C2313,P1120,"Grocery Item 15",Grocery,2025-11-10,2,446.95,893.91,0.08,UPI,8,Hyderabad,2022,0,"No Return",0,0,Navy,0.65
+ORD10906,C2313,P1030,"Fashion Item 15",Fashion,2025-10-30,1,835.68,835.68,0.15,UPI,8,Hyderabad,2022,0,"No Return",0,0,Grey,0.34
+ORD10014,C2314,P1059,"Sports & Fitness Item 14","Sports & Fitness",2025-11-21,1,7191.3,7191.3,0.08,UPI,8,Chennai,2025,0,"No Return",0,0,Red,1.27
+ORD11601,C2315,P1056,"Sports & Fitness Item 11","Sports & Fitness",2026-03-10,1,5068.23,5068.23,0.09,"Net Banking",6,Mumbai,2025,0,"No Return",0,0,Navy,1.39
+ORD10946,C2315,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-04-17,2,4058.11,8116.22,0.09,"Net Banking",6,Mumbai,2025,0,"No Return",0,0,White,2.29
+ORD10440,C2315,P1091,"Toys & Games Item 1","Toys & Games",2025-08-28,1,1251.44,1251.44,0.05,"Debit Card",3,Mumbai,2025,0,"No Return",0,0,Grey,0.82
+ORD10246,C2315,P1065,"Books & Media Item 5","Books & Media",2026-04-05,2,1380.14,2760.29,0.04,"Debit Card",2,Mumbai,2025,1,"Size/Fit Issue",2760.29,21,Green,0.46
+ORD10072,C2315,P1106,"Grocery Item 1",Grocery,2025-10-02,2,651.25,1302.5,0.21,"Debit Card",4,Mumbai,2025,0,"No Return",0,0,Blue,0.58
+ORD10332,C2316,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-01-15,1,2372.16,2372.16,0.18,UPI,6,Pune,2021,1,"Duplicate Order",2372.16,6,Brown,0.705
+ORD10116,C2316,P1026,"Fashion Item 11",Fashion,2025-10-06,2,2695.64,5391.27,0.24,"Net Banking",5,Pune,2021,0,"No Return",0,0,Blue,0.42
+ORD10631,C2317,P1109,"Grocery Item 4",Grocery,2026-02-27,1,272.12,272.12,0.19,UPI,9,Hyderabad,2021,0,"No Return",0,0,White,0.55
+ORD10228,C2317,P1083,"Beauty & Personal Item 8","Beauty & Personal",2025-07-09,1,558.69,558.69,0.25,"Credit Card",9,Hyderabad,2021,0,"No Return",0,0,Brown,0.5
+ORD11357,C2318,P1030,"Fashion Item 15",Fashion,2026-02-20,3,845.51,2536.53,0.14,"Net Banking",5,Ahmedabad,2021,0,"No Return",0,0,Grey,0.34
+ORD10350,C2318,P1001,"Electronics Item 1",Electronics,2025-10-05,3,10604.48,31813.43,0.12,"Net Banking",4,Ahmedabad,2021,0,"No Return",0,0,Red,1.9
+ORD10133,C2319,P1105,"Toys & Games Item 15","Toys & Games",2025-10-23,1,3917.9,3917.9,0.1,UPI,3,Bengaluru,2024,0,"No Return",0,0,Red,0.77
+ORD10582,C2320,P1099,"Toys & Games Item 9","Toys & Games",2025-08-20,3,2277.2,6831.6,0.19,"Net Banking",10,Chennai,2025,1,"Changed Mind",6831.6,15,Pink,0.8
+ORD10765,C2321,P1037,"Home & Kitchen Item 7","Home & Kitchen",2026-01-14,3,1965.63,5896.88,0.05,"Credit Card",6,Chennai,2024,1,"Size/Fit Issue",5896.88,6,Grey,2.54
+ORD10589,C2321,P1003,"Electronics Item 3",Electronics,2025-10-27,1,4612.85,4612.85,0.11,UPI,7,Chennai,2024,1,"Changed Mind",4612.85,20,Blue,1.93
+ORD10421,C2321,P1077,"Beauty & Personal Item 2","Beauty & Personal",2025-12-17,3,920.88,2762.63,0.07,"Debit Card",4,Chennai,2024,0,"No Return",0,0,White,0.22
+ORD10869,C2322,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-01-10,2,3661.21,7322.41,0.06,"Credit Card",2,Ahmedabad,2024,1,"Wrong Item Delivered",7322.41,4,White,0.85
+ORD10587,C2322,P1086,"Beauty & Personal Item 11","Beauty & Personal",2025-09-16,1,2234.68,2234.68,0.17,"Credit Card",3,Ahmedabad,2024,1,"Changed Mind",2234.68,4,White,0.1
+ORD11457,C2323,P1119,"Grocery Item 14",Grocery,2026-05-18,2,1076.93,2153.86,0.01,COD,8,Hyderabad,2024,0,"No Return",0,0,Black,0.73
+ORD11388,C2323,P1073,"Books & Media Item 13","Books & Media",2025-07-22,1,1125.88,1125.88,0.19,UPI,4,Hyderabad,2024,0,"No Return",0,0,Pink,0.29
+ORD11261,C2323,P1118,"Grocery Item 13",Grocery,2025-11-24,1,458.71,458.71,0.24,"Net Banking",4,Hyderabad,2024,0,"No Return",0,0,Navy,0.27
+ORD11006,C2323,P1062,"Books & Media Item 2","Books & Media",2025-08-03,1,1082.23,1082.23,0.07,"Net Banking",7,Hyderabad,2024,0,"No Return",0,0,Grey,0.26
+ORD11377,C2324,P1055,"Sports & Fitness Item 10","Sports & Fitness",2026-05-07,3,7088.02,21264.05,0.02,UPI,4,Bengaluru,2024,0,"No Return",0,0,Navy,1.41
+ORD11207,C2324,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-11-13,3,5465.7,16397.09,0.13,"Net Banking",7,Bengaluru,2024,0,"No Return",0,0,Blue,1.4
+ORD11250,C2325,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-02-08,3,1508.68,4526.04,0.12,"Credit Card",9,Hyderabad,2025,0,"No Return",0,0,Black,1.06
+ORD10737,C2325,P1100,"Toys & Games Item 10","Toys & Games",2026-02-24,1,2509.09,2509.09,0.16,"Net Banking",6,Hyderabad,2025,1,"Wrong Item Delivered",2509.09,5,White,0.75
+ORD11531,C2326,P1095,"Toys & Games Item 5","Toys & Games",2026-04-27,3,1110.1,3330.3,0.17,COD,9,Bengaluru,2021,1,"Defective Product",3330.3,24,Red,0.72
+ORD11073,C2326,P1039,"Home & Kitchen Item 9","Home & Kitchen",2025-09-15,1,1605.58,1605.58,0.25,"Net Banking",3,Bengaluru,2021,0,"No Return",0,0,Red,2.23
+ORD10316,C2326,P1074,"Books & Media Item 14","Books & Media",2026-06-12,3,452.46,1357.38,0.23,"Net Banking",4,Bengaluru,2021,0,"No Return",0,0,Red,0.61
+ORD11572,C2327,P1106,"Grocery Item 1",Grocery,2026-01-11,2,651.25,1302.5,0.21,COD,5,Chennai,2024,0,"No Return",0,0,Blue,0.58
+ORD11049,C2327,P1120,"Grocery Item 15",Grocery,2025-10-28,1,369.22,369.22,0.24,"Credit Card",2,Chennai,2024,0,"No Return",0,0,Navy,0.65
+ORD10630,C2327,P1012,"Electronics Item 12",Electronics,2025-10-21,2,11777.07,23554.14,0.16,UPI,4,Chennai,2024,0,"No Return",0,0,Black,1.71
+ORD10258,C2327,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-12-23,1,3314.75,3314.75,0.02,UPI,6,Chennai,2024,1,"Wrong Item Delivered",3314.75,11,Brown,0.04
+ORD11632,C2328,P1082,"Beauty & Personal Item 7","Beauty & Personal",2026-06-14,2,2020.6,4041.21,0.15,"Debit Card",3,Kolkata,2025,0,"No Return",0,0,Brown,0.27
+ORD11625,C2328,P1106,"Grocery Item 1",Grocery,2026-02-06,3,667.74,2003.22,0.19,"Debit Card",4,Kolkata,2025,0,"No Return",0,0,Blue,0.58
+ORD11401,C2328,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-03-09,2,3100.75,6201.5,0.11,"Debit Card",3,Kolkata,2025,1,"Damaged in Transit",6201.5,14,Grey,0.27
+ORD10592,C2328,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-01-21,3,2410.48,7231.45,0.01,"Credit Card",2,Kolkata,2025,0,"No Return",0,0,White,2.65
+ORD10532,C2328,P1026,"Fashion Item 11",Fashion,2026-04-25,1,2908.45,2908.45,0.18,"Net Banking",9,Kolkata,2025,1,"Changed Mind",2908.45,4,Blue,0.42
+ORD10989,C2329,P1036,"Home & Kitchen Item 6","Home & Kitchen",2025-08-15,2,2157.41,4314.82,0.12,"Debit Card",9,Chennai,2021,0,"No Return",0,0,Brown,2.26
+ORD10663,C2329,P1099,"Toys & Games Item 9","Toys & Games",2025-08-14,3,2811.36,8434.08,0,UPI,3,Chennai,2021,0,"No Return",0,0,Pink,0.8
+ORD11481,C2330,P1017,"Fashion Item 2",Fashion,2025-09-08,1,564.97,564.97,0.2,"Net Banking",4,Chennai,2023,0,"No Return",0,0,Grey,0.2
+ORD11399,C2330,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-05-16,1,2822.03,2822.03,0.19,COD,3,Chennai,2023,0,"No Return",0,0,Grey,0.27
+ORD10809,C2330,P1100,"Toys & Games Item 10","Toys & Games",2025-10-31,1,2568.83,2568.83,0.14,"Net Banking",6,Chennai,2023,0,"No Return",0,0,White,0.75
+ORD10323,C2330,P1070,"Books & Media Item 10","Books & Media",2025-07-26,1,767.97,767.97,0.21,"Debit Card",6,Chennai,2023,0,"No Return",0,0,Black,0.17
+ORD10961,C2331,P1002,"Electronics Item 2",Electronics,2026-05-08,1,11537.89,11537.89,0.16,"Debit Card",2,Ahmedabad,2022,0,"No Return",0,0,White,1.77
+ORD10529,C2331,P1080,"Beauty & Personal Item 5","Beauty & Personal",2025-12-11,2,2661.45,5322.9,0.08,"Net Banking",7,Ahmedabad,2022,0,"No Return",0,0,Brown,0.705
+ORD11276,C2332,P1100,"Toys & Games Item 10","Toys & Games",2026-01-28,2,2867.53,5735.06,0.04,UPI,5,Ahmedabad,2025,0,"No Return",0,0,White,0.75
+ORD11151,C2332,P1014,"Electronics Item 14",Electronics,2026-01-01,3,5841.48,17524.45,0.04,COD,6,Ahmedabad,2025,0,"No Return",0,0,White,1.42
+ORD10457,C2332,P1055,"Sports & Fitness Item 10","Sports & Fitness",2026-01-18,1,7232.67,7232.67,0,"Credit Card",7,Ahmedabad,2025,0,"No Return",0,0,Navy,1.41
+ORD10074,C2332,P1090,"Beauty & Personal Item 15","Beauty & Personal",2025-10-03,2,1588.51,3177.01,0.06,"Debit Card",3,Ahmedabad,2025,0,"No Return",0,0,White,0.3
+ORD11102,C2333,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-06-18,3,6972.84,20918.52,0.05,UPI,7,Ahmedabad,2023,0,"No Return",0,0,Pink,2.53
+ORD10792,C2333,P1024,"Fashion Item 9",Fashion,2026-04-02,3,2207.15,6621.46,0.19,"Credit Card",7,Ahmedabad,2023,1,"Duplicate Order",6621.46,6,Blue,0.12
+ORD11522,C2334,P1038,"Home & Kitchen Item 8","Home & Kitchen",2026-04-01,2,5784.82,11569.64,0.15,UPI,3,Kolkata,2025,1,"Duplicate Order",11569.64,25,Red,2.11
+ORD10643,C2334,P1007,"Electronics Item 7",Electronics,2025-10-09,2,4443.55,8887.1,0.13,COD,7,Kolkata,2025,0,"No Return",0,0,Brown,2.12
+ORD10329,C2334,P1078,"Beauty & Personal Item 3","Beauty & Personal",2025-12-20,2,2787.69,5575.37,0.1,COD,6,Kolkata,2025,0,"No Return",0,0,Blue,0.14
+ORD11394,C2335,P1056,"Sports & Fitness Item 11","Sports & Fitness",2026-04-18,3,5346.7,16040.1,0.04,"Credit Card",2,Pune,2024,0,"No Return",0,0,Navy,1.39
+ORD11150,C2335,P1095,"Toys & Games Item 5","Toys & Games",2025-08-20,1,1043.23,1043.23,0.22,"Debit Card",8,Pune,2024,0,"No Return",0,0,Red,0.72
+ORD10770,C2335,P1068,"Books & Media Item 8","Books & Media",2026-02-11,3,1219.18,3657.55,0.08,"Credit Card",7,Pune,2024,0,"No Return",0,0,Green,0.5
+ORD10714,C2336,P1009,"Electronics Item 9",Electronics,2025-08-28,3,4015.89,12047.67,0.16,"Debit Card",4,Kolkata,2022,1,"Changed Mind",12047.67,25,Brown,1.71
+ORD11569,C2337,P1016,"Fashion Item 1",Fashion,2025-08-27,2,721.99,1443.97,0.01,"Net Banking",3,Hyderabad,2025,0,"No Return",0,0,Navy,0.29
+ORD11327,C2337,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-04-10,3,1431.79,4295.36,0.13,"Credit Card",5,Hyderabad,2025,0,"No Return",0,0,Brown,0.09
+ORD11298,C2337,P1028,"Fashion Item 13",Fashion,2025-10-20,3,1763.77,5291.32,0.07,"Net Banking",10,Hyderabad,2025,0,"No Return",0,0,Beige,0.48
+ORD10904,C2337,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-08-22,2,6219.59,12439.17,0.01,"Debit Card",10,Hyderabad,2025,0,"No Return",0,0,Blue,1.4
+ORD10725,C2337,P1080,"Beauty & Personal Item 5","Beauty & Personal",2025-10-02,3,2372.16,7116.48,0.18,COD,5,Hyderabad,2025,0,"No Return",0,0,Brown,0.705
+ORD10212,C2337,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-01-08,3,1234.3,3702.89,0.25,"Credit Card",10,Hyderabad,2025,0,"No Return",0,0,Brown,0.09
+ORD11630,C2338,P1111,"Grocery Item 6",Grocery,2026-05-26,2,513.75,1027.51,0.04,"Net Banking",2,Pune,2022,0,"No Return",0,0,Green,0.12
+ORD10971,C2339,P1015,"Electronics Item 15",Electronics,2025-08-19,1,14354.04,14354.04,0.17,"Debit Card",5,Pune,2021,0,"No Return",0,0,Grey,1.46
+ORD10627,C2339,P1039,"Home & Kitchen Item 9","Home & Kitchen",2025-11-25,1,1841.06,1841.06,0.14,UPI,4,Pune,2021,0,"No Return",0,0,Red,2.23
+ORD10594,C2339,P1030,"Fashion Item 15",Fashion,2026-05-27,3,757.03,2271.08,0.23,"Debit Card",3,Pune,2021,1,"Better Price Found",2271.08,23,Grey,0.34
+ORD11442,C2340,P1058,"Sports & Fitness Item 13","Sports & Fitness",2026-02-19,1,4547.7,4547.7,0.09,"Debit Card",5,Kolkata,2024,0,"No Return",0,0,Brown,1.14
+ORD11163,C2340,P1087,"Beauty & Personal Item 12","Beauty & Personal",2026-01-13,1,2527.2,2527.2,0.01,UPI,3,Kolkata,2024,0,"No Return",0,0,Navy,0.38
+ORD10975,C2341,P1047,"Sports & Fitness Item 2","Sports & Fitness",2025-09-08,2,2077.06,4154.13,0.2,"Net Banking",2,Pune,2024,1,"Quality Not as Expected",4154.13,25,Brown,1.11
+ORD10115,C2341,P1025,"Fashion Item 10",Fashion,2025-12-16,1,457.99,457.99,0.07,"Debit Card",9,Pune,2024,0,"No Return",0,0,White,0.29
+ORD11498,C2342,P1092,"Toys & Games Item 2","Toys & Games",2026-06-03,3,346.41,1039.23,0.01,UPI,3,Bengaluru,2024,1,"Wrong Item Delivered",1039.23,12,Brown,0.99
+ORD10648,C2342,P1099,"Toys & Games Item 9","Toys & Games",2025-10-18,3,2642.68,7928.04,0.06,UPI,6,Bengaluru,2024,0,"No Return",0,0,Pink,0.8
+ORD11057,C2343,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-01-11,3,3213.28,9639.84,0.05,"Credit Card",7,Mumbai,2022,0,"No Return",0,0,Brown,0.04
+ORD10026,C2343,P1025,"Fashion Item 10",Fashion,2025-10-15,3,457.99,1373.96,0.07,COD,10,Mumbai,2022,0,"No Return",0,0,White,0.29
+ORD10954,C2344,P1092,"Toys & Games Item 2","Toys & Games",2026-04-18,1,304.42,304.42,0.13,"Debit Card",5,Kolkata,2021,0,"No Return",0,0,Brown,0.99
+ORD11191,C2345,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-06-18,1,3912.61,3912.61,0.23,"Credit Card",5,Ahmedabad,2021,0,"No Return",0,0,Pink,1.41
+ORD10628,C2345,P1063,"Books & Media Item 3","Books & Media",2026-06-04,3,252.5,757.51,0.16,"Credit Card",4,Ahmedabad,2021,0,"No Return",0,0,Navy,0.08
+ORD10028,C2345,P1004,"Electronics Item 4",Electronics,2026-06-24,2,11272.33,22544.66,0.11,"Debit Card",9,Ahmedabad,2021,0,"No Return",0,0,Brown,2.1
+ORD11075,C2347,P1089,"Beauty & Personal Item 14","Beauty & Personal",2026-03-19,3,1365.96,4097.87,0.17,COD,4,Bengaluru,2024,1,"Wrong Item Delivered",4097.87,7,Brown,0.09
+ORD10768,C2347,P1034,"Home & Kitchen Item 4","Home & Kitchen",2026-05-09,3,3478.38,10435.14,0.22,"Net Banking",2,Bengaluru,2024,1,"Size/Fit Issue",10435.14,4,White,2.29
+ORD11112,C2348,P1112,"Grocery Item 7",Grocery,2025-07-09,1,459.8,459.8,0.21,"Credit Card",8,Bengaluru,2021,0,"No Return",0,0,Blue,0.49
+ORD11048,C2348,P1070,"Books & Media Item 10","Books & Media",2025-09-04,3,904.06,2712.19,0.07,"Credit Card",6,Bengaluru,2021,0,"No Return",0,0,Black,0.17
+ORD10208,C2349,P1098,"Toys & Games Item 8","Toys & Games",2025-11-02,3,3187.71,9563.12,0.07,UPI,7,Ahmedabad,2023,1,"Defective Product",9563.12,24,White,0.85
+ORD11015,C2351,P1094,"Toys & Games Item 4","Toys & Games",2025-12-05,3,230.17,690.51,0.19,"Debit Card",3,Pune,2021,1,"Better Price Found",690.51,13,Red,0.73
+ORD10818,C2351,P1007,"Electronics Item 7",Electronics,2026-04-30,1,3932.8,3932.8,0.23,"Debit Card",5,Pune,2021,1,"Duplicate Order",3932.8,20,Brown,2.12
+ORD10799,C2351,P1093,"Toys & Games Item 3","Toys & Games",2025-08-12,1,1289.32,1289.32,0.04,UPI,4,Pune,2021,0,"No Return",0,0,White,0.66
+ORD10578,C2352,P1088,"Beauty & Personal Item 13","Beauty & Personal",2025-08-28,3,3205.27,9615.81,0.08,"Credit Card",4,Kolkata,2025,1,"Duplicate Order",9615.81,15,Grey,0.27
+ORD11517,C2353,P1015,"Electronics Item 15",Electronics,2026-02-21,3,15218.74,45656.21,0.12,"Net Banking",3,Pune,2023,0,"No Return",0,0,Grey,1.46
+ORD10917,C2353,P1014,"Electronics Item 14",Electronics,2026-03-06,2,4624.51,9249.02,0.24,"Debit Card",3,Pune,2023,0,"No Return",0,0,White,1.42
+ORD10432,C2353,P1047,"Sports & Fitness Item 2","Sports & Fitness",2025-09-23,1,2103.03,2103.03,0.19,"Credit Card",3,Pune,2023,0,"No Return",0,0,Brown,1.11
+ORD10185,C2353,P1113,"Grocery Item 8",Grocery,2025-07-11,3,442.08,1326.25,0.21,"Debit Card",5,Pune,2023,0,"No Return",0,0,Brown,0.51
+ORD10870,C2354,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-03-21,2,7738.46,15476.93,0.01,"Credit Card",8,Ahmedabad,2025,0,"No Return",0,0,Red,1.27
+ORD10781,C2354,P1107,"Grocery Item 2",Grocery,2025-12-10,1,89.78,89.78,0.25,UPI,9,Ahmedabad,2025,0,"No Return",0,0,Grey,0.88
+ORD10006,C2354,P1064,"Books & Media Item 4","Books & Media",2025-07-18,2,327.16,654.32,0.1,COD,10,Ahmedabad,2025,0,"No Return",0,0,Red,0.06
+ORD11047,C2356,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-07-10,2,3973.23,7946.45,0.21,"Debit Card",8,Delhi,2022,1,"Wrong Item Delivered",7946.45,6,Black,2.5
+ORD10797,C2357,P1024,"Fashion Item 9",Fashion,2026-03-27,3,2179.9,6539.71,0.2,UPI,5,Chennai,2022,0,"No Return",0,0,Blue,0.12
+ORD11415,C2358,P1075,"Books & Media Item 15","Books & Media",2026-01-29,2,234.8,469.59,0.22,UPI,9,Delhi,2024,1,"Size/Fit Issue",469.59,13,Grey,0.705
+ORD11104,C2358,P1093,"Toys & Games Item 3","Toys & Games",2025-11-08,3,1141.58,3424.75,0.15,"Net Banking",7,Delhi,2024,1,"Defective Product",3424.75,17,White,0.66
+ORD11286,C2359,P1114,"Grocery Item 9",Grocery,2025-10-13,1,157.72,157.72,0.03,UPI,10,Delhi,2021,0,"No Return",0,0,Brown,0.99
+ORD10650,C2360,P1103,"Toys & Games Item 13","Toys & Games",2025-09-14,1,3109.76,3109.76,0.08,"Debit Card",9,Ahmedabad,2022,0,"No Return",0,0,Grey,0.73
+ORD10225,C2360,P1034,"Home & Kitchen Item 4","Home & Kitchen",2025-07-13,1,3389.19,3389.19,0.24,"Net Banking",10,Ahmedabad,2022,0,"No Return",0,0,White,2.29
+ORD10978,C2361,P1063,"Books & Media Item 3","Books & Media",2025-12-16,1,261.52,261.52,0.13,UPI,8,Chennai,2021,0,"No Return",0,0,Navy,0.08
+ORD10280,C2361,P1102,"Toys & Games Item 12","Toys & Games",2026-04-29,3,1119.82,3359.45,0.03,"Debit Card",10,Chennai,2021,0,"No Return",0,0,Blue,0.72
+ORD10186,C2361,P1103,"Toys & Games Item 13","Toys & Games",2025-09-12,3,2737.94,8213.81,0.19,"Debit Card",2,Chennai,2021,0,"No Return",0,0,Grey,0.73
+ORD11294,C2362,P1027,"Fashion Item 12",Fashion,2026-01-02,2,3308.48,6616.96,0.15,"Debit Card",2,Mumbai,2023,0,"No Return",0,0,Blue,0.17
+ORD11232,C2362,P1098,"Toys & Games Item 8","Toys & Games",2026-03-13,2,2707.84,5415.67,0.21,UPI,8,Mumbai,2023,0,"No Return",0,0,White,0.85
+ORD11527,C2363,P1014,"Electronics Item 14",Electronics,2025-07-01,3,5354.69,16064.08,0.12,"Credit Card",9,Mumbai,2023,1,"Quality Not as Expected",16064.08,3,White,1.42
+ORD11558,C2364,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-02-05,2,2142.65,4285.3,0.12,"Debit Card",2,Kolkata,2023,1,"Defective Product",4285.3,21,White,2.65
+ORD11667,C2365,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-05-13,1,5940.64,5940.64,0.24,"Credit Card",8,Pune,2022,0,"No Return",0,0,Red,1.27
+ORD11027,C2365,P1072,"Books & Media Item 12","Books & Media",2025-12-12,3,658.62,1975.86,0.25,"Net Banking",8,Pune,2022,0,"No Return",0,0,Brown,0.61
+ORD10667,C2365,P1098,"Toys & Games Item 8","Toys & Games",2025-07-06,1,2605.01,2605.01,0.24,COD,10,Pune,2022,1,"Damaged in Transit",2605.01,20,White,0.85
+ORD11565,C2366,P1113,"Grocery Item 8",Grocery,2025-08-17,3,498.04,1494.13,0.11,UPI,4,Hyderabad,2025,0,"No Return",0,0,Brown,0.51
+ORD10949,C2366,P1064,"Books & Media Item 4","Books & Media",2026-03-05,3,290.81,872.42,0.2,UPI,5,Hyderabad,2025,0,"No Return",0,0,Red,0.06
+ORD10622,C2366,P1056,"Sports & Fitness Item 11","Sports & Fitness",2025-12-28,1,4399.89,4399.89,0.21,"Net Banking",3,Hyderabad,2025,0,"No Return",0,0,Navy,1.39
+ORD10427,C2366,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-12-31,3,2841.22,8523.65,0.16,"Credit Card",7,Hyderabad,2025,0,"No Return",0,0,Brown,0.04
+ORD10197,C2368,P1118,"Grocery Item 13",Grocery,2025-12-24,1,513.03,513.03,0.15,UPI,6,Bengaluru,2022,0,"No Return",0,0,Navy,0.27
+ORD10019,C2368,P1103,"Toys & Games Item 13","Toys & Games",2025-12-08,1,2805.54,2805.54,0.17,"Net Banking",10,Bengaluru,2022,0,"No Return",0,0,Grey,0.73
+ORD11323,C2369,P1120,"Grocery Item 15",Grocery,2025-08-30,1,442.1,442.1,0.09,UPI,5,Bengaluru,2021,1,"Better Price Found",442.1,13,Navy,0.65
+ORD11083,C2369,P1018,"Fashion Item 3",Fashion,2025-09-26,3,2155.09,6465.28,0.24,"Net Banking",3,Bengaluru,2021,0,"No Return",0,0,Red,0.46
+ORD10488,C2369,P1019,"Fashion Item 4",Fashion,2025-07-13,3,2927.44,8782.31,0.13,"Net Banking",4,Bengaluru,2021,0,"No Return",0,0,Brown,0.22
+ORD11594,C2370,P1117,"Grocery Item 12",Grocery,2025-07-22,3,207.48,622.45,0.14,UPI,9,Pune,2025,0,"No Return",0,0,Beige,0.49
+ORD11479,C2370,P1035,"Home & Kitchen Item 5","Home & Kitchen",2025-11-15,3,1494.09,4482.28,0.09,UPI,9,Pune,2025,1,"Quality Not as Expected",4482.28,4,Navy,2.66
+ORD10778,C2370,P1066,"Books & Media Item 6","Books & Media",2026-05-29,3,1374.33,4122.98,0.06,"Net Banking",10,Pune,2025,0,"No Return",0,0,Black,0.57
+ORD10071,C2370,P1048,"Sports & Fitness Item 3","Sports & Fitness",2025-12-06,2,4878.06,9756.12,0.04,"Net Banking",4,Pune,2025,0,"No Return",0,0,Pink,1.41
+ORD10779,C2371,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-02-15,1,424.74,424.74,0.12,"Net Banking",6,Hyderabad,2024,1,"Changed Mind",424.74,16,Beige,0.22
+ORD10728,C2372,P1054,"Sports & Fitness Item 9","Sports & Fitness",2025-10-19,3,1691.2,5073.6,0.06,UPI,2,Bengaluru,2022,0,"No Return",0,0,Black,1.32
+ORD10053,C2372,P1020,"Fashion Item 5",Fashion,2025-07-23,3,708.87,2126.62,0.14,"Debit Card",2,Bengaluru,2022,0,"No Return",0,0,Navy,0.12
+ORD11571,C2374,P1026,"Fashion Item 11",Fashion,2026-06-08,2,2908.45,5816.9,0.18,"Debit Card",2,Ahmedabad,2023,0,"No Return",0,0,Blue,0.42
+ORD11185,C2374,P1013,"Electronics Item 13",Electronics,2026-04-15,3,12238.14,36714.43,0.06,COD,2,Ahmedabad,2023,1,"Wrong Item Delivered",36714.43,22,Grey,1.85
+ORD11171,C2374,P1016,"Fashion Item 1",Fashion,2025-07-14,3,568.84,1706.52,0.22,COD,5,Ahmedabad,2023,0,"No Return",0,0,Navy,0.29
+ORD10853,C2374,P1022,"Fashion Item 7",Fashion,2026-05-15,1,3253.81,3253.81,0.14,UPI,10,Ahmedabad,2023,1,"Quality Not as Expected",3253.81,9,Pink,0.35
+ORD10333,C2374,P1062,"Books & Media Item 2","Books & Media",2026-02-22,1,1105.51,1105.51,0.05,"Debit Card",10,Ahmedabad,2023,0,"No Return",0,0,Grey,0.26
+ORD10145,C2375,P1075,"Books & Media Item 15","Books & Media",2026-05-07,3,279.95,839.85,0.07,COD,3,Mumbai,2024,0,"No Return",0,0,Grey,0.705
+ORD10200,C2376,P1085,"Beauty & Personal Item 10","Beauty & Personal",2025-10-09,3,3247.1,9741.31,0.04,"Credit Card",6,Chennai,2025,0,"No Return",0,0,Brown,0.04
+ORD10640,C2377,P1013,"Electronics Item 13",Electronics,2025-08-17,1,10806.02,10806.02,0.17,"Debit Card",7,Bengaluru,2021,0,"No Return",0,0,Grey,1.85
+ORD10256,C2378,P1010,"Electronics Item 10",Electronics,2025-11-27,1,7495.65,7495.65,0.11,"Net Banking",4,Ahmedabad,2023,0,"No Return",0,0,Beige,1.91
+ORD11487,C2379,P1086,"Beauty & Personal Item 11","Beauty & Personal",2025-09-15,1,2665.46,2665.46,0.01,"Net Banking",9,Chennai,2024,1,"Better Price Found",2665.46,11,White,0.1
+ORD10445,C2379,P1075,"Books & Media Item 15","Books & Media",2026-02-04,3,252.86,758.57,0.16,"Debit Card",3,Chennai,2024,0,"No Return",0,0,Grey,0.705
+ORD11310,C2380,P1040,"Home & Kitchen Item 10","Home & Kitchen",2026-06-24,1,5996.88,5996.88,0.08,COD,2,Chennai,2024,0,"No Return",0,0,Navy,2.54
+ORD10383,C2380,P1110,"Grocery Item 5",Grocery,2025-10-30,3,506.71,1520.14,0.24,UPI,2,Chennai,2024,0,"No Return",0,0,Black,0.49
+ORD11515,C2382,P1116,"Grocery Item 11",Grocery,2025-10-14,2,1014.94,2029.88,0.09,UPI,8,Pune,2024,0,"No Return",0,0,White,0.56
+ORD11497,C2382,P1045,"Home & Kitchen Item 15","Home & Kitchen",2026-04-08,1,2623.24,2623.24,0.23,"Debit Card",10,Pune,2024,0,"No Return",0,0,Beige,2.2
+ORD11614,C2383,P1112,"Grocery Item 7",Grocery,2025-07-31,2,552.92,1105.84,0.05,"Credit Card",10,Delhi,2022,0,"No Return",0,0,Blue,0.49
+ORD10307,C2383,P1019,"Fashion Item 4",Fashion,2026-03-24,1,2927.44,2927.44,0.13,"Net Banking",7,Delhi,2022,0,"No Return",0,0,Brown,0.22
+ORD11103,C2385,P1072,"Books & Media Item 12","Books & Media",2026-03-26,3,658.62,1975.86,0.25,COD,7,Kolkata,2025,0,"No Return",0,0,Brown,0.61
+ORD11072,C2385,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-09-24,3,1872.72,5618.14,0.06,"Net Banking",7,Kolkata,2025,1,"Changed Mind",5618.14,18,Green,2.38
+ORD11627,C2386,P1095,"Toys & Games Item 5","Toys & Games",2026-05-07,2,1110.1,2220.2,0.17,"Debit Card",3,Chennai,2023,0,"No Return",0,0,Red,0.72
+ORD10730,C2386,P1110,"Grocery Item 5",Grocery,2025-08-03,1,526.72,526.72,0.21,"Credit Card",8,Chennai,2023,0,"No Return",0,0,Black,0.49
+ORD10976,C2387,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-02-14,2,2773.57,5547.14,0.18,"Net Banking",6,Mumbai,2024,0,"No Return",0,0,Brown,0.04
+ORD10516,C2387,P1085,"Beauty & Personal Item 10","Beauty & Personal",2026-06-06,3,2908.86,8726.59,0.14,COD,10,Mumbai,2024,0,"No Return",0,0,Brown,0.04
+ORD10498,C2387,P1105,"Toys & Games Item 15","Toys & Games",2025-09-02,3,4266.16,12798.47,0.02,"Debit Card",9,Mumbai,2024,0,"No Return",0,0,Red,0.77
+ORD10250,C2387,P1075,"Books & Media Item 15","Books & Media",2026-03-16,1,255.87,255.87,0.15,"Credit Card",8,Mumbai,2024,0,"No Return",0,0,Grey,0.705
+ORD10328,C2388,P1073,"Books & Media Item 13","Books & Media",2026-03-15,1,1348.27,1348.27,0.03,UPI,2,Chennai,2021,0,"No Return",0,0,Pink,0.29
+ORD11189,C2390,P1026,"Fashion Item 11",Fashion,2026-01-19,1,2837.51,2837.51,0.2,"Net Banking",6,Ahmedabad,2023,0,"No Return",0,0,Blue,0.42
+ORD11593,C2391,P1073,"Books & Media Item 13","Books & Media",2026-05-28,1,1209.27,1209.27,0.13,COD,10,Hyderabad,2025,0,"No Return",0,0,Pink,0.29
+ORD11116,C2391,P1049,"Sports & Fitness Item 4","Sports & Fitness",2026-03-27,2,3768.94,7537.88,0.09,COD,8,Hyderabad,2025,0,"No Return",0,0,Pink,1.27
+ORD10892,C2391,P1060,"Sports & Fitness Item 15","Sports & Fitness",2025-08-06,3,5340.05,16020.15,0.15,"Debit Card",3,Hyderabad,2025,0,"No Return",0,0,Blue,1.4
+ORD10611,C2391,P1077,"Beauty & Personal Item 2","Beauty & Personal",2026-04-29,3,871.37,2614.1,0.12,COD,9,Hyderabad,2025,0,"No Return",0,0,White,0.22
+ORD11243,C2392,P1033,"Home & Kitchen Item 3","Home & Kitchen",2026-02-08,1,4576.75,4576.75,0.09,"Debit Card",8,Kolkata,2022,0,"No Return",0,0,Black,2.5
+ORD11155,C2392,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-03-08,2,7002.27,14004.54,0.22,"Net Banking",7,Kolkata,2022,0,"No Return",0,0,Black,1.26
+ORD10092,C2392,P1061,"Books & Media Item 1","Books & Media",2026-01-22,1,877.65,877.65,0.18,COD,6,Kolkata,2022,1,"Better Price Found",877.65,25,Brown,0.2
+ORD11375,C2393,P1032,"Home & Kitchen Item 2","Home & Kitchen",2025-12-13,3,5504.48,16513.43,0.04,"Debit Card",6,Hyderabad,2025,0,"No Return",0,0,Blue,2.87
+ORD10855,C2393,P1071,"Books & Media Item 11","Books & Media",2026-05-27,3,536.92,1610.76,0.18,"Debit Card",4,Hyderabad,2025,0,"No Return",0,0,Black,0.37
+ORD10776,C2393,P1048,"Sports & Fitness Item 3","Sports & Fitness",2025-12-10,2,4878.06,9756.12,0.04,"Debit Card",5,Hyderabad,2025,0,"No Return",0,0,Pink,1.41
+ORD11417,C2394,P1048,"Sports & Fitness Item 3","Sports & Fitness",2025-09-08,1,4166.67,4166.67,0.18,"Net Banking",6,Chennai,2022,0,"No Return",0,0,Pink,1.41
+ORD10758,C2394,P1095,"Toys & Games Item 5","Toys & Games",2025-07-25,2,1297.35,2594.69,0.03,"Credit Card",8,Chennai,2022,1,"Size/Fit Issue",2594.69,14,Red,0.72
+ORD10376,C2394,P1112,"Grocery Item 7",Grocery,2026-02-07,3,442.34,1327.01,0.24,"Net Banking",10,Chennai,2022,0,"No Return",0,0,Blue,0.49
+ORD10157,C2394,P1037,"Home & Kitchen Item 7","Home & Kitchen",2025-12-22,1,1924.24,1924.24,0.07,UPI,9,Chennai,2022,0,"No Return",0,0,Grey,2.54
+ORD11664,C2395,P1015,"Electronics Item 15",Electronics,2026-02-14,3,16083.44,48250.32,0.07,UPI,5,Delhi,2021,0,"No Return",0,0,Grey,1.46
+ORD10794,C2395,P1005,"Electronics Item 5",Electronics,2026-01-12,2,2435.63,4871.25,0.17,"Debit Card",2,Delhi,2021,1,"Duplicate Order",4871.25,14,Navy,1.75
+ORD10662,C2395,P1065,"Books & Media Item 5","Books & Media",2025-09-18,1,1178.87,1178.87,0.18,"Net Banking",8,Delhi,2021,0,"No Return",0,0,Green,0.46
+ORD11154,C2396,P1080,"Beauty & Personal Item 5","Beauty & Personal",2026-06-07,3,2545.73,7637.2,0.12,"Net Banking",2,Chennai,2024,0,"No Return",0,0,Brown,0.705
+ORD11384,C2397,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-02-10,3,1388.67,4166.02,0.19,"Credit Card",3,Mumbai,2025,0,"No Return",0,0,Black,1.06
+ORD11018,C2398,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-09-01,3,4979.11,14937.32,0.01,COD,6,Kolkata,2022,1,"Better Price Found",14937.32,12,Black,2.5
+ORD10791,C2398,P1112,"Grocery Item 7",Grocery,2025-07-16,3,529.64,1588.91,0.09,"Credit Card",10,Kolkata,2022,0,"No Return",0,0,Blue,0.49
+ORD10749,C2398,P1014,"Electronics Item 14",Electronics,2025-10-28,3,5354.69,16064.08,0.12,"Net Banking",2,Kolkata,2022,1,"Damaged in Transit",16064.08,4,White,1.42
+ORD11655,C2399,P1018,"Fashion Item 3",Fashion,2026-02-09,1,2495.37,2495.37,0.12,"Credit Card",4,Delhi,2023,0,"No Return",0,0,Red,0.46
+ORD10602,C2399,P1065,"Books & Media Item 5","Books & Media",2025-10-02,2,1236.38,2472.76,0.14,"Net Banking",6,Delhi,2023,0,"No Return",0,0,Green,0.46
+ORD10763,C2400,P1029,"Fashion Item 14",Fashion,2026-01-11,3,2524.39,7573.17,0.15,UPI,6,Kolkata,2024,1,"Changed Mind",7573.17,3,Grey,0.28
+ORD10429,C2400,P1096,"Toys & Games Item 6","Toys & Games",2025-12-02,1,3943.28,3943.28,0.09,UPI,5,Kolkata,2024,0,"No Return",0,0,Blue,0.51
+ORD11350,C2401,P1058,"Sports & Fitness Item 13","Sports & Fitness",2026-03-06,1,4797.57,4797.57,0.04,"Debit Card",4,Bengaluru,2022,0,"No Return",0,0,Brown,1.14
+ORD11297,C2401,P1119,"Grocery Item 14",Grocery,2026-04-01,2,968.15,1936.3,0.11,"Net Banking",7,Bengaluru,2022,0,"No Return",0,0,Black,0.73
+ORD10247,C2401,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-05-25,1,6385.65,6385.65,0.13,"Debit Card",3,Bengaluru,2022,0,"No Return",0,0,Pink,2.53
+ORD10031,C2401,P1012,"Electronics Item 12",Electronics,2025-07-21,1,13599.71,13599.71,0.03,"Debit Card",9,Bengaluru,2022,1,"Defective Product",13599.71,7,Black,1.71
+ORD11342,C2402,P1008,"Electronics Item 8",Electronics,2026-06-27,3,8689.32,26067.95,0.24,UPI,4,Bengaluru,2025,0,"No Return",0,0,Brown,1.95
+ORD11065,C2403,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-12-23,3,6329.27,18987.82,0.07,"Debit Card",7,Kolkata,2025,1,"Damaged in Transit",18987.82,22,Red,2.11
+ORD10500,C2403,P1120,"Grocery Item 15",Grocery,2026-06-27,3,388.66,1165.97,0.2,"Debit Card",2,Kolkata,2025,0,"No Return",0,0,Navy,0.65
+ORD10305,C2403,P1004,"Electronics Item 4",Electronics,2025-10-09,2,9752.47,19504.93,0.23,"Net Banking",8,Kolkata,2025,0,"No Return",0,0,Brown,2.1
+ORD11477,C2404,P1114,"Grocery Item 9",Grocery,2026-04-07,1,143.09,143.09,0.12,"Net Banking",8,Chennai,2022,0,"No Return",0,0,Brown,0.99
+ORD10664,C2404,P1043,"Home & Kitchen Item 13","Home & Kitchen",2025-08-10,1,6142.54,6142.54,0.13,"Debit Card",2,Chennai,2022,0,"No Return",0,0,Grey,2.48
+ORD10469,C2404,P1081,"Beauty & Personal Item 6","Beauty & Personal",2026-02-24,1,2618.16,2618.16,0.04,UPI,7,Chennai,2022,0,"No Return",0,0,Black,0.16
+ORD10124,C2404,P1011,"Electronics Item 11",Electronics,2026-03-19,2,9876.13,19752.27,0.12,"Debit Card",5,Chennai,2022,0,"No Return",0,0,Red,1.71
+ORD11638,C2405,P1120,"Grocery Item 15",Grocery,2026-01-13,1,432.38,432.38,0.11,COD,3,Chennai,2024,0,"No Return",0,0,Navy,0.65
+ORD11629,C2405,P1039,"Home & Kitchen Item 9","Home & Kitchen",2025-10-13,2,1798.25,3596.49,0.16,COD,2,Chennai,2024,1,"Damaged in Transit",3596.49,21,Red,2.23
+ORD11139,C2405,P1033,"Home & Kitchen Item 3","Home & Kitchen",2026-04-26,2,3822.34,7644.69,0.24,"Net Banking",5,Chennai,2024,0,"No Return",0,0,Black,2.5
+ORD10549,C2406,P1090,"Beauty & Personal Item 15","Beauty & Personal",2025-11-02,1,1385.72,1385.72,0.18,COD,8,Chennai,2023,1,"Duplicate Order",1385.72,24,White,0.3
+ORD10537,C2406,P1014,"Electronics Item 14",Electronics,2025-07-06,2,5841.48,11682.97,0.04,"Debit Card",3,Chennai,2023,0,"No Return",0,0,White,1.42
+ORD10169,C2406,P1070,"Books & Media Item 10","Books & Media",2025-11-17,3,767.97,2303.9,0.21,COD,8,Chennai,2023,0,"No Return",0,0,Black,0.17
+ORD11270,C2407,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-05-12,2,3961.4,7922.79,0.18,"Net Banking",10,Delhi,2024,0,"No Return",0,0,Blue,1.12
+ORD10139,C2407,P1051,"Sports & Fitness Item 6","Sports & Fitness",2026-03-06,1,7540.91,7540.91,0.16,"Net Banking",2,Delhi,2024,0,"No Return",0,0,Black,1.26
+ORD10466,C2408,P1028,"Fashion Item 13",Fashion,2026-02-24,2,1593.09,3186.17,0.16,"Debit Card",2,Delhi,2022,0,"No Return",0,0,Beige,0.48
+ORD10367,C2408,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-01-31,1,371.65,371.65,0.23,COD,9,Delhi,2022,0,"No Return",0,0,Beige,0.22
+ORD10140,C2408,P1010,"Electronics Item 10",Electronics,2025-12-22,1,7158.77,7158.77,0.15,"Net Banking",2,Delhi,2022,0,"No Return",0,0,Beige,1.91
+ORD11500,C2409,P1117,"Grocery Item 12",Grocery,2026-02-12,1,212.31,212.31,0.12,"Credit Card",7,Hyderabad,2024,0,"No Return",0,0,Beige,0.49
+ORD11361,C2409,P1046,"Sports & Fitness Item 1","Sports & Fitness",2026-03-09,1,1594.4,1594.4,0.07,"Debit Card",4,Hyderabad,2024,0,"No Return",0,0,Black,1.06
+ORD10215,C2409,P1094,"Toys & Games Item 4","Toys & Games",2026-01-08,2,215.96,431.92,0.24,"Credit Card",6,Hyderabad,2024,1,"Better Price Found",431.92,10,Red,0.73
+ORD11080,C2410,P1004,"Electronics Item 4",Electronics,2025-10-15,2,12285.57,24571.15,0.03,COD,9,Kolkata,2021,0,"No Return",0,0,Brown,2.1
+ORD10224,C2411,P1022,"Fashion Item 7",Fashion,2026-01-16,2,3745.66,7491.33,0.01,"Debit Card",6,Pune,2021,0,"No Return",0,0,Pink,0.35
+ORD10505,C2412,P1032,"Home & Kitchen Item 2","Home & Kitchen",2025-12-11,2,4816.42,9632.83,0.16,COD,8,Chennai,2025,0,"No Return",0,0,Blue,2.87
+ORD10729,C2413,P1091,"Toys & Games Item 1","Toys & Games",2026-02-16,1,1106.54,1106.54,0.16,"Credit Card",3,Delhi,2024,0,"No Return",0,0,Grey,0.82
+ORD10443,C2413,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-02-08,1,4319.11,4319.11,0.15,"Credit Card",10,Delhi,2024,1,"Size/Fit Issue",4319.11,21,Pink,1.41
+ORD11672,C2414,P1096,"Toys & Games Item 6","Toys & Games",2025-07-11,1,3683.28,3683.28,0.15,UPI,10,Kolkata,2023,0,"No Return",0,0,Blue,0.51
+ORD11367,C2414,P1116,"Grocery Item 11",Grocery,2026-05-28,2,914.56,1829.12,0.18,"Credit Card",4,Kolkata,2023,0,"No Return",0,0,White,0.56
+ORD10378,C2414,P1066,"Books & Media Item 6","Books & Media",2025-10-12,1,1184.26,1184.26,0.19,"Credit Card",6,Kolkata,2023,0,"No Return",0,0,Black,0.57
+ORD10715,C2415,P1113,"Grocery Item 8",Grocery,2025-09-09,2,447.68,895.36,0.2,UPI,7,Pune,2023,0,"No Return",0,0,Brown,0.51
+ORD10527,C2415,P1038,"Home & Kitchen Item 8","Home & Kitchen",2026-01-24,1,6737.61,6737.61,0.01,UPI,6,Pune,2023,0,"No Return",0,0,Red,2.11
+ORD10277,C2415,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-11-04,3,1573.88,4721.63,0.21,COD,9,Pune,2023,0,"No Return",0,0,Green,2.38
+ORD10982,C2418,P1069,"Books & Media Item 9","Books & Media",2025-10-02,3,1144.76,3434.29,0.11,COD,5,Kolkata,2025,1,"Size/Fit Issue",3434.29,17,Brown,0.37
+ORD10342,C2418,P1012,"Electronics Item 12",Electronics,2026-06-07,2,11496.66,22993.32,0.18,"Debit Card",7,Kolkata,2025,1,"Better Price Found",22993.32,15,Black,1.71
+ORD10039,C2418,P1023,"Fashion Item 8",Fashion,2026-03-19,3,3255.31,9765.93,0.19,"Credit Card",8,Kolkata,2025,0,"No Return",0,0,Grey,0.41
+ORD11122,C2420,P1071,"Books & Media Item 11","Books & Media",2026-04-04,2,497.63,995.27,0.24,"Net Banking",6,Ahmedabad,2023,0,"No Return",0,0,Black,0.37
+ORD10788,C2421,P1102,"Toys & Games Item 12","Toys & Games",2025-07-13,3,1073.64,3220.92,0.07,"Debit Card",10,Pune,2021,0,"No Return",0,0,Blue,0.72
+ORD10670,C2421,P1017,"Fashion Item 2",Fashion,2025-07-20,3,685.02,2055.07,0.03,UPI,3,Pune,2021,0,"No Return",0,0,Grey,0.2
+ORD10641,C2421,P1038,"Home & Kitchen Item 8","Home & Kitchen",2025-09-20,3,5648.71,16946.12,0.17,COD,2,Pune,2021,1,"Wrong Item Delivered",16946.12,23,Red,2.11
+ORD11432,C2422,P1081,"Beauty & Personal Item 6","Beauty & Personal",2025-09-07,3,2672.7,8018.12,0.02,UPI,6,Bengaluru,2021,0,"No Return",0,0,Black,0.16
+ORD11406,C2422,P1007,"Electronics Item 7",Electronics,2026-03-30,1,4239.25,4239.25,0.17,"Debit Card",8,Bengaluru,2021,0,"No Return",0,0,Brown,2.12
+ORD10114,C2422,P1117,"Grocery Item 12",Grocery,2025-08-23,1,224.37,224.37,0.07,"Debit Card",9,Bengaluru,2021,0,"No Return",0,0,Beige,0.49
+ORD11552,C2423,P1003,"Electronics Item 3",Electronics,2025-12-11,2,3939.06,7878.13,0.24,"Net Banking",2,Mumbai,2023,0,"No Return",0,0,Blue,1.93
+ORD10760,C2424,P1037,"Home & Kitchen Item 7","Home & Kitchen",2025-07-07,1,1613.88,1613.88,0.22,UPI,2,Ahmedabad,2021,1,"Quality Not as Expected",1613.88,5,Grey,2.54
+ORD10741,C2424,P1094,"Toys & Games Item 4","Toys & Games",2026-01-02,2,252.9,505.8,0.11,UPI,10,Ahmedabad,2021,0,"No Return",0,0,Red,0.73
+ORD10395,C2425,P1097,"Toys & Games Item 7","Toys & Games",2026-06-17,1,2261.48,2261.48,0.16,COD,5,Delhi,2022,0,"No Return",0,0,Green,0.86
+ORD10049,C2425,P1046,"Sports & Fitness Item 1","Sports & Fitness",2025-11-18,3,1680.12,5040.37,0.02,COD,3,Delhi,2022,1,"Changed Mind",5040.37,20,Black,1.06
+ORD11502,C2426,P1082,"Beauty & Personal Item 7","Beauty & Personal",2026-01-21,3,2234.55,6703.65,0.06,"Net Banking",9,Bengaluru,2024,0,"No Return",0,0,Brown,0.27
+ORD10913,C2426,P1050,"Sports & Fitness Item 5","Sports & Fitness",2026-03-29,2,2960.12,5920.25,0.24,"Debit Card",10,Bengaluru,2024,0,"No Return",0,0,White,0.85
+ORD10491,C2426,P1091,"Toys & Games Item 1","Toys & Games",2025-12-31,2,1001.16,2002.31,0.24,"Debit Card",7,Bengaluru,2024,1,"Changed Mind",2002.31,16,Grey,0.82
+ORD10271,C2426,P1079,"Beauty & Personal Item 4","Beauty & Personal",2026-05-14,2,419.91,839.83,0.13,COD,9,Bengaluru,2024,0,"No Return",0,0,Beige,0.22
+ORD11217,C2427,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-04-11,2,2181.92,4363.85,0.11,"Credit Card",7,Ahmedabad,2023,1,"Changed Mind",4363.85,7,Brown,2.26
+ORD11022,C2427,P1108,"Grocery Item 3",Grocery,2025-11-14,1,902.73,902.73,0.07,COD,4,Ahmedabad,2023,0,"No Return",0,0,Blue,0.53
+ORD10051,C2427,P1083,"Beauty & Personal Item 8","Beauty & Personal",2025-09-18,3,610.83,1832.5,0.18,"Net Banking",3,Ahmedabad,2023,0,"No Return",0,0,Brown,0.5
+ORD11346,C2428,P1092,"Toys & Games Item 2","Toys & Games",2025-12-03,2,297.42,594.85,0.15,"Credit Card",4,Pune,2025,1,"Changed Mind",594.85,21,Brown,0.99
+ORD10743,C2428,P1047,"Sports & Fitness Item 2","Sports & Fitness",2025-11-07,2,2154.95,4309.91,0.17,"Net Banking",2,Pune,2025,0,"No Return",0,0,Brown,1.11
+ORD11174,C2429,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-06-26,1,4776.43,4776.43,0.06,"Credit Card",5,Bengaluru,2024,0,"No Return",0,0,Pink,1.41
+ORD11136,C2430,P1033,"Home & Kitchen Item 3","Home & Kitchen",2025-07-05,3,4425.87,13277.62,0.12,COD,4,Delhi,2024,0,"No Return",0,0,Black,2.5
+ORD11067,C2430,P1014,"Electronics Item 14",Electronics,2026-02-01,2,4746.21,9492.41,0.22,"Net Banking",8,Delhi,2024,0,"No Return",0,0,White,1.42
+ORD11221,C2431,P1020,"Fashion Item 5",Fashion,2025-07-31,1,766.57,766.57,0.07,"Net Banking",3,Pune,2023,1,"Defective Product",766.57,13,Navy,0.12
+ORD11338,C2432,P1054,"Sports & Fitness Item 9","Sports & Fitness",2026-01-29,1,1529.28,1529.28,0.15,"Debit Card",9,Mumbai,2023,0,"No Return",0,0,Black,1.32
+ORD10706,C2433,P1044,"Home & Kitchen Item 14","Home & Kitchen",2026-03-15,3,1532.13,4596.39,0.24,UPI,10,Hyderabad,2024,0,"No Return",0,0,Beige,2.44
+ORD10503,C2433,P1011,"Electronics Item 11",Electronics,2026-01-06,3,9090.53,27271.6,0.19,"Net Banking",3,Hyderabad,2024,0,"No Return",0,0,Red,1.71
+ORD11648,C2435,P1050,"Sports & Fitness Item 5","Sports & Fitness",2025-10-13,2,3700.16,7400.31,0.05,COD,6,Kolkata,2021,0,"No Return",0,0,White,0.85
+ORD10544,C2437,P1028,"Fashion Item 13",Fashion,2026-04-01,2,1687.91,3375.82,0.11,"Debit Card",10,Kolkata,2021,0,"No Return",0,0,Beige,0.48
+ORD10168,C2437,P1091,"Toys & Games Item 1","Toys & Games",2026-02-12,2,1317.31,2634.62,0,UPI,9,Kolkata,2021,0,"No Return",0,0,Grey,0.82
+ORD11152,C2438,P1020,"Fashion Item 5",Fashion,2026-04-05,3,684.14,2052.43,0.17,"Debit Card",5,Pune,2023,1,"Duplicate Order",2052.43,7,Navy,0.12
+ORD11403,C2439,P1117,"Grocery Item 12",Grocery,2025-09-11,2,207.48,414.97,0.14,UPI,5,Hyderabad,2021,0,"No Return",0,0,Beige,0.49
+ORD10680,C2439,P1041,"Home & Kitchen Item 11","Home & Kitchen",2026-05-04,1,2240.04,2240.04,0.08,"Net Banking",8,Hyderabad,2021,0,"No Return",0,0,White,2.65
+ORD10520,C2439,P1102,"Toys & Games Item 12","Toys & Games",2026-04-20,2,1015.92,2031.83,0.12,UPI,8,Hyderabad,2021,0,"No Return",0,0,Blue,0.72
+ORD10175,C2439,P1031,"Home & Kitchen Item 1","Home & Kitchen",2025-11-22,1,1653.57,1653.57,0.17,"Credit Card",2,Hyderabad,2021,0,"No Return",0,0,Green,2.38
+ORD11168,C2440,P1071,"Books & Media Item 11","Books & Media",2025-09-05,1,517.28,517.28,0.21,COD,3,Ahmedabad,2021,0,"No Return",0,0,Black,0.37
+ORD10574,C2440,P1089,"Beauty & Personal Item 14","Beauty & Personal",2025-07-15,2,1349.5,2699,0.18,COD,8,Ahmedabad,2021,1,"Damaged in Transit",2699,4,Brown,0.09
+ORD10879,C2441,P1074,"Books & Media Item 14","Books & Media",2025-07-22,3,528.85,1586.55,0.1,"Net Banking",8,Hyderabad,2025,0,"No Return",0,0,Red,0.61
+ORD11244,C2443,P1010,"Electronics Item 10",Electronics,2025-10-29,1,8253.64,8253.64,0.02,COD,5,Kolkata,2022,0,"No Return",0,0,Beige,1.91
+ORD11038,C2443,P1001,"Electronics Item 1",Electronics,2025-12-22,3,11568.52,34705.56,0.04,"Debit Card",3,Kolkata,2022,0,"No Return",0,0,Red,1.9
+ORD10834,C2443,P1020,"Fashion Item 5",Fashion,2025-09-02,2,816.03,1632.05,0.01,"Debit Card",8,Kolkata,2022,0,"No Return",0,0,Navy,0.12
+ORD10590,C2443,P1029,"Fashion Item 14",Fashion,2026-01-29,1,2583.79,2583.79,0.13,"Debit Card",10,Kolkata,2022,0,"No Return",0,0,Grey,0.28
+ORD10166,C2443,P1017,"Fashion Item 2",Fashion,2025-12-23,2,692.09,1384.17,0.02,UPI,8,Kolkata,2022,0,"No Return",0,0,Grey,0.2
+ORD11382,C2444,P1094,"Toys & Games Item 4","Toys & Games",2026-06-23,3,267.11,801.33,0.06,"Net Banking",10,Bengaluru,2025,0,"No Return",0,0,Red,0.73
+ORD11138,C2444,P1042,"Home & Kitchen Item 12","Home & Kitchen",2026-05-13,3,6459.05,19377.15,0.12,UPI,7,Bengaluru,2025,0,"No Return",0,0,Pink,2.53
+ORD10916,C2445,P1026,"Fashion Item 11",Fashion,2026-05-07,3,2695.64,8086.91,0.24,"Credit Card",6,Hyderabad,2021,0,"No Return",0,0,Blue,0.42
+ORD10518,C2445,P1115,"Grocery Item 10",Grocery,2025-10-09,2,970.97,1941.95,0.04,UPI,2,Hyderabad,2021,0,"No Return",0,0,Blue,0.46
+ORD10331,C2445,P1105,"Toys & Games Item 15","Toys & Games",2026-03-15,1,3787.3,3787.3,0.13,COD,4,Hyderabad,2021,0,"No Return",0,0,Red,0.77
+ORD11619,C2448,P1042,"Home & Kitchen Item 12","Home & Kitchen",2025-11-27,2,6532.45,13064.9,0.11,"Credit Card",5,Kolkata,2022,0,"No Return",0,0,Pink,2.53
+ORD11456,C2448,P1098,"Toys & Games Item 8","Toys & Games",2025-12-15,3,3221.98,9665.94,0.06,"Net Banking",5,Kolkata,2022,0,"No Return",0,0,White,0.85
+ORD11054,C2448,P1011,"Electronics Item 11",Electronics,2025-12-06,3,10998.42,32995.27,0.02,UPI,8,Kolkata,2022,0,"No Return",0,0,Red,1.71
+ORD10841,C2448,P1120,"Grocery Item 15",Grocery,2026-02-24,3,403.23,1209.69,0.17,COD,10,Kolkata,2022,0,"No Return",0,0,Navy,0.65
+ORD11588,C2449,P1096,"Toys & Games Item 6","Toys & Games",2025-11-14,3,3943.28,11829.83,0.09,COD,4,Mumbai,2023,0,"No Return",0,0,Blue,0.51
+ORD11665,C2450,P1100,"Toys & Games Item 10","Toys & Games",2025-07-19,2,2568.83,5137.66,0.14,COD,10,Bengaluru,2022,0,"No Return",0,0,White,0.75
+ORD11491,C2450,P1065,"Books & Media Item 5","Books & Media",2025-07-16,3,1322.64,3967.91,0.08,UPI,3,Bengaluru,2022,0,"No Return",0,0,Green,0.46
+ORD11326,C2450,P1097,"Toys & Games Item 7","Toys & Games",2026-06-01,1,2503.78,2503.78,0.07,"Credit Card",8,Bengaluru,2022,1,"Wrong Item Delivered",2503.78,25,Green,0.86
+ORD11196,C2450,P1043,"Home & Kitchen Item 13","Home & Kitchen",2025-12-12,1,6777.97,6777.97,0.04,"Credit Card",6,Bengaluru,2022,0,"No Return",0,0,Grey,2.48
+ORD10962,C2450,P1073,"Books & Media Item 13","Books & Media",2026-02-19,3,1250.97,3752.92,0.1,"Net Banking",6,Bengaluru,2022,0,"No Return",0,0,Pink,0.29
+ORD10875,C2450,P1068,"Books & Media Item 8","Books & Media",2025-12-19,2,1179.43,2358.86,0.11,UPI,4,Bengaluru,2022,0,"No Return",0,0,Green,0.5
+ORD11126,C2451,P1119,"Grocery Item 14",Grocery,2026-04-18,1,1066.05,1066.05,0.02,"Net Banking",10,Chennai,2022,0,"No Return",0,0,Black,0.73
+ORD10829,C2451,P1059,"Sports & Fitness Item 14","Sports & Fitness",2026-03-11,1,6487.8,6487.8,0.17,"Debit Card",8,Chennai,2022,0,"No Return",0,0,Red,1.27
+ORD10381,C2451,P1106,"Grocery Item 1",Grocery,2026-03-09,3,708.96,2126.87,0.14,"Credit Card",10,Chennai,2022,0,"No Return",0,0,Blue,0.58
+ORD10372,C2452,P1027,"Fashion Item 12",Fashion,2026-06-10,3,3152.79,9458.36,0.19,"Debit Card",10,Delhi,2021,0,"No Return",0,0,Blue,0.17
+ORD11603,C2453,P1101,"Toys & Games Item 11","Toys & Games",2026-03-22,2,3300.86,6601.72,0.17,UPI,10,Bengaluru,2021,0,"No Return",0,0,Navy,0.52
+ORD11119,C2453,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-06-04,2,4686.04,9372.08,0.03,COD,9,Bengaluru,2021,0,"No Return",0,0,Blue,1.12
+ORD10688,C2453,P1100,"Toys & Games Item 10","Toys & Games",2026-05-11,3,2987.01,8961.03,0,"Credit Card",4,Bengaluru,2021,0,"No Return",0,0,White,0.75
+ORD10479,C2453,P1008,"Electronics Item 8",Electronics,2025-07-27,2,10289.98,20579.96,0.1,"Credit Card",5,Bengaluru,2021,0,"No Return",0,0,Brown,1.95
+ORD10795,C2454,P1036,"Home & Kitchen Item 6","Home & Kitchen",2026-01-11,2,2132.89,4265.78,0.13,UPI,9,Kolkata,2022,0,"No Return",0,0,Brown,2.26
+ORD10657,C2454,P1095,"Toys & Games Item 5","Toys & Games",2026-03-31,2,1056.6,2113.2,0.21,UPI,6,Kolkata,2022,0,"No Return",0,0,Red,0.72
+ORD10162,C2454,P1069,"Books & Media Item 9","Books & Media",2026-06-15,3,1067.59,3202.76,0.17,UPI,4,Kolkata,2022,0,"No Return",0,0,Brown,0.37
+ORD10380,C2455,P1093,"Toys & Games Item 3","Toys & Games",2025-11-17,1,1074.43,1074.43,0.2,UPI,10,Kolkata,2021,0,"No Return",0,0,White,0.66
+ORD10360,C2455,P1070,"Books & Media Item 10","Books & Media",2026-02-18,3,855.46,2566.37,0.12,"Debit Card",9,Kolkata,2021,0,"No Return",0,0,Black,0.17
+ORD10088,C2455,P1078,"Beauty & Personal Item 3","Beauty & Personal",2026-03-07,3,2354.05,7062.14,0.24,COD,2,Kolkata,2021,0,"No Return",0,0,Blue,0.14
+ORD11293,C2456,P1114,"Grocery Item 9",Grocery,2026-03-21,3,123.58,370.73,0.24,COD,10,Bengaluru,2023,0,"No Return",0,0,Brown,0.99
+ORD10970,C2456,P1096,"Toys & Games Item 6","Toys & Games",2026-01-20,3,4246.6,12739.81,0.02,"Net Banking",8,Bengaluru,2023,1,"Quality Not as Expected",12739.81,18,Blue,0.51
+ORD10862,C2456,P1003,"Electronics Item 3",Electronics,2026-01-07,3,4301.87,12905.62,0.17,"Net Banking",9,Bengaluru,2023,0,"No Return",0,0,Blue,1.93
+ORD11329,C2457,P1069,"Books & Media Item 9","Books & Media",2025-10-15,1,964.69,964.69,0.25,"Credit Card",8,Mumbai,2022,1,"Wrong Item Delivered",964.69,9,Brown,0.37
+ORD10925,C2457,P1095,"Toys & Games Item 5","Toys & Games",2025-08-22,3,1337.47,4012.41,0,"Credit Card",6,Mumbai,2022,0,"No Return",0,0,Red,0.72
+ORD10854,C2457,P1012,"Electronics Item 12",Electronics,2026-06-16,1,11356.46,11356.46,0.19,UPI,3,Mumbai,2022,0,"No Return",0,0,Black,1.71
+ORD10107,C2457,P1052,"Sports & Fitness Item 7","Sports & Fitness",2026-02-13,3,4009.71,12029.12,0.17,UPI,6,Mumbai,2022,0,"No Return",0,0,Blue,1.12
+ORD10798,C2458,P1055,"Sports & Fitness Item 10","Sports & Fitness",2025-08-03,2,7088.02,14176.03,0.02,"Credit Card",6,Pune,2025,0,"No Return",0,0,Navy,1.41
+ORD11046,C2459,P1030,"Fashion Item 15",Fashion,2026-02-14,2,973.32,1946.64,0.01,UPI,7,Delhi,2021,0,"No Return",0,0,Grey,0.34
+ORD10502,C2459,P1109,"Grocery Item 4",Grocery,2026-03-10,3,292.28,876.83,0.13,"Debit Card",7,Delhi,2021,0,"No Return",0,0,White,0.55
+ORD10453,C2459,P1002,"Electronics Item 2",Electronics,2026-03-28,1,11949.95,11949.95,0.13,"Credit Card",9,Delhi,2021,0,"No Return",0,0,White,1.77
+ORD11463,C2460,P1082,"Beauty & Personal Item 7","Beauty & Personal",2025-09-11,2,2234.55,4469.1,0.06,"Credit Card",6,Ahmedabad,2024,1,"Better Price Found",4469.1,10,Brown,0.27
+ORD11434,C2460,P1116,"Grocery Item 11",Grocery,2025-08-05,1,869.95,869.95,0.22,"Net Banking",7,Ahmedabad,2024,0,"No Return",0,0,White,0.56
+ORD11035,C2460,P1039,"Home & Kitchen Item 9","Home & Kitchen",2025-07-27,2,1669.8,3339.6,0.22,"Net Banking",9,Ahmedabad,2024,0,"No Return",0,0,Red,2.23
+ORD10878,C2460,P1018,"Fashion Item 3",Fashion,2026-01-26,3,2438.66,7315.98,0.14,"Net Banking",10,Ahmedabad,2024,0,"No Return",0,0,Red,0.46
+ORD10750,C2461,P1004,"Electronics Item 4",Electronics,2025-07-17,3,11398.99,34196.96,0.1,"Credit Card",10,Kolkata,2025,0,"No Return",0,0,Brown,2.1
+ORD10695,C2461,P1072,"Books & Media Item 12","Books & Media",2025-11-26,3,790.34,2371.03,0.1,"Net Banking",10,Kolkata,2025,0,"No Return",0,0,Brown,0.61
+ORD10322,C2461,P1005,"Electronics Item 5",Electronics,2026-03-27,1,2288.9,2288.9,0.22,"Debit Card",4,Kolkata,2025,1,"Quality Not as Expected",2288.9,19,Navy,1.75
+ORD10194,C2461,P1089,"Beauty & Personal Item 14","Beauty & Personal",2025-07-31,2,1431.79,2863.57,0.13,"Credit Card",4,Kolkata,2025,0,"No Return",0,0,Brown,0.09
+ORD10078,C2461,P1080,"Beauty & Personal Item 5","Beauty & Personal",2025-10-26,2,2198.59,4397.18,0.24,UPI,5,Kolkata,2025,0,"No Return",0,0,Brown,0.705
+ORD11624,C2462,P1117,"Grocery Item 12",Grocery,2026-06-28,3,200.25,600.74,0.17,COD,9,Delhi,2024,0,"No Return",0,0,Beige,0.49
+ORD11331,C2462,P1062,"Books & Media Item 2","Books & Media",2026-01-03,2,1140.42,2280.83,0.02,"Net Banking",2,Delhi,2024,0,"No Return",0,0,Grey,0.26
+ORD11178,C2462,P1100,"Toys & Games Item 10","Toys & Games",2025-12-14,2,2897.4,5794.8,0.03,"Credit Card",3,Delhi,2024,0,"No Return",0,0,White,0.75
+ORD11641,C2463,P1048,"Sports & Fitness Item 3","Sports & Fitness",2026-06-14,2,4268.3,8536.6,0.16,"Net Banking",6,Hyderabad,2025,0,"No Return",0,0,Pink,1.41
+ORD11030,C2463,P1009,"Electronics Item 9",Electronics,2025-08-30,3,3633.42,10900.27,0.24,"Debit Card",3,Hyderabad,2025,0,"No Return",0,0,Brown,1.71
+ORD10968,C2463,P1065,"Books & Media Item 5","Books & Media",2025-09-11,3,1279.51,3838.53,0.11,"Net Banking",3,Hyderabad,2025,1,"Duplicate Order",3838.53,13,Green,0.46
+ORD11284,C2464,P1107,"Grocery Item 2",Grocery,2026-03-28,3,100.55,301.64,0.16,"Debit Card",10,Mumbai,2025,0,"No Return",0,0,Grey,0.88
+ORD10852,C2464,P1088,"Beauty & Personal Item 13","Beauty & Personal",2026-04-30,3,2856.87,8570.62,0.18,"Credit Card",10,Mumbai,2025,0,"No Return",0,0,Grey,0.27
+ORD10727,C2464,P1010,"Electronics Item 10",Electronics,2025-12-07,1,8253.64,8253.64,0.02,UPI,9,Mumbai,2025,0,"No Return",0,0,Beige,1.91
+ORD10084,C2464,P1047,"Sports & Fitness Item 2","Sports & Fitness",2025-10-10,1,2232.84,2232.84,0.14,COD,8,Mumbai,2025,0,"No Return",0,0,Brown,1.11
+ORD11617,C2466,P1059,"Sports & Fitness Item 14","Sports & Fitness",2025-10-13,1,7269.47,7269.47,0.07,"Net Banking",6,Mumbai,2021,0,"No Return",0,0,Red,1.27
+ORD10838,C2466,P1040,"Home & Kitchen Item 10","Home & Kitchen",2025-11-18,3,6387.98,19163.95,0.02,COD,7,Mumbai,2021,0,"No Return",0,0,Navy,2.54
+ORD10284,C2466,P1074,"Books & Media Item 14","Books & Media",2025-11-09,1,470.09,470.09,0.2,"Debit Card",6,Mumbai,2021,0,"No Return",0,0,Red,0.61

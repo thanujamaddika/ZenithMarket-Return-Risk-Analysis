@@ -1,0 +1,25 @@
+order_id,customer_id,product_id,product_name,category,order_date,quantity,unit_price,total_amount,discount_pct,payment_method,delivery_days,customer_city,signup_year,is_returned,return_reason,refund_amount,days_to_return,color,weight_kg,z_score
+ORD11324,C2036,P1015,Electronics Item 15,Electronics,2026-04-13,3,17294.02,51882.06,0.0,Net Banking,6,Bengaluru,2023,1,Better Price Found,51882.06,5,Grey,1.46,6.39470084473817
+ORD11098,C2072,P1012,Electronics Item 12,Electronics,2026-03-11,3,11356.46,34069.38,0.19,Debit Card,10,Delhi,2023,0,No Return,0.0,0,Black,1.71,3.9076346496760146
+ORD10223,C2075,P1002,Electronics Item 2,Electronics,2026-02-20,3,13598.22,40794.67,0.01,Debit Card,4,Kolkata,2021,1,Damaged in Transit,40794.67,10,White,1.77,4.846642222426975
+ORD10656,C2085,P1004,Electronics Item 4,Electronics,2026-02-21,3,11398.99,34196.96,0.1,COD,3,Mumbai,2025,0,No Return,0.0,0,Brown,2.1,3.9254477976787876
+ORD10877,C2086,P1013,Electronics Item 13,Electronics,2025-11-29,3,11456.98,34370.95,0.12,UPI,9,Hyderabad,2023,0,No Return,0.0,0,Grey,1.85,3.949740865722387
+ORD11460,C2090,P1004,Electronics Item 4,Electronics,2026-02-10,3,10132.43,30397.3,0.2,Debit Card,10,Chennai,2025,1,Changed Mind,30397.3,13,Brown,2.1,3.3949265095441628
+ORD10820,C2114,P1015,Electronics Item 15,Electronics,2025-11-18,3,15564.62,46693.85,0.1,Net Banking,7,Hyderabad,2024,0,No Return,0.0,0,Grey,1.46,5.670305542970922
+ORD10568,C2117,P1011,Electronics Item 11,Electronics,2025-07-07,3,9763.91,29291.72,0.13,Debit Card,2,Mumbai,2021,0,No Return,0.0,0,Red,1.71,3.240561717500696
+ORD10974,C2142,P1012,Electronics Item 12,Electronics,2025-08-01,3,11356.46,34069.38,0.19,UPI,3,Mumbai,2022,0,No Return,0.0,0,Black,1.71,3.9076346496760146
+ORD10057,C2147,P1012,Electronics Item 12,Electronics,2026-03-08,3,10655.44,31966.33,0.24,Debit Card,8,Chennai,2024,0,No Return,0.0,0,Black,1.71,3.613999746813253
+ORD11480,C2183,P1001,Electronics Item 1,Electronics,2025-12-07,3,11207.0,33621.01,0.07,COD,7,Hyderabad,2021,0,No Return,0.0,0,Red,1.9,3.8450317246877477
+ORD10666,C2232,P1015,Electronics Item 15,Electronics,2026-01-23,2,15910.5,31821.0,0.08,Net Banking,3,Hyderabad,2023,1,Quality Not as Expected,31821.0,8,Grey,1.46,3.593708284207492
+ORD10570,C2255,P1015,Electronics Item 15,Electronics,2026-02-02,3,14872.86,44618.57,0.14,COD,4,Ahmedabad,2023,1,Damaged in Transit,44618.57,17,Grey,1.46,5.380547980757455
+ORD10370,C2259,P1013,Electronics Item 13,Electronics,2026-06-21,3,10806.02,32418.06,0.17,Credit Card,6,Hyderabad,2023,0,No Return,0.0,0,Grey,1.85,3.677071806284115
+ORD10394,C2285,P1008,Electronics Item 8,Electronics,2026-01-23,3,10061.31,30183.94,0.12,COD,2,Delhi,2022,1,Duplicate Order,30183.94,14,Brown,1.95,3.365136469899457
+ORD11671,C2297,P1002,Electronics Item 2,Electronics,2025-10-17,3,13186.16,39558.47,0.04,Credit Card,10,Ahmedabad,2023,0,No Return,0.0,0,White,1.77,4.674039827372674
+ORD11541,C2302,P1011,Electronics Item 11,Electronics,2025-08-17,3,11110.65,33331.95,0.01,Debit Card,2,Delhi,2024,0,No Return,0.0,0,Red,1.71,3.804672196848889
+ORD10350,C2318,P1001,Electronics Item 1,Electronics,2025-10-05,3,10604.48,31813.43,0.12,Net Banking,4,Ahmedabad,2021,0,No Return,0.0,0,Red,1.9,3.592651335388077
+ORD11517,C2353,P1015,Electronics Item 15,Electronics,2026-02-21,3,15218.74,45656.21,0.12,Net Banking,3,Pune,2023,0,No Return,0.0,0,Grey,1.46,5.525426761864188
+ORD11185,C2374,P1013,Electronics Item 13,Electronics,2026-04-15,3,12238.14,36714.43,0.06,COD,2,Ahmedabad,2023,1,Wrong Item Delivered,36714.43,22,Grey,1.85,4.27694541252861
+ORD11664,C2395,P1015,Electronics Item 15,Electronics,2026-02-14,3,16083.44,48250.32,0.07,UPI,5,Delhi,2021,0,No Return,0.0,0,Grey,1.46,5.887625110864602
+ORD11038,C2443,P1001,Electronics Item 1,Electronics,2025-12-22,3,11568.52,34705.56,0.04,Debit Card,3,Kolkata,2022,0,No Return,0.0,0,Red,1.9,3.996460237514265
+ORD11054,C2448,P1011,Electronics Item 11,Electronics,2025-12-06,3,10998.42,32995.27,0.02,UPI,8,Kolkata,2022,0,No Return,0.0,0,Red,1.71,3.7576638047061275
+ORD10750,C2461,P1004,Electronics Item 4,Electronics,2025-07-17,3,11398.99,34196.96,0.1,Credit Card,10,Kolkata,2025,0,No Return,0.0,0,Brown,2.1,3.9254477976787876

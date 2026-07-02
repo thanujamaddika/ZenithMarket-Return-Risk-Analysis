@@ -1,0 +1,121 @@
+product_id,product_name,category,price,color,weight_kg
+P1001,Electronics Item 1,Electronics,12050.54,Red,1.9
+P1002,Electronics Item 2,Electronics,13735.58,White,1.77
+P1003,Electronics Item 3,Electronics,5182.98,Blue,1.93
+P1004,Electronics Item 4,Electronics,12665.54,Brown,2.1
+P1005,Electronics Item 5,Electronics,2934.49,Navy,1.75
+P1006,Electronics Item 6,Electronics,2024.41,Blue,1.75
+P1007,Electronics Item 7,Electronics,5107.53,Brown,2.12
+P1008,Electronics Item 8,Electronics,11433.31,Brown,1.95
+P1009,Electronics Item 9,Electronics,4780.82,Brown,1.71
+P1010,Electronics Item 10,Electronics,8422.08,Beige,1.91
+P1011,Electronics Item 11,Electronics,11222.88,Red,1.71
+P1012,Electronics Item 12,Electronics,14020.32,Black,1.71
+P1013,Electronics Item 13,Electronics,13019.3,Grey,1.85
+P1014,Electronics Item 14,Electronics,6084.88,White,1.42
+P1015,Electronics Item 15,Electronics,17294.02,Grey,1.46
+P1016,Fashion Item 1,Fashion,729.28,Navy,0.29
+P1017,Fashion Item 2,Fashion,706.21,Grey,0.2
+P1018,Fashion Item 3,Fashion,2835.65,Red,0.46
+P1019,Fashion Item 4,Fashion,3364.87,Brown,0.22
+P1020,Fashion Item 5,Fashion,824.27,Navy,0.12
+P1021,Fashion Item 6,Fashion,630.96,Green,0.69
+P1022,Fashion Item 7,Fashion,3783.5,Pink,0.35
+P1023,Fashion Item 8,Fashion,4018.9,Grey,0.41
+P1024,Fashion Item 9,Fashion,2724.88,Blue,0.12
+P1025,Fashion Item 10,Fashion,492.46,White,0.29
+P1026,Fashion Item 11,Fashion,3546.89,Blue,0.42
+P1027,Fashion Item 12,Fashion,3892.33,Blue,0.17
+P1028,Fashion Item 13,Fashion,1896.53,Beige,0.48
+P1029,Fashion Item 14,Fashion,2969.87,Grey,0.28
+P1030,Fashion Item 15,Fashion,983.15,Grey,0.34
+P1031,Home & Kitchen Item 1,Home & Kitchen,1992.25,Green,2.38
+P1032,Home & Kitchen Item 2,Home & Kitchen,5733.83,Blue,2.87
+P1033,Home & Kitchen Item 3,Home & Kitchen,5029.4,Black,2.5
+P1034,Home & Kitchen Item 4,Home & Kitchen,4459.46,White,2.29
+P1035,Home & Kitchen Item 5,Home & Kitchen,1641.86,Navy,2.66
+P1036,Home & Kitchen Item 6,Home & Kitchen,2451.6,Brown,2.26
+P1037,Home & Kitchen Item 7,Home & Kitchen,2069.08,Grey,2.54
+P1038,Home & Kitchen Item 8,Home & Kitchen,6805.67,Red,2.11
+P1039,Home & Kitchen Item 9,Home & Kitchen,2140.77,Red,2.23
+P1040,Home & Kitchen Item 10,Home & Kitchen,6518.35,Navy,2.54
+P1041,Home & Kitchen Item 11,Home & Kitchen,2434.83,White,2.65
+P1042,Home & Kitchen Item 12,Home & Kitchen,7339.83,Pink,2.53
+P1043,Home & Kitchen Item 13,Home & Kitchen,7060.39,Grey,2.48
+P1044,Home & Kitchen Item 14,Home & Kitchen,2015.96,Beige,2.44
+P1045,Home & Kitchen Item 15,Home & Kitchen,3406.8,Beige,2.2
+P1046,Sports & Fitness Item 1,Sports & Fitness,1714.41,Black,1.06
+P1047,Sports & Fitness Item 2,Sports & Fitness,2596.33,Brown,1.11
+P1048,Sports & Fitness Item 3,Sports & Fitness,5081.31,Pink,1.41
+P1049,Sports & Fitness Item 4,Sports & Fitness,4141.69,Pink,1.27
+P1050,Sports & Fitness Item 5,Sports & Fitness,3894.9,White,0.85
+P1051,Sports & Fitness Item 6,Sports & Fitness,8977.27,Black,1.26
+P1052,Sports & Fitness Item 7,Sports & Fitness,4830.97,Blue,1.12
+P1053,Sports & Fitness Item 8,Sports & Fitness,6924.15,Blue,1.06
+P1054,Sports & Fitness Item 9,Sports & Fitness,1799.15,Black,1.32
+P1055,Sports & Fitness Item 10,Sports & Fitness,7232.67,Navy,1.41
+P1056,Sports & Fitness Item 11,Sports & Fitness,5569.48,Navy,1.39
+P1057,Sports & Fitness Item 12,Sports & Fitness,3743.76,Beige,1.03
+P1058,Sports & Fitness Item 13,Sports & Fitness,4997.47,Brown,1.14
+P1059,Sports & Fitness Item 14,Sports & Fitness,7816.63,Red,1.27
+P1060,Sports & Fitness Item 15,Sports & Fitness,6282.41,Blue,1.4
+P1061,Books & Media Item 1,Books & Media,1070.31,Brown,0.2
+P1062,Books & Media Item 2,Books & Media,1163.69,Grey,0.26
+P1063,Books & Media Item 3,Books & Media,300.6,Navy,0.08
+P1064,Books & Media Item 4,Books & Media,363.51,Red,0.06
+P1065,Books & Media Item 5,Books & Media,1437.65,Green,0.46
+P1066,Books & Media Item 6,Books & Media,1462.05,Black,0.57
+P1067,Books & Media Item 7,Books & Media,835.37,Blue,0.29
+P1068,Books & Media Item 8,Books & Media,1325.2,Green,0.5
+P1069,Books & Media Item 9,Books & Media,1286.25,Brown,0.37
+P1070,Books & Media Item 10,Books & Media,972.11,Black,0.17
+P1071,Books & Media Item 11,Books & Media,654.78,Black,0.37
+P1072,Books & Media Item 12,Books & Media,878.16,Brown,0.61
+P1073,Books & Media Item 13,Books & Media,1389.97,Pink,0.29
+P1074,Books & Media Item 14,Books & Media,587.61,Red,0.61
+P1075,Books & Media Item 15,Books & Media,301.02,Grey,0.705
+P1076,Beauty & Personal Item 1,Beauty & Personal,3099.78,Green,0.36
+P1077,Beauty & Personal Item 2,Beauty & Personal,990.19,White,0.22
+P1078,Beauty & Personal Item 3,Beauty & Personal,3097.43,Blue,0.14
+P1079,Beauty & Personal Item 4,Beauty & Personal,482.66,Beige,0.22
+P1080,Beauty & Personal Item 5,Beauty & Personal,2892.88,Brown,0.705
+P1081,Beauty & Personal Item 6,Beauty & Personal,2727.25,Black,0.16
+P1082,Beauty & Personal Item 7,Beauty & Personal,2377.18,Brown,0.27
+P1083,Beauty & Personal Item 8,Beauty & Personal,744.92,Brown,0.5
+P1084,Beauty & Personal Item 9,Beauty & Personal,3079.03,Navy,0.1
+P1085,Beauty & Personal Item 10,Beauty & Personal,3382.4,Brown,0.04
+P1086,Beauty & Personal Item 11,Beauty & Personal,2692.38,White,0.1
+P1087,Beauty & Personal Item 12,Beauty & Personal,2552.73,Navy,0.38
+P1088,Beauty & Personal Item 13,Beauty & Personal,3483.99,Grey,0.27
+P1089,Beauty & Personal Item 14,Beauty & Personal,1645.73,Brown,0.09
+P1090,Beauty & Personal Item 15,Beauty & Personal,1689.9,White,0.3
+P1091,Toys & Games Item 1,Toys & Games,1317.31,Grey,0.82
+P1092,Toys & Games Item 2,Toys & Games,349.91,Brown,0.99
+P1093,Toys & Games Item 3,Toys & Games,1343.04,White,0.66
+P1094,Toys & Games Item 4,Toys & Games,284.16,Red,0.73
+P1095,Toys & Games Item 5,Toys & Games,1337.47,Red,0.72
+P1096,Toys & Games Item 6,Toys & Games,4333.27,Blue,0.51
+P1097,Toys & Games Item 7,Toys & Games,2692.24,Green,0.86
+P1098,Toys & Games Item 8,Toys & Games,3427.64,White,0.85
+P1099,Toys & Games Item 9,Toys & Games,2811.36,Pink,0.8
+P1100,Toys & Games Item 10,Toys & Games,2987.01,White,0.75
+P1101,Toys & Games Item 11,Toys & Games,3976.94,Navy,0.52
+P1102,Toys & Games Item 12,Toys & Games,1154.45,Blue,0.72
+P1103,Toys & Games Item 13,Toys & Games,3380.17,Grey,0.73
+P1104,Toys & Games Item 14,Toys & Games,2262.0,Beige,0.64
+P1105,Toys & Games Item 15,Toys & Games,4353.22,Red,0.77
+P1106,Grocery Item 1,Grocery,824.37,Blue,0.58
+P1107,Grocery Item 2,Grocery,119.7,Grey,0.88
+P1108,Grocery Item 3,Grocery,970.68,Blue,0.53
+P1109,Grocery Item 4,Grocery,335.95,White,0.55
+P1110,Grocery Item 5,Grocery,666.73,Black,0.49
+P1111,Grocery Item 6,Grocery,535.16,Green,0.12
+P1112,Grocery Item 7,Grocery,582.02,Blue,0.49
+P1113,Grocery Item 8,Grocery,559.6,Brown,0.51
+P1114,Grocery Item 9,Grocery,162.6,Brown,0.99
+P1115,Grocery Item 10,Grocery,1011.43,Blue,0.46
+P1116,Grocery Item 11,Grocery,1115.32,White,0.56
+P1117,Grocery Item 12,Grocery,241.26,Beige,0.49
+P1118,Grocery Item 13,Grocery,603.56,Navy,0.27
+P1119,Grocery Item 14,Grocery,1087.81,Black,0.73
+P1120,Grocery Item 15,Grocery,485.82,Navy,0.65

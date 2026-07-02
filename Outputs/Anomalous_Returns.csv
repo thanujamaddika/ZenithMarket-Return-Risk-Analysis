@@ -1,0 +1,1 @@
+order_id,customer_id,product_id,product_name,category,order_date,quantity,unit_price,total_amount,discount_pct,payment_method,delivery_days,customer_city,signup_year,is_returned,return_reason,refund_amount,days_to_return,color,weight_kg,z_score
